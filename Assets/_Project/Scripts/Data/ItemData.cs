@@ -34,6 +34,17 @@ namespace TuTien
         public string[] modelParts;
         [Tooltip("0 = giữ màu gốc. 0..1 = nhuộm model theo màu 'mau' của vật phẩm (dùng để phân biệt Kiếm Sắt / Linh Kiếm khi dùng chung 1 model).")]
         [Range(0f, 1f)] public float tintStrength;
+        [Header("Vũ khí (tay trái / vỏ ở hông)")]
+        [Tooltip("Vị trí / góc cầm khi ở TAY TRÁI.")]
+        public Vector3 tayTraiPos;
+        public Vector3 tayTraiRot;
+        [Tooltip("Bật = khi không chiến đấu thì tra vào vỏ đeo ở hông. Tắt = luôn cầm trên tay (vd khiên).")]
+        public bool coVo = true;
+        [Header("Icon túi đồ")]
+        [Tooltip("Ảnh icon vẽ sẵn (ưu tiên cao nhất).")]
+        public Texture2D icon;
+        [Tooltip("Prefab dùng để chụp icon. Để trống = chụp từ chính 'model'.")]
+        public GameObject iconPrefab;
         public List<StatBonus> bonuses = new List<StatBonus>();
         [Header("Hiệu ứng khi dùng")]
         public float hoiHP;

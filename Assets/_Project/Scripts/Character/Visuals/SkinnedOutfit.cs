@@ -25,6 +25,8 @@ namespace TuTien
         Vector3 hipsTarget, hipsSource;
         float heightScale = 1f;
 
+        public GameObject Holder { get { return holder; } }
+
         public static string Normalize(string n)
         {
             if (n == null) return "";

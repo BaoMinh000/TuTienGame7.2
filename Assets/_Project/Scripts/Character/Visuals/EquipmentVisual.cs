@@ -10,7 +10,7 @@ namespace TuTien
     ///  - Nhẫn / Ngọc không có model: tự dựng hình nhỏ theo màu vật phẩm.
     /// modelPos / modelRot / modelScale của ItemData chỉnh được ngay lúc đang Play.
     /// </summary>
-    public class EquipmentVisual : MonoBehaviour
+    public partial class EquipmentVisual : MonoBehaviour
     {
         class Entry
         {
@@ -19,6 +19,8 @@ namespace TuTien
             public SkinnedOutfit outfit;   // đồ mặc theo xương
             public Vector3 pos, rot;
             public float scale;
+            public Vector3 lPos, lRot;   // thông số tay trái lúc dựng
+            public WeaponRig rig;        // chỉ có ở vũ khí
         }
 
         Inventory inv;
@@ -29,7 +31,7 @@ namespace TuTien
 
         void Awake() { inv = GetComponent<Inventory>(); }
 
-        void OnDestroy() { ClearAll(); }
+        void OnDestroy() { ClearAll(); Unsubscribe(); }
 
         void LateUpdate()
         {
@@ -60,12 +62,13 @@ namespace TuTien
 
                 // chỉnh thông số lúc đang Play
                 if (e != null && item != null &&
-                    (e.pos != item.modelPos || e.rot != item.modelRot || !Mathf.Approximately(e.scale, item.modelScale)))
+                    (e.pos != item.modelPos || e.rot != item.modelRot || !Mathf.Approximately(e.scale, item.modelScale) || e.lPos != item.tayTraiPos || e.lRot != item.tayTraiRot))
                 {
                     if (e.outfit != null) { Store(e, item); e.outfit.Apply(item.modelPos, item.modelRot, item.modelScale); }
                     else { Remove(slot); entries[slot] = Build(slot, item); }
                 }
             }
+            UpdateWeapons();
         }
 
         // ------------------------------------------------------------------ dựng / gỡ
@@ -82,6 +85,7 @@ namespace TuTien
                 if (e.outfit != null)
                 {
                     e.outfit.Apply(item.modelPos, item.modelRot, item.modelScale);
+                    AddGlow(e.outfit.Holder, item);
                 }
                 return e;
             }
@@ -106,10 +110,12 @@ namespace TuTien
             {
                 e.go = BuildProcedural(slot, item, bone);
             }
+            AddGlow(e.go, item);
+            if (e.go != null && (slot == EquipSlot.VuKhi || slot == EquipSlot.TayTrai)) e.rig = BuildRig(e.go, item, slot);
             return e;
         }
 
-        static void Store(Entry e, ItemData item) { e.pos = item.modelPos; e.rot = item.modelRot; e.scale = item.modelScale; }
+        static void Store(Entry e, ItemData item) { e.pos = item.modelPos; e.rot = item.modelRot; e.scale = item.modelScale; e.lPos = item.tayTraiPos; e.lRot = item.tayTraiRot; }
 
         void Remove(EquipSlot slot)
         {
@@ -119,6 +125,7 @@ namespace TuTien
             {
                 if (e.outfit != null) e.outfit.Dispose();
                 if (e.go != null) Destroy(e.go);
+                if (e.rig != null && e.rig.sheath != null) Destroy(e.rig.sheath);
             }
             entries.Remove(slot);
         }
@@ -163,7 +170,8 @@ namespace TuTien
         // ------------------------------------------------------------------ tiện ích
         static bool IsBodyWearSlot(EquipSlot slot)
         {
-            return slot == EquipSlot.Ao || slot == EquipSlot.Quan || slot == EquipSlot.Giay || slot == EquipSlot.Dau;
+            return slot == EquipSlot.Ao || slot == EquipSlot.Quan || slot == EquipSlot.Giay || slot == EquipSlot.Dau
+                || slot == EquipSlot.AoChoang || slot == EquipSlot.BaLo;
         }
 
         Transform Bone(EquipSlot slot)
@@ -171,8 +179,11 @@ namespace TuTien
             switch (slot)
             {
                 case EquipSlot.VuKhi: return anim.GetBoneTransform(HumanBodyBones.RightHand);
+                case EquipSlot.TayTrai: return anim.GetBoneTransform(HumanBodyBones.LeftHand);
                 case EquipSlot.Dau: return anim.GetBoneTransform(HumanBodyBones.Head);
                 case EquipSlot.Ao:
+                case EquipSlot.AoChoang:
+                case EquipSlot.BaLo:
                 case EquipSlot.Ngoc:
                 {
                     var uc = anim.GetBoneTransform(HumanBodyBones.UpperChest);
@@ -196,7 +207,7 @@ namespace TuTien
         [ContextMenu("Test: nhận bộ trang bị mẫu")]
         void GiveTestItems()
         {
-            foreach (var id in new[] { "kiem_sat", "mu_vai", "ao_vai", "quan_vai", "giay_co", "nhan_linh", "ngoc_may_man" })
+            foreach (var id in new[] { "kiem_sat", "mu_vai", "ao_vai", "quan_vai", "giay_co", "nhan_linh", "ngoc_may_man", "ao_choang", "ba_lo", "doan_kiem" })
                 inv.Add(GameDatabase.Instance.GetItem(id), 1);
         }
     }

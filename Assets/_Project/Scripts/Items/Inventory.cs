@@ -158,13 +158,14 @@ namespace TuTien
             return false;
         }
 
-        public bool Equip(int index)
+        public bool Equip(int index, EquipSlot into = EquipSlot.None)
         {
             var inst = slots[index];
             var item = inst.Item;
             if (item == null || !item.IsEquipment) return false;
             EquipSlot target = item.slot;
             if (target == EquipSlot.Nhan1 && equipped.ContainsKey(EquipSlot.Nhan1) && !equipped.ContainsKey(EquipSlot.Nhan2)) target = EquipSlot.Nhan2;
+            if (into == EquipSlot.TayTrai && item.slot == EquipSlot.VuKhi) target = EquipSlot.TayTrai;
             var moved = new InventorySlot(); moved.CopyFrom(inst); moved.count = 1;
             inst.Clear();
             InventorySlot old;

@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da4fc2a35af43ec4ab72fad1e0a823b6, type: 3}
+  m_Name: ao_choang
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.ItemData
+  id: ao_choang
+  tenItem: "\xC1o Cho\xE0ng"
+  type: 2
+  doHiem: 3
+  moTa: "\xC1o cho\xE0ng th\xEAu linh v\u0103n."
+  maxStack: 1
+  slot: 9
+  model: {fileID: 5560433529394958605, guid: 78a71a2b118bb094f9aeb9045d54b91c, type: 3}
+  modelPos: {x: 0, y: 0, z: 0}
+  modelRot: {x: 0, y: 0, z: 0}
+  modelScale: 1.2
+  modelNu: {fileID: 7993012281433012484, guid: b716929d9191b064fa3ae97c1874aea0, type: 3}
+  modelParts:
+  - SM_Ranger_Male_Accessories_01
+  tintStrength: 0
+  bonuses:
+  - stat: 4
+    value: 8
+    mod: 100
+  - stat: 9
+    value: 0.03
+    mod: 100
+  hoiHP: 0
+  expThuong: 0
+  bonusDotPha: 0
+  danDoc: 0
+  giaiDoc: 0
+  congPhapId: 
+  giaBan: 900
+  mau: {r: 0.7, g: 0.4, b: 1, a: 1}
+  canGather: 0
+  nodesPerRegion: 4
+  gatherAmount: 1
+  gatherLinhThach: 0
+  respawnTime: 45
+  nodePrefab: {fileID: 0}

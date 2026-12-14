@@ -32,6 +32,9 @@ namespace TuTien.EditorTools
                     case "quan_vai": Wear(it, m, f, "SM_Ranger_Male_Pants_01"); break;
                     case "giay_co":  Wear(it, m, f, "SM_Ranger_Male_Shoes_01"); break;
                     case "mu_vai":   Wear(it, m, f, "SM_Ranger_Male_Accessories_02"); break;
+                    case "ao_choang": Wear(it, m, f, "SM_Ranger_Male_Accessories_01"); break;
+                    case "ba_lo":    Wear(it, m, f, "SM_Ranger_Male_Accessories_04"); break;
+                    case "doan_kiem": { var dg = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/Trang Bi/Dagger_01.prefab"); if (dg != null) it.model = dg; } break;
                     case "kiem_sat": if (sw != null) { it.model = sw; it.tintStrength = 0f; } break;
                     case "kiem_linh": if (sw != null) { it.model = sw; it.tintStrength = 0.6f; } break;
                     default: continue;

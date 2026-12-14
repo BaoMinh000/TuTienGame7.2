@@ -8,7 +8,7 @@ namespace TuTien
     public enum ModifierType { Flat = 100, PercentAdd = 200, PercentMult = 300 }
     public enum NPCState { Idle, Cultivate, Gather, Hunt, Fight, Flee, Travel, Socialize, Retreat, Breakthrough }
     public enum FactionAlignment { Chinh, Ta, TrungLap }
-    public enum EquipSlot { None, Dau, Ao, Quan, VuKhi, Nhan1, Nhan2, Ngoc, Giay }
+    public enum EquipSlot { None, Dau, Ao, Quan, VuKhi, Nhan1, Nhan2, Ngoc, Giay, AoChoang, BaLo, TayTrai }
     public enum LinhThuRole { ThuCuoi, ChienDau, HoTro, PhongThu }
     public enum PhamCap { PhamThu, LinhThu, TienThu }
     public enum MemoryType { Attacked, Helped, Gift, Betrayal, WitnessedKill, KilledFriend, Trade, Talked }
