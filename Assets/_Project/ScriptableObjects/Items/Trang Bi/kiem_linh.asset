@@ -19,6 +19,13 @@ MonoBehaviour:
   moTa: "Ki\u1EBFm \u0111\xFAc t\u1EEB linh thi\u1EBFt."
   maxStack: 1
   slot: 4
+  model: {fileID: 355312524381552382, guid: 1728c3ab437542645b6d0f5c37fdb912, type: 3}
+  modelPos: {x: 0, y: 0, z: 0}
+  modelRot: {x: 0, y: 0, z: 0}
+  modelScale: 1
+  modelNu: {fileID: 0}
+  modelParts: []
+  tintStrength: 0.6
   bonuses:
   - stat: 3
     value: 25

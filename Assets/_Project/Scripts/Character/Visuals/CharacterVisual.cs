@@ -14,6 +14,7 @@ namespace TuTien
         {
             var model = Object.Instantiate(prefab, root.transform, false);
             model.name = ModelName;
+            RestPoseRecorder.Capture(model); // lưu tư thế gốc TRƯỚC khi Animator chạy, để mặc đồ khớp xương
             model.transform.localPosition = Vector3.zero;
             model.transform.localRotation = Quaternion.Euler(0f, yaw, 0f);
 

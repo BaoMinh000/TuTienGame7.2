@@ -28,6 +28,12 @@ namespace TuTien
         public Vector3 modelPos;
         public Vector3 modelRot;
         public float modelScale = 1f;
+        [Tooltip("Model dành riêng cho nhân vật NỮ (vd SM_Ranger_Female). Để trống = dùng 'model'.")]
+        public GameObject modelNu;
+        [Tooltip("Trang bị dạng bộ nguyên (nhiều mảnh): chỉ lấy các mảnh SkinnedMeshRenderer có tên ở đây, vd SM_Ranger_Male_Shirt_01. Để trống = lấy hết. Tên Male/Female được coi như nhau.")]
+        public string[] modelParts;
+        [Tooltip("0 = giữ màu gốc. 0..1 = nhuộm model theo màu 'mau' của vật phẩm (dùng để phân biệt Kiếm Sắt / Linh Kiếm khi dùng chung 1 model).")]
+        [Range(0f, 1f)] public float tintStrength;
         public List<StatBonus> bonuses = new List<StatBonus>();
         [Header("Hiệu ứng khi dùng")]
         public float hoiHP;

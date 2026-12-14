@@ -19,6 +19,14 @@ MonoBehaviour:
   moTa: "Gi\xE0y c\u1ECF nh\u1EB9."
   maxStack: 1
   slot: 8
+  model: {fileID: 5560433529394958605, guid: 78a71a2b118bb094f9aeb9045d54b91c, type: 3}
+  modelPos: {x: 0, y: 0, z: 0}
+  modelRot: {x: 0, y: 0, z: 0}
+  modelScale: 1.2
+  modelNu: {fileID: 7993012281433012484, guid: b716929d9191b064fa3ae97c1874aea0, type: 3}
+  modelParts:
+  - SM_Ranger_Male_Shoes_01
+  tintStrength: 0
   bonuses:
   - stat: 5
     value: 1
@@ -34,3 +42,9 @@ MonoBehaviour:
   congPhapId: 
   giaBan: 30
   mau: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  canGather: 0
+  nodesPerRegion: 4
+  gatherAmount: 1
+  gatherLinhThach: 0
+  respawnTime: 45
+  nodePrefab: {fileID: 0}
