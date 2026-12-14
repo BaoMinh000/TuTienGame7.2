@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e089743a56eb544eb9a2da9bbfc2b6f, type: 3}
+  m_Name: WeaponAnims
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.WeaponAnimSet
+  entries:
+  - kieu: 1
+    gioiTinh: 0
+    danh: {fileID: 3094330708855449807, guid: ef751e951ed91ed4fbc94d82726c9eed, type: 3}
+    danhTrai: {fileID: 3094330708855449807, guid: fcae9c41b8da9dc46974f5351a44bb66, type: 3}
+    thuThe: {fileID: 3094330708855449807, guid: d4532f1415d75034a8a42ade4be07f5c, type: 3}
+  - kieu: 2
+    gioiTinh: 0
+    danh: {fileID: 3094330708855449807, guid: a3b2bd75dc433e742844e9c7e0ecb01e, type: 3}
+    danhTrai: {fileID: 0}
+    thuThe: {fileID: 3094330708855449807, guid: ce335e3672a166b4294bc9de4004a190, type: 3}
+  - kieu: 3
+    gioiTinh: 0
+    danh: {fileID: 3094330708855449807, guid: 04d7996e4b80c684a97630c930541aff, type: 3}
+    danhTrai: {fileID: 0}
+    thuThe: {fileID: 3094330708855449807, guid: ba910604ba8bc7941bbd1905f1dcc09e, type: 3}
+  - kieu: 4
+    gioiTinh: 0
+    danh: {fileID: 3094330708855449807, guid: 39df77266a31a2547b7cc6c67a54a62c, type: 3}
+    danhTrai: {fileID: 0}
+    thuThe: {fileID: 3094330708855449807, guid: f136ef28d67ab0f4f8e00c33ed181abb, type: 3}
+  - kieu: 5
+    gioiTinh: 0
+    danh: {fileID: 3094330708855449807, guid: c25522e533a3f5149b1926cb6ee3c8f1, type: 3}
+    danhTrai: {fileID: 0}
+    thuThe: {fileID: 3094330708855449807, guid: f136ef28d67ab0f4f8e00c33ed181abb, type: 3}
+  - kieu: 1
+    gioiTinh: 1
+    danh: {fileID: 3094330708855449807, guid: 408142c06e2d48c4db8065d1fbbcc8eb, type: 3}
+    danhTrai: {fileID: 3094330708855449807, guid: b3d13322675e10d47aa75892a620c7bc, type: 3}
+    thuThe: {fileID: 3094330708855449807, guid: c163a36c98396ee4488ff914e337cf3c, type: 3}
+  - kieu: 2
+    gioiTinh: 1
+    danh: {fileID: 3094330708855449807, guid: 48fa84abc2c3a744e8561044d83beb93, type: 3}
+    danhTrai: {fileID: 0}
+    thuThe: {fileID: 3094330708855449807, guid: 1ad5e2c82dc0082448aa849151560b5d, type: 3}
+  - kieu: 3
+    gioiTinh: 1
+    danh: {fileID: 3094330708855449807, guid: 8427f593ea039e74fb73c8088e896c9a, type: 3}
+    danhTrai: {fileID: 0}
+    thuThe: {fileID: 3094330708855449807, guid: a49687cd25f3bf543a12433d4e815a73, type: 3}
+  - kieu: 4
+    gioiTinh: 1
+    danh: {fileID: 3094330708855449807, guid: 6683d02f31b83724daa4714c986bd1f5, type: 3}
+    danhTrai: {fileID: 0}
+    thuThe: {fileID: 3094330708855449807, guid: 6abe61edacb78c74489739f89ec126bc, type: 3}
+  - kieu: 5
+    gioiTinh: 1
+    danh: {fileID: 3094330708855449807, guid: 3ce2eea8604fffc4ebcb1b0f247f8eb1, type: 3}
+    danhTrai: {fileID: 0}
+    thuThe: {fileID: 3094330708855449807, guid: 6abe61edacb78c74489739f89ec126bc, type: 3}

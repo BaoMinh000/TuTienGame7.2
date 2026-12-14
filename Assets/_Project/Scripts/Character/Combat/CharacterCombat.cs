@@ -11,6 +11,8 @@ namespace TuTien
         /// <summary>Mọi chiến đấu giả đang bật, thay cho việc quét cả scene.</summary>
         public static readonly List<CharacterCombat> All = new List<CharacterCombat>();
         public event Action<AttackKind> OnAttack;
+        /// <summary>Kỹ năng đang tung (null = đòn thường). Đặt trước khi phát OnAttack.</summary>
+        public SkillData CurrentSkill { get; private set; }
         NPCController npcCache;
         NPCController Npc { get { if (npcCache == null) npcCache = GetComponent<NPCController>(); return npcCache; } }
 
@@ -98,9 +100,22 @@ namespace TuTien
             Face(target.transform.position);
             float mult = basic != null ? basic.heSo : 1f;
             NguHanh el = basic != null && basic.element != NguHanh.None ? basic.element : Element;
+            CurrentSkill = null;
             if (OnAttack != null) OnAttack(AttackKind.Basic);
             target.ReceiveHit(this, mult, el);
             return true;
+        }
+
+        /// <summary>Người có túi đồ phải cầm đúng loại vũ khí kỹ năng yêu cầu. NPC / quái không bị giới hạn.</summary>
+        bool HasRequiredWeapon(SkillData skill)
+        {
+            var inv = GetComponent<Inventory>();
+            if (skill.yeuCauVuKhi == KieuVuKhi.TuDong || inv == null) return true;
+            InventorySlot s;
+            foreach (var slot in new[] { EquipSlot.VuKhi, EquipSlot.TayTrai })
+                if (inv.equipped.TryGetValue(slot, out s) && s.Item != null && WeaponAnimSet.KindOf(s.Item) == skill.yeuCauVuKhi) return true;
+            EventBus.Log(skill.tenSkill + " cần vũ khí loại " + skill.yeuCauVuKhi + ".");
+            return false;
         }
 
         public bool TryUseSkill(SkillData skill, CharacterCombat target)
@@ -112,9 +127,11 @@ namespace TuTien
                 if (target == null || !target.IsAlive) return false;
                 if (Vector3.Distance(Flat(transform.position), Flat(target.transform.position)) > skill.tamXa) return false;
             }
+            if (!HasRequiredWeapon(skill)) return false;
             if (!Health.UseLinhLuc(skill.linhLucTieuHao)) return false;
             cooldownEnd[skill] = Time.time + skill.hoiChieu;
             nextBasic = Time.time + 0.4f;
+            CurrentSkill = skill;
             if (OnAttack != null) OnAttack(skill.aoe ? AttackKind.Area : skill.tamXa > 4f ? AttackKind.Cast : AttackKind.Basic);
             if (skill.aoe)
             {

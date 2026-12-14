@@ -16,5 +16,12 @@ namespace TuTien
         public float banKinh = 4f;
         public Color mau = Color.white;
         [TextArea] public string moTa;
+        [Header("Động tác")]
+        [Tooltip("Clip riêng của kỹ năng. Để trống = clip mặc định theo vũ khí / kiểu đòn.")]
+        public AnimationClip dongTac;
+        [Tooltip("Clip cho nhân vật nữ. Để trống = dùng 'dongTac'.")]
+        public AnimationClip dongTacNu;
+        [Tooltip("TuDong = không yêu cầu vũ khí.")]
+        public KieuVuKhi yeuCauVuKhi;
     }
 }

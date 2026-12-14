@@ -40,6 +40,8 @@ namespace TuTien
         public Vector3 tayTraiRot;
         [Tooltip("Bật = khi không chiến đấu thì tra vào vỏ đeo ở hông. Tắt = luôn cầm trên tay (vd khiên).")]
         public bool coVo = true;
+        [Tooltip("Quyết định động tác đánh. TuDong = đoán theo tên model. HaiTay không dùng chung với món tay trái.")]
+        public KieuVuKhi kieuVuKhi;
         [Header("Icon túi đồ")]
         [Tooltip("Ảnh icon vẽ sẵn (ưu tiên cao nhất).")]
         public Texture2D icon;

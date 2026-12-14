@@ -150,6 +150,7 @@ namespace TuTien
             list.Add(IT("ao_choang", "Áo Choàng", ItemType.Body, DoHiem.Epic, EquipSlot.AoChoang, "Áo choàng thêu linh văn.", 900, new Color(0.7f, 0.4f, 1f), new StatBonus(StatType.Thu, 8), new StatBonus(StatType.NeTranh, 0.03f)));
             list.Add(IT("ba_lo", "Ba Lô Du Hiệp", ItemType.Misc, DoHiem.Rare, EquipSlot.BaLo, "Hành trang của kẻ lãng du.", 500, new Color(0.6f, 0.45f, 0.25f), new StatBonus(StatType.MaxHP, 60)));
             list.Add(IT("doan_kiem", "Đoản Kiếm", ItemType.Weapon, DoHiem.Uncommon, EquipSlot.TayTrai, "Đoản kiếm cầm tay trái.", 200, Color.gray, new StatBonus(StatType.Cong, 6), new StatBonus(StatType.CritRate, 0.02f)));
+            list.Add(IT("bua_sat", "Thiết Chùy", ItemType.Weapon, DoHiem.Uncommon, EquipSlot.VuKhi, "Búa sắt nặng, cầm hai tay.", 350, Color.gray, new StatBonus(StatType.Cong, 30)));
             var hoiHuyet = IT("hoi_huyet_dan", "Hồi Huyết Đan", ItemType.Pill, DoHiem.Common, EquipSlot.None, "Hồi 150 sinh lực.", 40, new Color(1f, 0.4f, 0.4f)); hoiHuyet.hoiHP = 150; hoiHuyet.danDoc = 3; list.Add(hoiHuyet);
             var tuKhi = IT("tu_khi_dan", "Tụ Khí Đan", ItemType.Pill, DoHiem.Uncommon, EquipSlot.None, "Tăng 200 tu vi.", 120, new Color(0.5f, 0.8f, 1f)); tuKhi.expThuong = 200; tuKhi.danDoc = 8; list.Add(tuKhi);
             var trucCo = IT("truc_co_dan", "Trúc Cơ Đan", ItemType.Pill, DoHiem.Rare, EquipSlot.None, "Tăng 20% tỷ lệ đột phá lần tới.", 800, new Color(1f, 0.9f, 0.4f)); trucCo.bonusDotPha = 0.2f; trucCo.danDoc = 15; list.Add(trucCo);

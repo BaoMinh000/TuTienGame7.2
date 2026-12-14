@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da4fc2a35af43ec4ab72fad1e0a823b6, type: 3}
+  m_Name: bua_sat
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.ItemData
+  id: bua_sat
+  tenItem: "Thi\u1EBFt Ch\xF9y"
+  type: 0
+  doHiem: 1
+  moTa: "B\xFAa s\u1EAFt n\u1EB7ng, c\u1EA7m hai tay."
+  maxStack: 1
+  slot: 4
+  model: {fileID: 8591273635324488586, guid: 1a166ccee17ddb140b551b5ee90f92b3, type: 3}
+  modelPos: {x: 0, y: 0, z: 0}
+  modelRot: {x: 0, y: 0, z: 0}
+  modelScale: 1
+  modelNu: {fileID: 0}
+  modelParts: []
+  tintStrength: 0
+  bonuses:
+  - stat: 3
+    value: 30
+    mod: 100
+  hoiHP: 0
+  expThuong: 0
+  bonusDotPha: 0
+  danDoc: 0
+  giaiDoc: 0
+  congPhapId: 
+  giaBan: 350
+  mau: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  canGather: 0
+  nodesPerRegion: 4
+  gatherAmount: 1
+  gatherLinhThach: 0
+  respawnTime: 45
+  nodePrefab: {fileID: 0}

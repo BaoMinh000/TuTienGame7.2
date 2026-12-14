@@ -166,14 +166,29 @@ namespace TuTien
             EquipSlot target = item.slot;
             if (target == EquipSlot.Nhan1 && equipped.ContainsKey(EquipSlot.Nhan1) && !equipped.ContainsKey(EquipSlot.Nhan2)) target = EquipSlot.Nhan2;
             if (into == EquipSlot.TayTrai && item.slot == EquipSlot.VuKhi) target = EquipSlot.TayTrai;
+            // vũ khí hai tay (hoặc thương) và món tay trái không dùng chung
+            EquipSlot clash = EquipSlot.None;
+            InventorySlot other;
+            if (target == EquipSlot.VuKhi && TwoHanded(item) && equipped.ContainsKey(EquipSlot.TayTrai)) clash = EquipSlot.TayTrai;
+            else if (target == EquipSlot.TayTrai && equipped.TryGetValue(EquipSlot.VuKhi, out other) && TwoHanded(other.Item)) clash = EquipSlot.VuKhi;
+            // cần đủ chỗ cho cả hai món bị tháo (ô của món mới sẽ trống ra 1 chỗ)
+            if (clash != EquipSlot.None && equipped.ContainsKey(target) && !slots.Exists(x => x.IsEmpty)) { EventBus.Log("Túi đồ đã đầy."); return false; }
             var moved = new InventorySlot(); moved.CopyFrom(inst); moved.count = 1;
             inst.Clear();
             InventorySlot old;
             if (equipped.TryGetValue(target, out old)) { RemoveModifiers(target); AddInstance(old, false); }
+            if (clash != EquipSlot.None) { RemoveModifiers(clash); AddInstance(equipped[clash], false); equipped.Remove(clash); }
             equipped[target] = moved;
             ApplyModifiers(target, moved);
             Notify();
             return true;
+        }
+
+        static bool TwoHanded(ItemData item)
+        {
+            if (item == null) return false;
+            var k = WeaponAnimSet.KindOf(item);
+            return k == KieuVuKhi.HaiTay || k == KieuVuKhi.TruongThuong;
         }
 
         public void Unequip(EquipSlot slot)

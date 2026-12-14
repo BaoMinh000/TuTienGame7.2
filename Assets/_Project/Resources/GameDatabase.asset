@@ -86,6 +86,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 72f5f1ae21524c2b9955a73382ab189a, type: 2}
   - {fileID: 11400000, guid: 86b9497409ef4545924deb485cf32e42, type: 2}
   - {fileID: 11400000, guid: f8bfe304560240788d989ea0daf628a9, type: 2}
+  - {fileID: 11400000, guid: a01f725187e24eb1bee1e2878e32b53f, type: 2}
   linhThu:
   - {fileID: 11400000, guid: 0a140bb2553ec0a41ba921999ac8cd11, type: 2}
   - {fileID: 11400000, guid: 9195e2aac3bceca4285e9658cd7b79fc, type: 2}

@@ -13,7 +13,7 @@ namespace TuTien
     /// Không có Animator thì dùng hiệu ứng thủ tục (nảy người khi đánh, đổ xuống khi chết).
     /// Tham số nào controller không có thì bỏ qua, không log cảnh báo.
     /// </summary>
-    public class CharacterAnimationController : MonoBehaviour
+    public partial class CharacterAnimationController : MonoBehaviour
     {
         static readonly int Speed = Animator.StringToHash("Speed");
         static readonly int Jump = Animator.StringToHash("Jump");
@@ -54,6 +54,7 @@ namespace TuTien
                 Debug.LogWarning("[Animation] " + name + ": model không có Animator Controller, dùng hiệu ứng thủ tục. Chạy menu Tu Tien > 4 để dựng controller.");
                 animator = null;
             }
+            else SetupWeaponAnims(animator.runtimeAnimatorController, gender);
         }
 
         public void SetPreviewMode(bool on)
@@ -105,6 +106,7 @@ namespace TuTien
         void PlayAttack(AttackKind kind)
         {
             busyUntil = Time.time + 0.5f;
+            if (animator != null) PrepareAttackClips(kind, combat != null ? combat.CurrentSkill : null);
             if (animator != null) Trigger(kind == AttackKind.Area ? CastArea : kind == AttackKind.Cast ? Cast : Attack);
             else if (punch <= 0f) { punchBaseScale = transform.localScale; punch = 0.2f; }
         }
@@ -123,6 +125,8 @@ namespace TuTien
             bool dead = combat != null && combat.Health != null && combat.Health.IsDead;
             bool sitting = !dead && progression != null && progression.isCultivating;
             sitWeight = Mathf.MoveTowards(sitWeight, sitting ? 1f : 0f, Time.deltaTime * 3f);
+
+            UpdateCombatIdle();
 
             if (Ready)
             {

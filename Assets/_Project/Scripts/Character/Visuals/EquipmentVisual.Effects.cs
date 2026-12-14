@@ -29,6 +29,9 @@ namespace TuTien
         MaterialPropertyBlock glowBlock;
         static Material glowMaterial;
 
+        /// <summary>Vừa đánh hoặc trúng đòn gần đây.</summary>
+        public bool DangChienDau { get { return Time.time - lastFight < giuKiemSauKhiDanh; } }
+
         void Start()
         {
             progression = GetComponent<CharacterProgression>();
