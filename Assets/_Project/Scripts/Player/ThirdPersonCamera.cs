@@ -32,14 +32,15 @@ namespace TuTien
             if (Input.GetKey(KeyCode.Q)) yaw -= 90f * dt;
             if (Input.GetKey(KeyCode.E)) yaw += 90f * dt;
             if (Input.GetKeyDown(KeyCode.Tab)) ToggleMode();
-            if (Input.GetMouseButton(1)) { yaw += Input.GetAxis("Mouse X") * 3f; pitch = Mathf.Clamp(pitch - Input.GetAxis("Mouse Y") * 2f, 10f, 70f); }
-            float scroll = Input.GetAxis("Mouse ScrollWheel");
+            bool overPanel = HUD.BlocksPointer(Input.mousePosition);
+            if (!overPanel && Input.GetMouseButton(1)) { yaw += Input.GetAxis("Mouse X") * 3f; pitch = Mathf.Clamp(pitch - Input.GetAxis("Mouse Y") * 2f, 10f, 70f); }
+            float scroll = overPanel ? 0f : Input.GetAxis("Mouse ScrollWheel");
             if (topDown) topDownHeight = Mathf.Clamp(topDownHeight - scroll * 30f, 15f, 90f);
             else distance = Mathf.Clamp(distance - scroll * 8f, 4f, 20f);
             for (int i = 0; i < Input.touchCount; i++)
             {
                 var t = Input.GetTouch(i);
-                if (t.phase == TouchPhase.Moved && t.position.x > Screen.width * 0.5f && t.position.y > Screen.height * 0.3f)
+                if (t.phase == TouchPhase.Moved && !HUD.BlocksPointer(t.position) && t.position.x > Screen.width * 0.5f && t.position.y > Screen.height * 0.3f)
                     yaw += t.deltaPosition.x * 0.2f;
             }
         }

@@ -21,11 +21,16 @@ MonoBehaviour:
   slot: 4
   model: {fileID: 355312524381552382, guid: 1728c3ab437542645b6d0f5c37fdb912, type: 3}
   modelPos: {x: 0, y: 0, z: 0}
-  modelRot: {x: 0, y: 0, z: 0}
+  modelRot: {x: 0, y: 180, z: -90}
   modelScale: 1
   modelNu: {fileID: 0}
   modelParts: []
   tintStrength: 0
+  tayTraiPos: {x: 0, y: 0, z: 0}
+  tayTraiRot: {x: 0, y: 0, z: 0}
+  coVo: 1
+  icon: {fileID: 0}
+  iconPrefab: {fileID: 355312524381552382, guid: 1728c3ab437542645b6d0f5c37fdb912, type: 3}
   bonuses:
   - stat: 3
     value: 8

@@ -40,6 +40,44 @@ namespace TuTien
         /// <summary>Bảng che màn hình thì không cho bấm xuyên xuống nút đánh/kỹ năng.</summary>
         bool Modal { get { return panel != Panel.None && panel != Panel.Talk; } }
 
+        // ---------- Chặn bấm xuyên qua bảng ----------
+        static HUD current;
+        void Awake() { current = this; }
+
+        /// <summary>Vùng màn hình (toạ độ GUI) của bảng đang mở. Rỗng = không có bảng.</summary>
+        Rect PanelRect
+        {
+            get
+            {
+                switch (panel)
+                {
+                    case Panel.Inventory: return new Rect(vw / 2 - 400, 50, 800, 620);
+                    case Panel.Sect:
+                    case Panel.Ranking: return new Rect(vw / 2 - 330, 60, 660, 560);
+                    case Panel.Talk: return new Rect(vw / 2 - 260, 90, 520, 480);
+                    case Panel.Stats: return new Rect(vw / 2 - 360, 40, 720, 640);
+                    case Panel.Debug:
+                    case Panel.CongPhap:
+                    case Panel.Quest:
+                    case Panel.Territory:
+                    case Panel.Shop: return new Rect(vw / 2 - 330, 60, 660, 580);
+                    default: return new Rect();
+                }
+            }
+        }
+
+        /// <summary>Con trỏ / ngón tay (toạ độ màn hình) có đang nằm trên bảng không. Camera dùng để không xoay / zoom.</summary>
+        public static bool BlocksPointer(Vector2 screenPos)
+        {
+            return current != null && current.PanelRect.Contains(current.ToV(screenPos));
+        }
+
+        /// <summary>Nút nền: nếu bị bảng che thì không tạo nút, để cú bấm không lọt vào nó.</summary>
+        bool HudButton(Rect r, string text)
+        {
+            return !PanelRect.Overlaps(r) && GUI.Button(r, text, btn);
+        }
+
         // ---------- Update: input đa điểm chạm ----------
         void Update()
         {
@@ -60,6 +98,9 @@ namespace TuTien
                 if (Input.GetMouseButtonDown(0)) began.Add(ToV(Input.mousePosition));
             }
             if (creating) { actions.Clear(); return; }
+            Rect cover = PanelRect;
+            held.RemoveAll(p => cover.Contains(p));
+            began.RemoveAll(p => cover.Contains(p));
             PlayerController.InputLocked = typing;
             BuildActions();
 
@@ -184,8 +225,12 @@ namespace TuTien
             GUI.matrix = Matrix4x4.Scale(new Vector3(s, s, 1f));
             if (creating) { DrawCreator(pl); return; }
 
+            // màn hình chết / phi thăng phủ toàn bộ: đóng bảng để không bấm trúng nút bên dưới
+            bool overlay = GameManager.Instance.playerDead || GameManager.Instance.showEnding;
+            if (overlay) panel = Panel.None;
+
             DrawStatus(pl);
-            DrawTopBar();
+            if (!overlay) DrawTopBar();
             DrawLog();
             DrawControls(pl);
             DrawTribulation();
@@ -258,15 +303,15 @@ namespace TuTien
         void DrawTopBar()
         {
             float x = vw / 2 + 170; float y = 8; float w = 74, h = 34;
-            if (GUI.Button(new Rect(x, y, w, h), "Túi đồ", btn)) Toggle(Panel.Inventory);
-            if (GUI.Button(new Rect(x + w + 4, y, w, h), "Môn phái", btn)) Toggle(Panel.Sect);
-            if (GUI.Button(new Rect(x + (w + 4) * 2, y, w, h), "Xếp hạng", btn)) Toggle(Panel.Ranking);
-            if (GUI.Button(new Rect(x, y + 38, w, h), "Công pháp", btn)) Toggle(Panel.CongPhap);
-            if (GUI.Button(new Rect(x + w + 4, y + 38, w, h), "Nhiệm vụ", btn)) Toggle(Panel.Quest);
-            if (GUI.Button(new Rect(x + (w + 4) * 2, y + 38, w, h), "Lãnh thổ", btn)) Toggle(Panel.Territory);
-            if (GUI.Button(new Rect(x - (w + 4), y, w, h), "Camera", btn)) ThirdPersonCamera.Instance.ToggleMode();
-            if (GUI.Button(new Rect(8, vh - 40, 56, 32), "Lưu", btn)) SaveSystem.Save();
-            if (GUI.Button(new Rect(68, vh - 40, 56, 32), "Tải", btn)) SaveSystem.Load();
+            if (HudButton(new Rect(x, y, w, h), "Túi đồ")) Toggle(Panel.Inventory);
+            if (HudButton(new Rect(x + w + 4, y, w, h), "Môn phái")) Toggle(Panel.Sect);
+            if (HudButton(new Rect(x + (w + 4) * 2, y, w, h), "Xếp hạng")) Toggle(Panel.Ranking);
+            if (HudButton(new Rect(x, y + 38, w, h), "Công pháp")) Toggle(Panel.CongPhap);
+            if (HudButton(new Rect(x + w + 4, y + 38, w, h), "Nhiệm vụ")) Toggle(Panel.Quest);
+            if (HudButton(new Rect(x + (w + 4) * 2, y + 38, w, h), "Lãnh thổ")) Toggle(Panel.Territory);
+            if (HudButton(new Rect(x - (w + 4), y, w, h), "Camera")) ThirdPersonCamera.Instance.ToggleMode();
+            if (HudButton(new Rect(8, vh - 40, 56, 32), "Lưu")) SaveSystem.Save();
+            if (HudButton(new Rect(68, vh - 40, 56, 32), "Tải")) SaveSystem.Load();
         }
 
         void DrawLog()
