@@ -279,6 +279,7 @@ namespace TuTien
             combat.displayName = playerName;
 
             if (!go.TryGetComponent<Inventory>(out _)) go.AddComponent<Inventory>();
+            go.AddComponent<EquipmentVisual>();
             go.AddComponent<CharacterAnimationController>();
             var controller = go.AddComponent<PlayerController>();
 

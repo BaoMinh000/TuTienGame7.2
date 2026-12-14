@@ -23,6 +23,11 @@ namespace TuTien
         [TextArea] public string moTa;
         public int maxStack = 99;
         public EquipSlot slot;
+        [Header("Model trang bị")]
+        public GameObject model;
+        public Vector3 modelPos;
+        public Vector3 modelRot;
+        public float modelScale = 1f;
         public List<StatBonus> bonuses = new List<StatBonus>();
         [Header("Hiệu ứng khi dùng")]
         public float hoiHP;

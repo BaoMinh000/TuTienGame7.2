@@ -19,6 +19,10 @@ MonoBehaviour:
   moTa: "Thanh ki\u1EBFm s\u1EAFt cho tu s\u0129 nh\u1EADp m\xF4n."
   maxStack: 1
   slot: 4
+  model: {fileID: 0}
+  modelPos: {x: 0, y: 0, z: 0}
+  modelRot: {x: 0, y: 0, z: 0}
+  modelScale: 1
   bonuses:
   - stat: 3
     value: 8
@@ -31,3 +35,9 @@ MonoBehaviour:
   congPhapId: 
   giaBan: 80
   mau: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  canGather: 0
+  nodesPerRegion: 4
+  gatherAmount: 1
+  gatherLinhThach: 0
+  respawnTime: 45
+  nodePrefab: {fileID: 355312524381552382, guid: 1728c3ab437542645b6d0f5c37fdb912, type: 3}
