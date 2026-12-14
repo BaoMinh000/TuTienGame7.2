@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 567a9fa8ee02eb842824ff76a6559b6e, type: 3}
+  m_Name: dong_thuong_manh
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.RegionData
+  id: dong_thuong_manh
+  tenVung: "Th\u01B0\u01A1ng M\xE3nh \u0110\u1EA1i L\u1EE5c"
+  canhGioiDeNghi: "Luy\u1EC7n Kh\xED - Tr\xFAc C\u01A1"
+  linhKhiMultiplier: 1.4
+  center: {x: 80, y: 0, z: 0}
+  radius: 35
+  minTier: 2
+  maxTier: 7
+  monsterElement: 2
+  monsterName: "M\u1ED9c Y\xEAu"
+  mau: {r: 0.2, g: 0.6, b: 0.3, a: 1}
+  soLuongQuai: 9
+  dacSan:
+  - item: {fileID: 11400000, guid: 04a09a46b54cda04486f4dd697b4195c, type: 2}
+    soLuong: 14
+  - item: {fileID: 11400000, guid: 865a30cd9972e7f428e5fa13fb003ce2, type: 2}
+    soLuong: 5
+  - item: {fileID: 11400000, guid: ee803f044214ef4469dae9d6abd93955, type: 2}
+    soLuong: 3
+  - item: {fileID: 11400000, guid: a87c2fefeced6fa4d891648ff5b4340c, type: 2}
+    soLuong: 1

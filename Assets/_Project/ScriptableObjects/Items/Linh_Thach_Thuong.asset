@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da4fc2a35af43ec4ab72fad1e0a823b6, type: 3}
+  m_Name: Linh_Thach_Thuong
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.ItemData
+  id: linh_thach_thuong
+  tenItem: "Linh th\u1EA1ch thuong"
+  type: 9
+  doHiem: 4
+  moTa: "Vi\xEAn linh th\u1EA1ch ph\u1EA9m ch\u1EA5t th\u01B0\u1EE3ng h\u1EA1ng, k\u1EBFt tinh linh kh\xED n\u1ED3ng \u0111\u1EADm. B\xE1n l\u1EA5y gi\xE1 cao ho\u1EB7c h\u1EA5p th\u1EE5 \u0111\u1EC3 \u0111\u1ED9t ph\xE1 tu vi."
+  maxStack: 99
+  slot: 0
+  bonuses: []
+  hoiHP: 0
+  expThuong: 3000
+  bonusDotPha: 0
+  danDoc: 0
+  giaiDoc: 0
+  congPhapId: 
+  giaBan: 1000
+  mau: {r: 1, g: 0.72156864, b: 0, a: 1}
+  canGather: 1
+  nodesPerRegion: 0
+  gatherAmount: 1
+  gatherLinhThach: 0
+  respawnTime: 2400
+  nodePrefab: {fileID: 7405846476849542632, guid: 195c8190a98846c4c85b42bbafccfcbd, type: 3}
