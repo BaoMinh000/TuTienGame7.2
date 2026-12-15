@@ -46,6 +46,7 @@ namespace TuTien
         public List<QuestData> quests = new List<QuestData>();
         public List<string> finishedQuests = new List<string>();
         public List<OwnerEntry> territory = new List<OwnerEntry>();
+        public string mapExplored; public bool hasWaypoint; public Vector3 waypoint;   // bản đồ
         public int petStage, petLevel; public float petExp, petHappiness;
     }
 
@@ -84,6 +85,7 @@ namespace TuTien
             foreach (var s in p.Inventory.slots) if (!s.IsEmpty) d.items.Add(ToEntry(s));
             foreach (var kv in p.Inventory.equipped) d.equipped.Add(new EquipEntry { slot = kv.Key, item = ToEntry(kv.Value) });
             d.danDoc = prog.danDoc;
+            MapSystem.Instance.WriteTo(d);
             d.learnedCongPhap = new List<string>(p.CongPhap.learned); d.activeCongPhap = p.CongPhap.activeId;
             d.quests = new List<QuestData>(QuestManager.Instance.active);
             d.finishedQuests = new List<string>(QuestManager.Instance.finished);
@@ -145,6 +147,7 @@ namespace TuTien
             foreach (var e in d.equipped) inv.equipped[e.slot] = FromEntry(e.item);
             inv.ReapplyAllEquipment();
             prog.danDoc = d.danDoc;
+            MapSystem.Instance.ReadFrom(d);
             p.CongPhap.learned = d.learnedCongPhap != null && d.learnedCongPhap.Count > 0 ? new List<string>(d.learnedCongPhap) : new List<string> { "tho_nap_quyet" };
             p.CongPhap.activeId = string.IsNullOrEmpty(d.activeCongPhap) ? "tho_nap_quyet" : d.activeCongPhap;
             p.CongPhap.Reapply(); p.InvalidateLoadout();

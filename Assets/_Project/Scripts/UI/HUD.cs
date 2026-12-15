@@ -11,7 +11,7 @@ namespace TuTien
     /// </summary>
     public partial class HUD : MonoBehaviour
     {
-        enum Panel { None, Inventory, Sect, Ranking, Talk, Debug, CongPhap, Quest, Territory, Shop, Creator, Stats }
+        enum Panel { None, Inventory, Sect, Ranking, Talk, Debug, CongPhap, Quest, Territory, Shop, Creator, Stats, Map }
 
         class ActionButton { public Rect rect; public string label; public Action action; public Func<string> dynamicLabel; }
 
@@ -60,6 +60,7 @@ namespace TuTien
                     case Panel.CongPhap:
                     case Panel.Quest:
                     case Panel.Territory:
+                    case Panel.Map:
                     case Panel.Shop: return new Rect(vw / 2 - 330, 60, 660, 580);
                     default: return new Rect();
                 }
@@ -135,6 +136,7 @@ namespace TuTien
             if (Input.GetKeyDown(KeyCode.K)) Toggle(Panel.CongPhap);
             if (Input.GetKeyDown(KeyCode.J)) Toggle(Panel.Quest);
             if (Input.GetKeyDown(KeyCode.L)) Toggle(Panel.Territory);
+            if (Input.GetKeyDown(KeyCode.N)) Toggle(Panel.Map);
             if (Input.GetKeyDown(KeyCode.G)) OpenTalk();
             helpTimer -= Time.deltaTime;
 
@@ -233,8 +235,9 @@ namespace TuTien
             if (!overlay) DrawTopBar();
             DrawLog();
             DrawControls(pl);
+            if (!overlay) DrawMinimap(pl);
             DrawTribulation();
-            if (helpTimer > 0) GUI.Label(new Rect(vw / 2 - 360, vh - 60, 720, 50), "WASD di chuyển · Space đánh · V nhảy · 1/2 kỹ năng · C tu luyện · B đột phá · T khế ước · M cưỡi · H đan · G nói chuyện · I túi đồ · P môn phái · F xếp hạng · Tab camera · Q/E xoay · F1 debug", small);
+            if (helpTimer > 0) GUI.Label(new Rect(vw / 2 - 360, vh - 60, 720, 50), "WASD di chuyển · Space đánh · V nhảy · 1/2 kỹ năng · C tu luyện · B đột phá · T khế ước · M cưỡi · H đan · G nói chuyện · I túi đồ · P môn phái · F xếp hạng · N bản đồ · Tab camera · Q/E xoay · F1 debug", small);
 
             switch (panel)
             {
@@ -248,6 +251,7 @@ namespace TuTien
                 case Panel.Territory: DrawTerritory(pl); break;
                 case Panel.Shop: DrawShop(pl); break;
                 case Panel.Stats: DrawStats(pl); break;
+                case Panel.Map: DrawMap(pl); break;
             }
             if (Event.current.type == EventType.Repaint) typing = GUIUtility.keyboardControl != 0 && panel != Panel.None;
             if (panel == Panel.None) GUIUtility.keyboardControl = 0;
@@ -306,6 +310,7 @@ namespace TuTien
             if (HudButton(new Rect(x, y, w, h), "Túi đồ")) Toggle(Panel.Inventory);
             if (HudButton(new Rect(x + w + 4, y, w, h), "Môn phái")) Toggle(Panel.Sect);
             if (HudButton(new Rect(x + (w + 4) * 2, y, w, h), "Xếp hạng")) Toggle(Panel.Ranking);
+            if (HudButton(new Rect(x + (w + 4) * 3, y, w, h), "Bản đồ")) Toggle(Panel.Map);
             if (HudButton(new Rect(x, y + 38, w, h), "Công pháp")) Toggle(Panel.CongPhap);
             if (HudButton(new Rect(x + w + 4, y + 38, w, h), "Nhiệm vụ")) Toggle(Panel.Quest);
             if (HudButton(new Rect(x + (w + 4) * 2, y + 38, w, h), "Lãnh thổ")) Toggle(Panel.Territory);
