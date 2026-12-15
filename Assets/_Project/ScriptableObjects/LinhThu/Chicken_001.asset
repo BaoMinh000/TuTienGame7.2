@@ -26,3 +26,18 @@ MonoBehaviour:
   mau: {r: 1, g: 0.6, b: 0.2, a: 1}
   kichThuoc: {x: 0.5, y: 0.5, z: 0.5}
   hinhDang: 0
+  moTa: "G\u00E0 linh m\u00E0o \u0111\u1ECF nh\u01B0 l\u1EEDa, quen s\u1ED1ng quanh Trung Ch\u00E2u. Hi\u1EC1n, bi\u1EBFt t\u00ECm linh th\u1EA3o gi\u00FAp ch\u1EE7."
+  model: {fileID: 919132149155446097, guid: c0f57081bcadd004294e23007d6427ff, type: 3}
+  chieuCao: 0.6
+  scale: 1
+  yaw: 0
+  mauNhuom: {r: 1, g: 1, b: 1, a: 1}
+  tintStrength: 0
+  clipDung: {fileID: -4410364115441826551, guid: c0f57081bcadd004294e23007d6427ff, type: 3}
+  clipDi: {fileID: 3158070147111159031, guid: c0f57081bcadd004294e23007d6427ff, type: 3}
+  clipChay: {fileID: -948669717926809901, guid: c0f57081bcadd004294e23007d6427ff, type: 3}
+  dacTrungMoTa: "+4 May m\u1EAFn"
+  dacTrung:
+  - stat: 8
+    value: 4
+    mod: 100

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ace43ecd30f9194988e8e682d9ef0de, type: 3}
+  m_Name: doc_hoa_linh_mieu
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.LinhThuData
+  id: doc_hoa_linh_mieu
+  tenLinhThu: "\u0110\u1ED9c H\u1ECFa Linh Mi\u00EAu"
+  phamCap: 1
+  vaiTro: 1
+  element: 4
+  tocDoDi: 2.2
+  tocDoChay: 9.5
+  tocDoXoay: 250
+  doCaoNhay: 8
+  ngoTinh: 4
+  hp: 100
+  mau: {r: 0.8, g: 0.3, b: 0.5, a: 1}
+  kichThuoc: {x: 0.6, y: 0.7, z: 1}
+  hinhDang: 1
+  moTa: "M\u00E8o linh h\u1EA5p th\u1EE5 \u0111\u1ED9c h\u1ECFa \u0111\u1EA7m l\u1EA7y, m\u00F3ng t\u1ECFa kh\u00F3i \u0111\u1ECF t\u00EDm. G\u00E2y s\u00E1t th\u01B0\u01A1ng cao nh\u01B0ng m\u00E1u m\u1ECFng."
+  model: {fileID: 919132149155446097, guid: 7f8f603e9f82c6d469341c744c6ca664, type: 3}
+  chieuCao: 0.65
+  scale: 1.1
+  yaw: 0
+  mauNhuom: {r: 0.8, g: 0.3, b: 0.5, a: 1}
+  tintStrength: 0.7
+  clipDung: {fileID: 8577818109400774170, guid: 7f8f603e9f82c6d469341c744c6ca664, type: 3}
+  clipDi: {fileID: -5156239905007698629, guid: 7f8f603e9f82c6d469341c744c6ca664, type: 3}
+  clipChay: {fileID: 2428467827692170992, guid: 7f8f603e9f82c6d469341c744c6ca664, type: 3}
+  dacTrungMoTa: "+4 C\u00F4ng, +2% B\u1EA1o k\u00EDch"
+  dacTrung:
+  - stat: 3
+    value: 4
+    mod: 100
+  - stat: 6
+    value: 0.02
+    mod: 100

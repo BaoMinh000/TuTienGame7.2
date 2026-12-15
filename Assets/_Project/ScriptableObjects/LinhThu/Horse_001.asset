@@ -26,3 +26,18 @@ MonoBehaviour:
   mau: {r: 0.7, g: 0.2, b: 0.1, a: 1}
   kichThuoc: {x: 0.9, y: 1.1, z: 1.8}
   hinhDang: 1
+  moTa: "Ng\u1EF1a l\u00F4ng \u0111\u1ECF nh\u01B0 sao mai, th\u00FA c\u01B0\u1EE1i h\u1EE3p Nam C\u01B0\u01A1ng n\u00F3ng b\u1EE9c, ch\u1ECBu \u0111\u01B0\u1EE3c \u0111\u1ED9c kh\u00ED v\u00E0 s\u1EE9c n\u00F3ng."
+  model: {fileID: 919132149155446097, guid: e80a2110e9c43344196449cf2b35a040, type: 3}
+  chieuCao: 1.8
+  scale: 1
+  yaw: 0
+  mauNhuom: {r: 1, g: 1, b: 1, a: 1}
+  tintStrength: 0
+  clipDung: {fileID: 417009209116293431, guid: e80a2110e9c43344196449cf2b35a040, type: 3}
+  clipDi: {fileID: -7752431960413731599, guid: e80a2110e9c43344196449cf2b35a040, type: 3}
+  clipChay: {fileID: 8284725218363148905, guid: e80a2110e9c43344196449cf2b35a040, type: 3}
+  dacTrungMoTa: "+50 Sinh l\u1EF1c t\u1ED1i \u0111a"
+  dacTrung:
+  - stat: 0
+    value: 50
+    mod: 100

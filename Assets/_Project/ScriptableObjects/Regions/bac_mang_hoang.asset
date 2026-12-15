@@ -42,3 +42,13 @@ MonoBehaviour:
     soLuong: 2
   - monster: {fileID: 11400000, guid: 0acd071aa31f5b678154cdc0edbd4dac, type: 2}
     soLuong: 1
+  linhThu:
+  - linhThu: {fileID: 11400000, guid: 7517aa7316ae0fb4695b7aa60206684b, type: 2}
+    soLuong: 1
+    tyLe: 0.5
+  - linhThu: {fileID: 11400000, guid: 45f882ebaa050364e87e316da9c2fffe, type: 2}
+    soLuong: 1
+    tyLe: 1
+  - linhThu: {fileID: 11400000, guid: 433982dee6f556ebaf549602cbd1afe0, type: 2}
+    soLuong: 2
+    tyLe: 1

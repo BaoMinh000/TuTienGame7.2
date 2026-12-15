@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ace43ecd30f9194988e8e682d9ef0de, type: 3}
+  m_Name: sa_linh_khuyen
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.LinhThuData
+  id: sa_linh_khuyen
+  tenLinhThu: "Sa Linh Khuy\u1EC3n"
+  phamCap: 0
+  vaiTro: 1
+  element: 5
+  tocDoDi: 2.6
+  tocDoChay: 7.5
+  tocDoXoay: 200
+  doCaoNhay: 6.5
+  ngoTinh: 2
+  hp: 125
+  mau: {r: 0.85, g: 0.7, b: 0.4, a: 1}
+  kichThuoc: {x: 0.6, y: 0.7, z: 1}
+  hinhDang: 1
+  moTa: "Ch\u00F3 linh sa m\u1EA1c, l\u00F4ng m\u00E0u c\u00E1t, quen \u0111\u00E0o \u0111\u00E1 t\u00ECm kho\u00E1ng. Ph\u00F2ng th\u1EE7 ch\u1EAFc, h\u1EE3p \u0111i hoang m\u1EA1c."
+  model: {fileID: 919132149155446097, guid: ff019a873973c9a45ac32102d1fda84b, type: 3}
+  chieuCao: 0.9
+  scale: 1
+  yaw: 0
+  mauNhuom: {r: 0.85, g: 0.7, b: 0.4, a: 1}
+  tintStrength: 0.6
+  clipDung: {fileID: -6010047484484253120, guid: ff019a873973c9a45ac32102d1fda84b, type: 3}
+  clipDi: {fileID: -3231810808582721066, guid: ff019a873973c9a45ac32102d1fda84b, type: 3}
+  clipChay: {fileID: -5707816420413714838, guid: ff019a873973c9a45ac32102d1fda84b, type: 3}
+  dacTrungMoTa: "+4 Th\u1EE7"
+  dacTrung:
+  - stat: 4
+    value: 4
+    mod: 100

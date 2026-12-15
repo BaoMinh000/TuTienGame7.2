@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ace43ecd30f9194988e8e682d9ef0de, type: 3}
+  m_Name: thanh_moc_linh_ma
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.LinhThuData
+  id: thanh_moc_linh_ma
+  tenLinhThu: "Thanh M\u1ED9c Linh M\u00E3"
+  phamCap: 1
+  vaiTro: 0
+  element: 2
+  tocDoDi: 4
+  tocDoChay: 12
+  tocDoXoay: 130
+  doCaoNhay: 5
+  ngoTinh: 3
+  hp: 240
+  mau: {r: 0.4, g: 0.75, b: 0.35, a: 1}
+  kichThuoc: {x: 0.6, y: 0.7, z: 1}
+  hinhDang: 1
+  moTa: "Ng\u1EF1a linh s\u1ED1ng gi\u1EEFa \u0111\u1ED3ng c\u1ECF Th\u01B0\u01A1ng M\u00E3nh, b\u1EDDm qu\u1EA5n d\u00E2y leo xanh. Th\u00FA c\u01B0\u1EE1i nhanh v\u00E0 b\u1EC1n c\u1EE7a v\u00F9ng r\u1EEBng."
+  model: {fileID: 919132149155446097, guid: e80a2110e9c43344196449cf2b35a040, type: 3}
+  chieuCao: 1.8
+  scale: 1
+  yaw: 0
+  mauNhuom: {r: 0.5, g: 0.8, b: 0.3, a: 1}
+  tintStrength: 0.5
+  clipDung: {fileID: 417009209116293431, guid: e80a2110e9c43344196449cf2b35a040, type: 3}
+  clipDi: {fileID: -7752431960413731599, guid: e80a2110e9c43344196449cf2b35a040, type: 3}
+  clipChay: {fileID: 8284725218363148905, guid: e80a2110e9c43344196449cf2b35a040, type: 3}
+  dacTrungMoTa: "+60 Sinh l\u1EF1c t\u1ED1i \u0111a"
+  dacTrung:
+  - stat: 0
+    value: 60
+    mod: 100

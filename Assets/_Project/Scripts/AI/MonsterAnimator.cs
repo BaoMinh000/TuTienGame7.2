@@ -13,21 +13,33 @@ namespace TuTien
     {
         PlayableGraph graph;
         AnimationMixerPlayable mixer;
-        bool built, stopped;
+        bool built, stopped, looked;
         int count;
         readonly float[] weights = new float[3];
         EnemyAI ai;
         CharacterCombat combat;
 
+        float runAt = 2.2f, speed, smoothSpeed;
+        Vector3 lastPos;
+
         public void Setup(GameObject model, MonsterData d)
         {
-            if (model == null || d == null) return;
+            if (d == null) return;
+            Setup(model, d.clipDung, d.clipDi, d.clipChay, 0f);
+        }
+
+        /// <summary>Dùng chung cho quái và linh thú. runAtSpeed = tốc độ (m/s) từ đó chuyển sang clip chạy; 0 = tự tính.</summary>
+        public void Setup(GameObject model, AnimationClip dung, AnimationClip di, AnimationClip chay, float runAtSpeed)
+        {
+            if (model == null) return;
+            if (runAtSpeed > 0f) runAt = runAtSpeed;
+            lastPos = transform.position;
             var animator = model.GetComponentInChildren<Animator>();
             if (animator == null) animator = model.AddComponent<Animator>();
             animator.applyRootMotion = false;
             animator.runtimeAnimatorController = null;
 
-            var clips = new[] { d.clipDung, d.clipDi != null ? d.clipDi : d.clipDung, d.clipChay != null ? d.clipChay : d.clipDi };
+            var clips = new[] { dung, di != null ? di : dung, chay != null ? chay : di };
             if (clips[0] == null) clips[0] = clips[1];
             if (clips[1] == null) return;
             if (clips[2] == null) clips[2] = clips[1];
@@ -52,13 +64,23 @@ namespace TuTien
         void Update()
         {
             if (!built || stopped) return;
-            if (ai == null) ai = GetComponent<EnemyAI>();
-            if (combat == null) combat = GetComponent<CharacterCombat>();
+            if (!looked) { ai = GetComponent<EnemyAI>(); combat = GetComponent<CharacterCombat>(); looked = true; }
             if (combat != null && !combat.IsAlive) { graph.Stop(); stopped = true; return; }
 
-            float speed = ai != null ? ai.CurrentSpeed : 0f;
-            float runAt = ai != null ? ai.moveSpeed * 0.7f : 2.2f;
-            int want = speed < 0.05f ? 0 : (speed < runAt ? 1 : 2);
+            float spd, run;
+            if (ai != null) { spd = ai.CurrentSpeed; run = ai.moveSpeed * 0.7f; }
+            else
+            {
+                // Không có EnemyAI (vd linh thú): suy ra tốc độ từ quãng đường di chuyển
+                Vector3 p = transform.position;
+                float dt = Mathf.Max(Time.deltaTime, 0.0001f);
+                float inst = new Vector2(p.x - lastPos.x, p.z - lastPos.z).magnitude / dt;
+                lastPos = p;
+                smoothSpeed = Mathf.Lerp(smoothSpeed, inst, Mathf.Clamp01(dt * 8f));
+                spd = smoothSpeed; run = runAt;
+            }
+            speed = spd;
+            int want = spd < 0.15f ? 0 : (spd < run ? 1 : 2);
             float k = Time.deltaTime * 6f;
             for (int i = 0; i < count; i++)
             {

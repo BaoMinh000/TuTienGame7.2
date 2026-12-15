@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ace43ecd30f9194988e8e682d9ef0de, type: 3}
+  m_Name: kim_vu_linh_ke
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.LinhThuData
+  id: kim_vu_linh_ke
+  tenLinhThu: "Kim V\u0169 Linh K\u00EA"
+  phamCap: 1
+  vaiTro: 2
+  element: 1
+  tocDoDi: 1.6
+  tocDoChay: 4.5
+  tocDoXoay: 220
+  doCaoNhay: 2
+  ngoTinh: 3
+  hp: 80
+  mau: {r: 0.95, g: 0.8, b: 0.3, a: 1}
+  kichThuoc: {x: 0.6, y: 0.7, z: 1}
+  hinhDang: 1
+  moTa: "G\u00E0 linh l\u00F4ng v\u00E0ng c\u1EE9ng nh\u01B0 kim lo\u1EA1i, t\u00ECm kho\u00E1ng th\u1EA1ch r\u1EA5t gi\u1ECFi. Mang l\u1EA1i v\u1EADn may cho ch\u1EE7."
+  model: {fileID: 919132149155446097, guid: c0f57081bcadd004294e23007d6427ff, type: 3}
+  chieuCao: 0.65
+  scale: 1.2
+  yaw: 0
+  mauNhuom: {r: 0.95, g: 0.8, b: 0.3, a: 1}
+  tintStrength: 0.7
+  clipDung: {fileID: -4410364115441826551, guid: c0f57081bcadd004294e23007d6427ff, type: 3}
+  clipDi: {fileID: 3158070147111159031, guid: c0f57081bcadd004294e23007d6427ff, type: 3}
+  clipChay: {fileID: -948669717926809901, guid: c0f57081bcadd004294e23007d6427ff, type: 3}
+  dacTrungMoTa: "+2% B\u1EA1o k\u00EDch, +4 May m\u1EAFn"
+  dacTrung:
+  - stat: 6
+    value: 0.02
+    mod: 100
+  - stat: 8
+    value: 4
+    mod: 100

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ace43ecd30f9194988e8e682d9ef0de, type: 3}
+  m_Name: tuyet_linh_khuyen
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.LinhThuData
+  id: tuyet_linh_khuyen
+  tenLinhThu: "Tuy\u1EBFt Linh Khuy\u1EC3n"
+  phamCap: 1
+  vaiTro: 1
+  element: 3
+  tocDoDi: 2.8
+  tocDoChay: 8
+  tocDoXoay: 200
+  doCaoNhay: 6.5
+  ngoTinh: 3
+  hp: 130
+  mau: {r: 0.85, g: 0.92, b: 1, a: 1}
+  kichThuoc: {x: 0.6, y: 0.7, z: 1}
+  hinhDang: 1
+  moTa: "Ch\u00F3 linh l\u00F4ng tr\u1EAFng nh\u01B0 tuy\u1EBFt, b\u1EA7u b\u1EA1n c\u1EE7a ng\u01B0\u1EDDi \u0111i s\u0103n \u1EDF B\u1EAFc Mang. C\u1EAFn b\u0103ng gi\u00E1 l\u00E0m k\u1EBB \u0111\u1ECBch ch\u1EADm l\u1EA1i."
+  model: {fileID: 919132149155446097, guid: ff019a873973c9a45ac32102d1fda84b, type: 3}
+  chieuCao: 0.9
+  scale: 1.1
+  yaw: 0
+  mauNhuom: {r: 0.85, g: 0.92, b: 1, a: 1}
+  tintStrength: 0.7
+  clipDung: {fileID: -6010047484484253120, guid: ff019a873973c9a45ac32102d1fda84b, type: 3}
+  clipDi: {fileID: -3231810808582721066, guid: ff019a873973c9a45ac32102d1fda84b, type: 3}
+  clipChay: {fileID: -5707816420413714838, guid: ff019a873973c9a45ac32102d1fda84b, type: 3}
+  dacTrungMoTa: "+4 Th\u1EE7"
+  dacTrung:
+  - stat: 4
+    value: 4
+    mod: 100

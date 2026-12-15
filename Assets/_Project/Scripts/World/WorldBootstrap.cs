@@ -204,9 +204,27 @@ namespace TuTien
                     }
                 }
             }
-            // Linh thú hoang dã quanh Trung Châu
+            // Linh thú hoang dã đặc trưng của từng vùng
+            var placed = new HashSet<string>();
+            foreach (var r in db.regions)
+            {
+                if (r.linhThu == null) continue;
+                foreach (var e in r.linhThu)
+                {
+                    if (e == null || e.linhThu == null) continue;
+                    placed.Add(e.linhThu.id);
+                    for (int i = 0; i < e.soLuong; i++)
+                    {
+                        if (UnityEngine.Random.value > e.tyLe) continue;   // thú hiếm: không phải lần nào cũng có
+                        Vector2 p = UnityEngine.Random.insideUnitCircle * r.radius * 0.8f;
+                        CharacterFactory.CreateLinhThu(e.linhThu, r.center + new Vector3(p.x, 0, p.y));
+                    }
+                }
+            }
+            // Linh thú chưa gán cho vùng nào: rải quanh Trung Châu như cũ
             foreach (var d in db.linhThu)
             {
+                if (d == null || placed.Contains(d.id)) continue;
                 Vector2 p = UnityEngine.Random.insideUnitCircle * 25f;
                 CharacterFactory.CreateLinhThu(d, new Vector3(p.x, 0, p.y));
             }

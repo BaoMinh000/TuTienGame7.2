@@ -138,6 +138,10 @@ namespace TuTien
                 case LinhThuRole.HoTro:
                     appliedExpBonus = 0.02f * data.ngoTinh * f; owner.Progression.expBonusPercent += appliedExpBonus; break;
             }
+            // Đặc trưng riêng của loài (theo vùng)
+            if (data.dacTrung != null)
+                foreach (var b in data.dacTrung)
+                    stats.AddModifier(b.stat, new StatModifier(b.value * f, b.mod, statSource));
             owner.Combat.Health.RefreshMax();
         }
 

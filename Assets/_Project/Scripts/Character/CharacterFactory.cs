@@ -495,9 +495,21 @@ namespace TuTien
 
         public static GameObject CreateLinhThu(LinhThuData d, Vector3 pos)
         {
-            var prefab = PickRandom(s_linhThuPrefabs);
+            var prefab = d.model == null ? PickRandom(s_linhThuPrefabs) : null;
             GameObject go;
-            if (prefab != null)
+            float labelY = 1.4f;
+            if (d.model != null)
+            {
+                // Model riêng của loài: gốc ở chân, nhuộm màu theo vùng, chạy clip đứng/đi/chạy
+                go = new GameObject(d.tenLinhThu);
+                go.transform.position = Ground.Snap(new Vector3(pos.x, 0f, pos.z));
+                var lm = CharacterVisual.Attach(go, d.model, d.chieuCao, d.yaw);
+                if (d.scale > 0f && !Mathf.Approximately(d.scale, 1f)) go.transform.localScale *= d.scale;
+                if (d.tintStrength > 0f) CharacterVisual.Tint(lm, d.mauNhuom, d.tintStrength);
+                if (d.clipDi != null) go.AddComponent<MonsterAnimator>().Setup(lm, d.clipDung, d.clipDi, d.clipChay, (d.tocDoDi + d.tocDoChay) * 0.5f);
+                if (d.chieuCao > 0f) labelY = d.chieuCao + 0.4f;
+            }
+            else if (prefab != null)
             {
                 go = UnityEngine.Object.Instantiate(prefab, Ground.Snap(new Vector3(pos.x, 0f, pos.z)), Quaternion.identity);
                 go.name = d.tenLinhThu;
@@ -511,7 +523,7 @@ namespace TuTien
                 ? existingC
                 : go.AddComponent<LinhThuController>();
             c.Setup(d, go.transform.position);
-            Fx.MakeLabel(d.tenLinhThu, go.transform, new Vector3(0, 1.4f, 0), new Color(0.6f, 1f, 0.9f), 0.08f);
+            Fx.MakeLabel(d.tenLinhThu, go.transform, new Vector3(0, labelY, 0), new Color(0.6f, 1f, 0.9f), 0.08f);
             return go;
         }
 

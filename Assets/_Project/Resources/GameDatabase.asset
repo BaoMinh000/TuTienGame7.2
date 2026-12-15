@@ -94,6 +94,15 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 41b36e7e6f7716c48bde99716863d73f, type: 2}
   - {fileID: 11400000, guid: 45f882ebaa050364e87e316da9c2fffe, type: 2}
   - {fileID: 11400000, guid: 7517aa7316ae0fb4695b7aa60206684b, type: 2}
+  - {fileID: 11400000, guid: 5761ae06f21b5907b38c958753a04316, type: 2}
+  - {fileID: 11400000, guid: 946fa7c74a7a5221b156178aa8b5677a, type: 2}
+  - {fileID: 11400000, guid: c081d9b11c3154c2aa4b0b027bf8d688, type: 2}
+  - {fileID: 11400000, guid: 433982dee6f556ebaf549602cbd1afe0, type: 2}
+  - {fileID: 11400000, guid: 06c26d5b298d54dfa11a6236abd71d3a, type: 2}
+  - {fileID: 11400000, guid: 7f1baf905be15f4f8f690e344a9894b9, type: 2}
+  - {fileID: 11400000, guid: 87b27be7d7a25e44b4b97d5deaffe7ef, type: 2}
+  - {fileID: 11400000, guid: ba7ba4f3d7bc50b5934481ab5c574f57, type: 2}
+  - {fileID: 11400000, guid: 239c707b43185e5f9c4403b1c0708eab, type: 2}
   factions:
   - {fileID: 11400000, guid: ce2a9c6034b1cc04eb523d521540188c, type: 2}
   - {fileID: 11400000, guid: 7f88622077a87694daa01c3c7ff43e6f, type: 2}
