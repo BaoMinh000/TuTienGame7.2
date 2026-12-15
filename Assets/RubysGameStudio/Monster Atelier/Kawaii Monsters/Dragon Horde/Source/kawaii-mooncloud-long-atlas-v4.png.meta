@@ -1,0 +1,1801 @@
+fileFormatVersion: 2
+guid: 5583483452b29ca49aacaa43d3875d35
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7126223830645030474
+    second: kawaii-mooncloud-long-atlas-v4_0
+  - first:
+      213: 1293660191759832525
+    second: kawaii-mooncloud-long-atlas-v4_1
+  - first:
+      213: 5775306052451894579
+    second: kawaii-mooncloud-long-atlas-v4_2
+  - first:
+      213: 5419180138603522114
+    second: kawaii-mooncloud-long-atlas-v4_3
+  - first:
+      213: 7429778586741473780
+    second: kawaii-mooncloud-long-atlas-v4_4
+  - first:
+      213: -4979153092143002561
+    second: kawaii-mooncloud-long-atlas-v4_5
+  - first:
+      213: 6652037473894071112
+    second: kawaii-mooncloud-long-atlas-v4_6
+  - first:
+      213: 3480921556365389614
+    second: kawaii-mooncloud-long-atlas-v4_7
+  - first:
+      213: -8707402293942647685
+    second: kawaii-mooncloud-long-atlas-v4_8
+  - first:
+      213: 1611761966360449337
+    second: kawaii-mooncloud-long-atlas-v4_9
+  - first:
+      213: 5931060698626366434
+    second: kawaii-mooncloud-long-atlas-v4_10
+  - first:
+      213: -7093900664121694053
+    second: kawaii-mooncloud-long-atlas-v4_11
+  - first:
+      213: 4977352850002250089
+    second: kawaii-mooncloud-long-atlas-v4_12
+  - first:
+      213: 5259041985002455743
+    second: kawaii-mooncloud-long-atlas-v4_13
+  - first:
+      213: -7400601462991617486
+    second: kawaii-mooncloud-long-atlas-v4_14
+  - first:
+      213: 5382905020985706061
+    second: kawaii-mooncloud-long-atlas-v4_15
+  - first:
+      213: -7564193153973084694
+    second: kawaii-mooncloud-long-atlas-v4_16
+  - first:
+      213: 6384229174165290515
+    second: kawaii-mooncloud-long-atlas-v4_17
+  - first:
+      213: 1509110144186174223
+    second: kawaii-mooncloud-long-atlas-v4_18
+  - first:
+      213: 2489207003043963876
+    second: kawaii-mooncloud-long-atlas-v4_19
+  - first:
+      213: 2944126078229003873
+    second: kawaii-mooncloud-long-atlas-v4_20
+  - first:
+      213: 5150795744298560556
+    second: kawaii-mooncloud-long-atlas-v4_21
+  - first:
+      213: 6544793096590842848
+    second: kawaii-mooncloud-long-atlas-v4_22
+  - first:
+      213: -808943708879025814
+    second: kawaii-mooncloud-long-atlas-v4_23
+  - first:
+      213: -9091742605235058844
+    second: kawaii-mooncloud-long-atlas-v4_24
+  - first:
+      213: 845969791726207452
+    second: kawaii-mooncloud-long-atlas-v4_25
+  - first:
+      213: 3010629429482022643
+    second: kawaii-mooncloud-long-atlas-v4_26
+  - first:
+      213: -3441358298680300520
+    second: kawaii-mooncloud-long-atlas-v4_27
+  - first:
+      213: -7020537023847918525
+    second: kawaii-mooncloud-long-atlas-v4_28
+  - first:
+      213: -5101095720241352626
+    second: kawaii-mooncloud-long-atlas-v4_29
+  - first:
+      213: -7733197688204876898
+    second: kawaii-mooncloud-long-atlas-v4_30
+  - first:
+      213: -8721384145250627978
+    second: kawaii-mooncloud-long-atlas-v4_31
+  - first:
+      213: 3027115588266029839
+    second: kawaii-mooncloud-long-atlas-v4_32
+  - first:
+      213: 5748256799439124713
+    second: kawaii-mooncloud-long-atlas-v4_33
+  - first:
+      213: 7963443846951144863
+    second: kawaii-mooncloud-long-atlas-v4_34
+  - first:
+      213: 904145016809749017
+    second: kawaii-mooncloud-long-atlas-v4_35
+  - first:
+      213: 96257400018709237
+    second: kawaii-mooncloud-long-atlas-v4_36
+  - first:
+      213: 216412493593652199
+    second: kawaii-mooncloud-long-atlas-v4_37
+  - first:
+      213: 6757335386209864941
+    second: kawaii-mooncloud-long-atlas-v4_38
+  - first:
+      213: 1443905735368278375
+    second: kawaii-mooncloud-long-atlas-v4_39
+  - first:
+      213: 482523526061404202
+    second: kawaii-mooncloud-long-atlas-v4_40
+  - first:
+      213: 517506738929243335
+    second: kawaii-mooncloud-long-atlas-v4_41
+  - first:
+      213: -3946266822922888147
+    second: kawaii-mooncloud-long-atlas-v4_42
+  - first:
+      213: -4301732485767795776
+    second: kawaii-mooncloud-long-atlas-v4_43
+  - first:
+      213: -5745283553732087823
+    second: kawaii-mooncloud-long-atlas-v4_44
+  - first:
+      213: 5892339691461527764
+    second: kawaii-mooncloud-long-atlas-v4_45
+  - first:
+      213: -2398382048807410829
+    second: kawaii-mooncloud-long-atlas-v4_46
+  - first:
+      213: -3264697092505708970
+    second: kawaii-mooncloud-long-atlas-v4_47
+  - first:
+      213: -158907948966448649
+    second: kawaii-mooncloud-long-atlas-v4_48
+  - first:
+      213: 5424307243102578635
+    second: kawaii-mooncloud-long-atlas-v4_49
+  - first:
+      213: 2168482753123472383
+    second: kawaii-mooncloud-long-atlas-v4_50
+  - first:
+      213: 8610993676562373850
+    second: kawaii-mooncloud-long-atlas-v4_51
+  - first:
+      213: -2958243954134232302
+    second: kawaii-mooncloud-long-atlas-v4_52
+  - first:
+      213: 1776381667323514534
+    second: kawaii-mooncloud-long-atlas-v4_53
+  - first:
+      213: -1062153525022699949
+    second: kawaii-mooncloud-long-atlas-v4_54
+  - first:
+      213: -5313175409374198752
+    second: kawaii-mooncloud-long-atlas-v4_55
+  - first:
+      213: -2153895246682331621
+    second: kawaii-mooncloud-long-atlas-v4_56
+  - first:
+      213: -366240153581559583
+    second: kawaii-mooncloud-long-atlas-v4_57
+  - first:
+      213: 5329470340373267407
+    second: kawaii-mooncloud-long-atlas-v4_58
+  - first:
+      213: -6086482236589769128
+    second: kawaii-mooncloud-long-atlas-v4_59
+  - first:
+      213: -8391226646265451411
+    second: kawaii-mooncloud-long-atlas-v4_60
+  - first:
+      213: 3683178189141474518
+    second: kawaii-mooncloud-long-atlas-v4_61
+  - first:
+      213: -2067529369664230588
+    second: kawaii-mooncloud-long-atlas-v4_62
+  - first:
+      213: 2785659038322033424
+    second: kawaii-mooncloud-long-atlas-v4_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-idle-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bb8ffc4be2222f1ba78178cd588dcd6
+      internalID: -1692478618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-idle-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5100f9b2e17c01aad22d49928cbe83a7
+      internalID: 1840535774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-idle-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a17229d9ca2bcd0038ed10476722c95a
+      internalID: 1538217687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-idle-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16bebffddf1c0b0a04f1a08f97927a29
+      internalID: 1820155305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-idle-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06e8314cd4aca74651dc34058998b447
+      internalID: 540496436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-idle-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8b77899a2b8f80d516cf59fa23e94fc
+      internalID: -1666538029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-idle-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76338fb95708b86d708b3237e9fa2a2c
+      internalID: -555737181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-idle-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8f90042f60d9f11da2f00082786f96e
+      internalID: 508729499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-happy-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a58116f64fbbd7e0f323f605c51d9270
+      internalID: -478208255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-happy-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd8b769305e70aac7915a0dbbaf47944
+      internalID: 1038678897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-happy-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48cb5e1c13bdfaf24b8080379d0c7fab
+      internalID: -1583541208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-happy-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06b8105294817bc64ee5dcf1b04e0f51
+      internalID: -808128330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-happy-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07904fa82f5d16f8ef795c1d8cb507a1
+      internalID: 636581788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-happy-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd8ecaf66df3dfc146814ee104072859
+      internalID: -810759333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-happy-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bebe9761671db1ac8be74b92e8695265
+      internalID: 974719319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-happy-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69e6c8537d8ec4be4e580aeb7ff848fc
+      internalID: -1051997718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-cry-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e69e5094e74f6858aed237702207b968
+      internalID: 1564287896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-cry-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 515a76acc19399e8e73e5eee3b453a76
+      internalID: -1438531880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-cry-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17b87a222d21ed2cf1c491728ffe5a4e
+      internalID: -1118866828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-cry-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87fc658a4decf421279709e9d9ace7f6
+      internalID: 719119307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-cry-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4059987828658ee83be9221bf3a07134
+      internalID: -419662442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-cry-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ccc9a04f3cc4472313a94644b65ea39
+      internalID: 1454460244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-cry-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ee6a5a4dc082b30d905bd9de53c825b
+      internalID: -1095151929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-cry-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4754356e22355619511175cf642899d
+      internalID: -1757696715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-walk-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 884717af370d6df1e47a773e6c660825
+      internalID: -1196975717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-walk-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaf91934afd534a7a52682bbf7014477
+      internalID: 290001349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-walk-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a39248000fe552a00c41eb91cf3b8b9
+      internalID: -1180481720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-walk-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 191e015f943645bd505eae2b5499ecde
+      internalID: -1655105720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-walk-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecbe161c9d0a26cf086a2a0d31c0f3da
+      internalID: -792073452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-walk-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4287b7f00c289e9b73a92fc437a621f
+      internalID: -2041574228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-walk-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66aee7340562d0a740e3574322c02ce5
+      internalID: -151726376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-walk-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d6a0ffa534f711c8e009df58a4a0876
+      internalID: -1373847459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-attack-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b48d7e38281de7e7beea8b79f6d9fd7
+      internalID: -344576691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-attack-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f600ed60e6b67181f9c45bc21889b1d
+      internalID: 1489954580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-attack-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b126ea6ddee41e278804462dbe2198df
+      internalID: 922956785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-attack-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec9957cbf837bfb3e9822c15c82a3a65
+      internalID: 1119658099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-attack-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6899828620b3ba225fd3f1b668da4b4
+      internalID: -976445091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-attack-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff36b1e2fae9fac95efe27d358eb9a75
+      internalID: -615349456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-attack-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ed7de324d3385858bb985cfe80e39d5
+      internalID: -916324801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-attack-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30a61c3ba123cdf2c53c4f9892372ca0
+      internalID: -1499300312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-jump-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d8f61ce390a7e1aec7c1854fd61b8c8
+      internalID: -420971185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-jump-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f031d3c05c7f9142fbac828c796efd93
+      internalID: 1705882538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-jump-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d54455b0844282a90795ed3d3d543388
+      internalID: -1918971718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-jump-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ece6f22157bfa20db950bc2bdba6da3a
+      internalID: -468788559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-jump-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f27947a8479bef4aa985e3131113e39a
+      internalID: -1291401364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-jump-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8c45c7b3c83dfdec391f956369bcb74
+      internalID: -226423158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-jump-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3b5fbb8a4837bc825c20f46986027a5
+      internalID: -469518427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-jump-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dfca96e61aa83bf8126d9af3fe21bcf
+      internalID: -2142690878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-hit-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 090017c427b0b8de0f8b1552375020bf
+      internalID: 852277169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-hit-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ed72b110a0d51790c154441d3c2207
+      internalID: -81137657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-hit-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa39c27323be7b616c8570721c9eb30e
+      internalID: -407496353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-hit-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a94f4f8d992e6c80b0e7d71e05f2e0de
+      internalID: 156865572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-hit-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0ceaa667940ee2ab0ce1286dbe9662a
+      internalID: -1148794178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-hit-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb9cc91943f0ef57ed37b8732706e3cf
+      internalID: -331737553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-hit-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18f34927ebfc499696fc08607abbbce4
+      internalID: 817019969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-hit-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57f870b242a279e928146da46fd0e67a
+      internalID: 75198785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-death-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 073ad08d449a7983e29f8a016cea6140
+      internalID: 50600452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-death-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ce0f34988ec97a76608401d5b106e4a
+      internalID: 1666966935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-death-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdf9ecdc8fcaccce21ca06fa467fa217
+      internalID: 1498683505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-death-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02fe4a52f786d3096f74b3724d7b26ef
+      internalID: -1743665995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-death-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57bf4fb55b3924f2753c1c327aea48e3
+      internalID: 1685208928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-death-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51f24c8be67d71f4791f6c2e8d7ecabb
+      internalID: 6742092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-death-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 310c0c7e83978178ff51b88e961a8989
+      internalID: 459079205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-mooncloud-long-death-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7dbc2a774c38f98cd95bcf3b24fd576
+      internalID: 1903444886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8089a1d361ad4c348b5ffbd456ecf082
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kawaii-mooncloud-long-attack-0: -344576691
+      kawaii-mooncloud-long-attack-1: 1489954580
+      kawaii-mooncloud-long-attack-2: 922956785
+      kawaii-mooncloud-long-attack-3: 1119658099
+      kawaii-mooncloud-long-attack-4: -976445091
+      kawaii-mooncloud-long-attack-5: -615349456
+      kawaii-mooncloud-long-attack-6: -916324801
+      kawaii-mooncloud-long-attack-7: -1499300312
+      kawaii-mooncloud-long-cry-0: 1564287896
+      kawaii-mooncloud-long-cry-1: -1438531880
+      kawaii-mooncloud-long-cry-2: -1118866828
+      kawaii-mooncloud-long-cry-3: 719119307
+      kawaii-mooncloud-long-cry-4: -419662442
+      kawaii-mooncloud-long-cry-5: 1454460244
+      kawaii-mooncloud-long-cry-6: -1095151929
+      kawaii-mooncloud-long-cry-7: -1757696715
+      kawaii-mooncloud-long-death-0: 50600452
+      kawaii-mooncloud-long-death-1: 1666966935
+      kawaii-mooncloud-long-death-2: 1498683505
+      kawaii-mooncloud-long-death-3: -1743665995
+      kawaii-mooncloud-long-death-4: 1685208928
+      kawaii-mooncloud-long-death-5: 6742092
+      kawaii-mooncloud-long-death-6: 459079205
+      kawaii-mooncloud-long-death-7: 1903444886
+      kawaii-mooncloud-long-happy-0: -478208255
+      kawaii-mooncloud-long-happy-1: 1038678897
+      kawaii-mooncloud-long-happy-2: -1583541208
+      kawaii-mooncloud-long-happy-3: -808128330
+      kawaii-mooncloud-long-happy-4: 636581788
+      kawaii-mooncloud-long-happy-5: -810759333
+      kawaii-mooncloud-long-happy-6: 974719319
+      kawaii-mooncloud-long-happy-7: -1051997718
+      kawaii-mooncloud-long-hit-0: 852277169
+      kawaii-mooncloud-long-hit-1: -81137657
+      kawaii-mooncloud-long-hit-2: -407496353
+      kawaii-mooncloud-long-hit-3: 156865572
+      kawaii-mooncloud-long-hit-4: -1148794178
+      kawaii-mooncloud-long-hit-5: -331737553
+      kawaii-mooncloud-long-hit-6: 817019969
+      kawaii-mooncloud-long-hit-7: 75198785
+      kawaii-mooncloud-long-idle-0: -1692478618
+      kawaii-mooncloud-long-idle-1: 1840535774
+      kawaii-mooncloud-long-idle-2: 1538217687
+      kawaii-mooncloud-long-idle-3: 1820155305
+      kawaii-mooncloud-long-idle-4: 540496436
+      kawaii-mooncloud-long-idle-5: -1666538029
+      kawaii-mooncloud-long-idle-6: -555737181
+      kawaii-mooncloud-long-idle-7: 508729499
+      kawaii-mooncloud-long-jump-0: -420971185
+      kawaii-mooncloud-long-jump-1: 1705882538
+      kawaii-mooncloud-long-jump-2: -1918971718
+      kawaii-mooncloud-long-jump-3: -468788559
+      kawaii-mooncloud-long-jump-4: -1291401364
+      kawaii-mooncloud-long-jump-5: -226423158
+      kawaii-mooncloud-long-jump-6: -469518427
+      kawaii-mooncloud-long-jump-7: -2142690878
+      kawaii-mooncloud-long-walk-0: -1196975717
+      kawaii-mooncloud-long-walk-1: 290001349
+      kawaii-mooncloud-long-walk-2: -1180481720
+      kawaii-mooncloud-long-walk-3: -1655105720
+      kawaii-mooncloud-long-walk-4: -792073452
+      kawaii-mooncloud-long-walk-5: -2041574228
+      kawaii-mooncloud-long-walk-6: -151726376
+      kawaii-mooncloud-long-walk-7: -1373847459
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 438208
+  packageName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  packageVersion: 1.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Kawaii Monsters/Dragon Horde/Source/kawaii-mooncloud-long-atlas-v4.png
+  uploadId: 1069024

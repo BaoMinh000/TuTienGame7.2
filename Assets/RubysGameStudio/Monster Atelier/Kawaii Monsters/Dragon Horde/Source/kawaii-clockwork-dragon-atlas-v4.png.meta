@@ -1,0 +1,1801 @@
+fileFormatVersion: 2
+guid: f502211a87154b44e861feb96eac914f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5510464168132908658
+    second: kawaii-clockwork-dragon-atlas-v4_0
+  - first:
+      213: 7990051497419135128
+    second: kawaii-clockwork-dragon-atlas-v4_1
+  - first:
+      213: -6639940629250124084
+    second: kawaii-clockwork-dragon-atlas-v4_2
+  - first:
+      213: 415158026501167447
+    second: kawaii-clockwork-dragon-atlas-v4_3
+  - first:
+      213: -8671102657751809623
+    second: kawaii-clockwork-dragon-atlas-v4_4
+  - first:
+      213: 2196999112475571568
+    second: kawaii-clockwork-dragon-atlas-v4_5
+  - first:
+      213: -8450839813999828825
+    second: kawaii-clockwork-dragon-atlas-v4_6
+  - first:
+      213: 996833024164007769
+    second: kawaii-clockwork-dragon-atlas-v4_7
+  - first:
+      213: -1509469183037754446
+    second: kawaii-clockwork-dragon-atlas-v4_8
+  - first:
+      213: 8503362883933714918
+    second: kawaii-clockwork-dragon-atlas-v4_9
+  - first:
+      213: -4443820148378582989
+    second: kawaii-clockwork-dragon-atlas-v4_10
+  - first:
+      213: 9090862547967917019
+    second: kawaii-clockwork-dragon-atlas-v4_11
+  - first:
+      213: 5795433139116610062
+    second: kawaii-clockwork-dragon-atlas-v4_12
+  - first:
+      213: -2444174464438325708
+    second: kawaii-clockwork-dragon-atlas-v4_13
+  - first:
+      213: 3860563882349897245
+    second: kawaii-clockwork-dragon-atlas-v4_14
+  - first:
+      213: -1028977823201424331
+    second: kawaii-clockwork-dragon-atlas-v4_15
+  - first:
+      213: -3874382321466078781
+    second: kawaii-clockwork-dragon-atlas-v4_16
+  - first:
+      213: 6603939304451254859
+    second: kawaii-clockwork-dragon-atlas-v4_17
+  - first:
+      213: -2758446015484363183
+    second: kawaii-clockwork-dragon-atlas-v4_18
+  - first:
+      213: 6549421813433740301
+    second: kawaii-clockwork-dragon-atlas-v4_19
+  - first:
+      213: 91928541899357254
+    second: kawaii-clockwork-dragon-atlas-v4_20
+  - first:
+      213: -2102220576097154794
+    second: kawaii-clockwork-dragon-atlas-v4_21
+  - first:
+      213: -5818265996824185905
+    second: kawaii-clockwork-dragon-atlas-v4_22
+  - first:
+      213: -6440274211083306226
+    second: kawaii-clockwork-dragon-atlas-v4_23
+  - first:
+      213: 4864956251631129575
+    second: kawaii-clockwork-dragon-atlas-v4_24
+  - first:
+      213: 1982598962243591472
+    second: kawaii-clockwork-dragon-atlas-v4_25
+  - first:
+      213: 8076246133778285761
+    second: kawaii-clockwork-dragon-atlas-v4_26
+  - first:
+      213: -2673113886790516861
+    second: kawaii-clockwork-dragon-atlas-v4_27
+  - first:
+      213: -1389358112338337482
+    second: kawaii-clockwork-dragon-atlas-v4_28
+  - first:
+      213: 4459196303444894556
+    second: kawaii-clockwork-dragon-atlas-v4_29
+  - first:
+      213: 813610890589433655
+    second: kawaii-clockwork-dragon-atlas-v4_30
+  - first:
+      213: -6939849301158043284
+    second: kawaii-clockwork-dragon-atlas-v4_31
+  - first:
+      213: -6285109027897700949
+    second: kawaii-clockwork-dragon-atlas-v4_32
+  - first:
+      213: 6243437412424062611
+    second: kawaii-clockwork-dragon-atlas-v4_33
+  - first:
+      213: 9075681867416693068
+    second: kawaii-clockwork-dragon-atlas-v4_34
+  - first:
+      213: 4557808949824415989
+    second: kawaii-clockwork-dragon-atlas-v4_35
+  - first:
+      213: -5613520263923175743
+    second: kawaii-clockwork-dragon-atlas-v4_36
+  - first:
+      213: -3514233310875347712
+    second: kawaii-clockwork-dragon-atlas-v4_37
+  - first:
+      213: -7426841983977145612
+    second: kawaii-clockwork-dragon-atlas-v4_38
+  - first:
+      213: -6376370761455977187
+    second: kawaii-clockwork-dragon-atlas-v4_39
+  - first:
+      213: 2366563287438015288
+    second: kawaii-clockwork-dragon-atlas-v4_40
+  - first:
+      213: -577168223747122436
+    second: kawaii-clockwork-dragon-atlas-v4_41
+  - first:
+      213: 7422239889493003452
+    second: kawaii-clockwork-dragon-atlas-v4_42
+  - first:
+      213: -951942440769405251
+    second: kawaii-clockwork-dragon-atlas-v4_43
+  - first:
+      213: -6894578722485477437
+    second: kawaii-clockwork-dragon-atlas-v4_44
+  - first:
+      213: -7851840785631017586
+    second: kawaii-clockwork-dragon-atlas-v4_45
+  - first:
+      213: -3232609457979558092
+    second: kawaii-clockwork-dragon-atlas-v4_46
+  - first:
+      213: -7664204256508524785
+    second: kawaii-clockwork-dragon-atlas-v4_47
+  - first:
+      213: -8513524649457226184
+    second: kawaii-clockwork-dragon-atlas-v4_48
+  - first:
+      213: -6897457629749148665
+    second: kawaii-clockwork-dragon-atlas-v4_49
+  - first:
+      213: 1986354693250273527
+    second: kawaii-clockwork-dragon-atlas-v4_50
+  - first:
+      213: -3101405927900131970
+    second: kawaii-clockwork-dragon-atlas-v4_51
+  - first:
+      213: 260102077098385426
+    second: kawaii-clockwork-dragon-atlas-v4_52
+  - first:
+      213: -1887740828503937839
+    second: kawaii-clockwork-dragon-atlas-v4_53
+  - first:
+      213: 1085540198103045011
+    second: kawaii-clockwork-dragon-atlas-v4_54
+  - first:
+      213: -6092252725360479805
+    second: kawaii-clockwork-dragon-atlas-v4_55
+  - first:
+      213: 1473832114019147379
+    second: kawaii-clockwork-dragon-atlas-v4_56
+  - first:
+      213: 8414852407578056911
+    second: kawaii-clockwork-dragon-atlas-v4_57
+  - first:
+      213: -4237402831434331511
+    second: kawaii-clockwork-dragon-atlas-v4_58
+  - first:
+      213: 1370081102647068995
+    second: kawaii-clockwork-dragon-atlas-v4_59
+  - first:
+      213: -5218763255278201401
+    second: kawaii-clockwork-dragon-atlas-v4_60
+  - first:
+      213: -544419009584355307
+    second: kawaii-clockwork-dragon-atlas-v4_61
+  - first:
+      213: 8274478323185576868
+    second: kawaii-clockwork-dragon-atlas-v4_62
+  - first:
+      213: 3752575675935327071
+    second: kawaii-clockwork-dragon-atlas-v4_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-idle-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0558745d925dd053c4f21fd476b3cbbe
+      internalID: 778975730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-idle-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e63b040b45b4d606f1bb5b8f002ece58
+      internalID: -1325457279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-idle-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b9211a869d24a4cf2ee6f7cb44d4437
+      internalID: -1421068533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-idle-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80fc262d8644260ff9448ed6c4c07663
+      internalID: -1970796065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-idle-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 996caa5de21f4fdcb6020f6d1020bbb8
+      internalID: 558867893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-idle-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: befc7be3d2417ae8112e0caf9077a90e
+      internalID: -377980858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-idle-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaafd0efe32e60ce82a8a830ff9095ee
+      internalID: -815658997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-idle-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08f6b84cd78f140317ebccabfd1e0ee8
+      internalID: 1366998231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-happy-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d90c8d4c8ae92d31a8cb8f16aeb46309
+      internalID: -1797247807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-happy-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90bc72bc4a187bc41c16c78ec68b4506
+      internalID: 478101952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-happy-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5fa387a15155c8be9eab04e66f801aa
+      internalID: 759237187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-happy-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 658a14697787a27d890780f8aa1436d3
+      internalID: -1823894141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-happy-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9365d28f6331c83061ec2e4e61161b8
+      internalID: -776462881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-happy-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c33a78fc292144edaaa199dfe1ebfc05
+      internalID: 1992532386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-happy-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f949b22e376b8a73cf2d889ff0286c0
+      internalID: -883422504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-happy-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49ecbc6c18e32a906a75bfda60fee36d
+      internalID: 539819453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-cry-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32e79c4c2efb85144b4018051a86ec65
+      internalID: -1324698256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-cry-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3829d4f4c41c1d8212d14e9e57f9c3a5
+      internalID: -1462969341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-cry-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71b9cc94d600512f75c1d70a270e27d0
+      internalID: -1170454665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-cry-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d829f936b55b41305c08adda83ed1ef8
+      internalID: 1386668027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-cry-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa186732f4b9e0991eb397ffd1981a92
+      internalID: 573972309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-cry-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 123e4d2430f314abdcf0d27060a86034
+      internalID: 1857634649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-cry-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d554649616755175c39633dc7e5b8d3
+      internalID: 1588835679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-cry-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8e5d5a333dc728b4f74d513f2e0a846
+      internalID: 2049123521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-walk-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ccb507bdfaab1d96f234149aa1622ea
+      internalID: -1657584424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-walk-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b12ede399eed70c146dbf68fbe1b7eb
+      internalID: -836109369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-walk-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0abe27f2c64d95fac5402eae2c9e3302
+      internalID: 607176514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-walk-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e84d6bbe7d15e9a2fb2d54f54c7242f
+      internalID: 460313931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-walk-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efedf5bb5705da1a7dee31713877686e
+      internalID: -1399808477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-walk-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b642441d7c9e1cf52dd69bb7c7970b4
+      internalID: 245050471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-walk-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 913e9d6a5e356adaa7b7c5e498a2fda9
+      internalID: 1882350747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-walk-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0061267eb30d50cb9e37c62f12a0911
+      internalID: -1963918159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-attack-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c1e7883add8fd9a7867cf1f815149aa
+      internalID: -1759895392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-attack-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fd1ae86ee35754436a138f6800456c1
+      internalID: 2032546118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-attack-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b521b9dcb6de59bcc7b413d27dad186
+      internalID: 1304858195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-attack-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b40f7095d59f18c7e948bc59f7c102b0
+      internalID: 1611423643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-attack-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42d153703788f736dadaee12e0f07951
+      internalID: 100114256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-attack-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94f435339d483b1fd80f1cb9d7a6054d
+      internalID: -603434432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-attack-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f64990143b17b83827fac98a22ae7c30
+      internalID: 379466136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-attack-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d6742693b9a69008bd08f0874c8b36f
+      internalID: 1026438813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-jump-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69b067707bd61f55cca7c7b873350d5f
+      internalID: 694889010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-jump-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bd9f3f5d0867144b94349ba0c5ea81b
+      internalID: -947979914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-jump-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9030f93d6e56160eca8c28ea1fce8ea2
+      internalID: 860909934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-jump-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6fb1b7c95fe0e83658e386b12737d11
+      internalID: -1775900236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-jump-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13e4f6e0262023f79af2af976bf4fc5f
+      internalID: 1654975556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-jump-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be1ce085f2da17a8def6c6112b650861
+      internalID: -1530977541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-jump-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7744e1b2ec26136dadf1a039a64965
+      internalID: 1648022957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-jump-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1cd6e36312a5dd28a9aca1ac7ff2d21
+      internalID: 644771608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-hit-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aaf26c32cfb1b92201c5daf477d9519
+      internalID: -1240016177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-hit-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 456e51f8ea79cc011b7bad070ce25c6f
+      internalID: 1296499831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-hit-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29b02beeb419e32df32ebe57970d1b47
+      internalID: -153155437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-hit-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89c6515f6c76efc9589ff25d6a4c4811
+      internalID: 1543214753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-hit-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f79f0fa8a528b259d5154aeae06edb7
+      internalID: 1945919111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-hit-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c9009e344aa42051c4137ce567398d
+      internalID: 72570561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-hit-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f6127bc9c2f8bc7520b39a3dac04132
+      internalID: -1072990240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-hit-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c7a071130b68e893f416642f50f8d2
+      internalID: -782982650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-death-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16dd1dd76d6db0a91760520a6d694b74
+      internalID: -230872352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-death-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b7906cd4527fda378158ec0d740d757
+      internalID: 1793213770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-death-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8c14177212332101b45d8263ead1603
+      internalID: 841346882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-death-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d74def81bee0f84453db6670c8405178
+      internalID: -1570664001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-death-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db61af88bc1870d8cb430e1672f96d2e
+      internalID: -1966322119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-death-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4ef31bacb893b2eed1301aa356b4764
+      internalID: -377723046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-death-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e47d772d4fdb20f82c47e6176ed0b105
+      internalID: -1575720418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-clockwork-dragon-death-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b1b11f137bee91d83745f974e56e2ed
+      internalID: 1786622552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 04ebf238d1bab2e4c9949dd033468877
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kawaii-clockwork-dragon-attack-0: -1759895392
+      kawaii-clockwork-dragon-attack-1: 2032546118
+      kawaii-clockwork-dragon-attack-2: 1304858195
+      kawaii-clockwork-dragon-attack-3: 1611423643
+      kawaii-clockwork-dragon-attack-4: 100114256
+      kawaii-clockwork-dragon-attack-5: -603434432
+      kawaii-clockwork-dragon-attack-6: 379466136
+      kawaii-clockwork-dragon-attack-7: 1026438813
+      kawaii-clockwork-dragon-cry-0: -1324698256
+      kawaii-clockwork-dragon-cry-1: -1462969341
+      kawaii-clockwork-dragon-cry-2: -1170454665
+      kawaii-clockwork-dragon-cry-3: 1386668027
+      kawaii-clockwork-dragon-cry-4: 573972309
+      kawaii-clockwork-dragon-cry-5: 1857634649
+      kawaii-clockwork-dragon-cry-6: 1588835679
+      kawaii-clockwork-dragon-cry-7: 2049123521
+      kawaii-clockwork-dragon-death-0: -230872352
+      kawaii-clockwork-dragon-death-1: 1793213770
+      kawaii-clockwork-dragon-death-2: 841346882
+      kawaii-clockwork-dragon-death-3: -1570664001
+      kawaii-clockwork-dragon-death-4: -1966322119
+      kawaii-clockwork-dragon-death-5: -377723046
+      kawaii-clockwork-dragon-death-6: -1575720418
+      kawaii-clockwork-dragon-death-7: 1786622552
+      kawaii-clockwork-dragon-happy-0: -1797247807
+      kawaii-clockwork-dragon-happy-1: 478101952
+      kawaii-clockwork-dragon-happy-2: 759237187
+      kawaii-clockwork-dragon-happy-3: -1823894141
+      kawaii-clockwork-dragon-happy-4: -776462881
+      kawaii-clockwork-dragon-happy-5: 1992532386
+      kawaii-clockwork-dragon-happy-6: -883422504
+      kawaii-clockwork-dragon-happy-7: 539819453
+      kawaii-clockwork-dragon-hit-0: -1240016177
+      kawaii-clockwork-dragon-hit-1: 1296499831
+      kawaii-clockwork-dragon-hit-2: -153155437
+      kawaii-clockwork-dragon-hit-3: 1543214753
+      kawaii-clockwork-dragon-hit-4: 1945919111
+      kawaii-clockwork-dragon-hit-5: 72570561
+      kawaii-clockwork-dragon-hit-6: -1072990240
+      kawaii-clockwork-dragon-hit-7: -782982650
+      kawaii-clockwork-dragon-idle-0: 778975730
+      kawaii-clockwork-dragon-idle-1: -1325457279
+      kawaii-clockwork-dragon-idle-2: -1421068533
+      kawaii-clockwork-dragon-idle-3: -1970796065
+      kawaii-clockwork-dragon-idle-4: 558867893
+      kawaii-clockwork-dragon-idle-5: -377980858
+      kawaii-clockwork-dragon-idle-6: -815658997
+      kawaii-clockwork-dragon-idle-7: 1366998231
+      kawaii-clockwork-dragon-jump-0: 694889010
+      kawaii-clockwork-dragon-jump-1: -947979914
+      kawaii-clockwork-dragon-jump-2: 860909934
+      kawaii-clockwork-dragon-jump-3: -1775900236
+      kawaii-clockwork-dragon-jump-4: 1654975556
+      kawaii-clockwork-dragon-jump-5: -1530977541
+      kawaii-clockwork-dragon-jump-6: 1648022957
+      kawaii-clockwork-dragon-jump-7: 644771608
+      kawaii-clockwork-dragon-walk-0: -1657584424
+      kawaii-clockwork-dragon-walk-1: -836109369
+      kawaii-clockwork-dragon-walk-2: 607176514
+      kawaii-clockwork-dragon-walk-3: 460313931
+      kawaii-clockwork-dragon-walk-4: -1399808477
+      kawaii-clockwork-dragon-walk-5: 245050471
+      kawaii-clockwork-dragon-walk-6: 1882350747
+      kawaii-clockwork-dragon-walk-7: -1963918159
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 438208
+  packageName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  packageVersion: 1.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Kawaii Monsters/Dragon Horde/Source/kawaii-clockwork-dragon-atlas-v4.png
+  uploadId: 1069024

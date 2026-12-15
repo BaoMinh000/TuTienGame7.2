@@ -33,3 +33,12 @@ MonoBehaviour:
     soLuong: 4
   - item: {fileID: 11400000, guid: a87c2fefeced6fa4d891648ff5b4340c, type: 2}
     soLuong: 5
+  quai:
+  - monster: {fileID: 11400000, guid: 6bb400d8be0e54cebcf577dafbb8712a, type: 2}
+    soLuong: 3
+  - monster: {fileID: 11400000, guid: 5c6b984f259353ff90c79f7c07126a37, type: 2}
+    soLuong: 2
+  - monster: {fileID: 11400000, guid: 8dc07c0dded65f0abbf1e9dec58b9a17, type: 2}
+    soLuong: 3
+  - monster: {fileID: 11400000, guid: e3cc247d341c5bc28bff30275b7e5958, type: 2}
+    soLuong: 1

@@ -1,0 +1,1801 @@
+fileFormatVersion: 2
+guid: bd7c14bf46a963a46a2da2b938718296
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8388135615383298137
+    second: kawaii-bloom-dragon-atlas-v4_0
+  - first:
+      213: 1424288183609867256
+    second: kawaii-bloom-dragon-atlas-v4_1
+  - first:
+      213: 8643532105776636988
+    second: kawaii-bloom-dragon-atlas-v4_2
+  - first:
+      213: -7959002575732601663
+    second: kawaii-bloom-dragon-atlas-v4_3
+  - first:
+      213: -8513643763348031020
+    second: kawaii-bloom-dragon-atlas-v4_4
+  - first:
+      213: -8849973178765406487
+    second: kawaii-bloom-dragon-atlas-v4_5
+  - first:
+      213: 6624593738937348406
+    second: kawaii-bloom-dragon-atlas-v4_6
+  - first:
+      213: 8013711047384422570
+    second: kawaii-bloom-dragon-atlas-v4_7
+  - first:
+      213: -6798570996373538857
+    second: kawaii-bloom-dragon-atlas-v4_8
+  - first:
+      213: -7663923187925104243
+    second: kawaii-bloom-dragon-atlas-v4_9
+  - first:
+      213: 8464976715790054779
+    second: kawaii-bloom-dragon-atlas-v4_10
+  - first:
+      213: 3167667339811744018
+    second: kawaii-bloom-dragon-atlas-v4_11
+  - first:
+      213: 6436795441860343774
+    second: kawaii-bloom-dragon-atlas-v4_12
+  - first:
+      213: 8622771185973932366
+    second: kawaii-bloom-dragon-atlas-v4_13
+  - first:
+      213: 6571524417948447981
+    second: kawaii-bloom-dragon-atlas-v4_14
+  - first:
+      213: 349954656565890104
+    second: kawaii-bloom-dragon-atlas-v4_15
+  - first:
+      213: 8124488755075040728
+    second: kawaii-bloom-dragon-atlas-v4_16
+  - first:
+      213: -371695563270129158
+    second: kawaii-bloom-dragon-atlas-v4_17
+  - first:
+      213: -2926163985637025239
+    second: kawaii-bloom-dragon-atlas-v4_18
+  - first:
+      213: 9112707838696270828
+    second: kawaii-bloom-dragon-atlas-v4_19
+  - first:
+      213: -786138516420139545
+    second: kawaii-bloom-dragon-atlas-v4_20
+  - first:
+      213: 1855060005589200891
+    second: kawaii-bloom-dragon-atlas-v4_21
+  - first:
+      213: -6386681937621157940
+    second: kawaii-bloom-dragon-atlas-v4_22
+  - first:
+      213: -7855140287464202160
+    second: kawaii-bloom-dragon-atlas-v4_23
+  - first:
+      213: 2834778086089641003
+    second: kawaii-bloom-dragon-atlas-v4_24
+  - first:
+      213: 207441410001493803
+    second: kawaii-bloom-dragon-atlas-v4_25
+  - first:
+      213: 6876129081218519196
+    second: kawaii-bloom-dragon-atlas-v4_26
+  - first:
+      213: -4060180317724454308
+    second: kawaii-bloom-dragon-atlas-v4_27
+  - first:
+      213: -1757876837410796355
+    second: kawaii-bloom-dragon-atlas-v4_28
+  - first:
+      213: 4720849016475057558
+    second: kawaii-bloom-dragon-atlas-v4_29
+  - first:
+      213: -7868288225272120907
+    second: kawaii-bloom-dragon-atlas-v4_30
+  - first:
+      213: 315326926869826968
+    second: kawaii-bloom-dragon-atlas-v4_31
+  - first:
+      213: 7715461046901407786
+    second: kawaii-bloom-dragon-atlas-v4_32
+  - first:
+      213: 8823746310854234851
+    second: kawaii-bloom-dragon-atlas-v4_33
+  - first:
+      213: -4475903298591502656
+    second: kawaii-bloom-dragon-atlas-v4_34
+  - first:
+      213: 2533535118979536225
+    second: kawaii-bloom-dragon-atlas-v4_35
+  - first:
+      213: -6484880782041927468
+    second: kawaii-bloom-dragon-atlas-v4_36
+  - first:
+      213: -8043344357619132110
+    second: kawaii-bloom-dragon-atlas-v4_37
+  - first:
+      213: -2860463241271151405
+    second: kawaii-bloom-dragon-atlas-v4_38
+  - first:
+      213: 6956281846463139540
+    second: kawaii-bloom-dragon-atlas-v4_39
+  - first:
+      213: 3915004932556223392
+    second: kawaii-bloom-dragon-atlas-v4_40
+  - first:
+      213: 502983208357797866
+    second: kawaii-bloom-dragon-atlas-v4_41
+  - first:
+      213: -3224602653408058638
+    second: kawaii-bloom-dragon-atlas-v4_42
+  - first:
+      213: -3810494682957857083
+    second: kawaii-bloom-dragon-atlas-v4_43
+  - first:
+      213: -1585363605849950074
+    second: kawaii-bloom-dragon-atlas-v4_44
+  - first:
+      213: 5706806010988651768
+    second: kawaii-bloom-dragon-atlas-v4_45
+  - first:
+      213: 9154179962218550720
+    second: kawaii-bloom-dragon-atlas-v4_46
+  - first:
+      213: -1839069854958851778
+    second: kawaii-bloom-dragon-atlas-v4_47
+  - first:
+      213: -6789906925326681350
+    second: kawaii-bloom-dragon-atlas-v4_48
+  - first:
+      213: 6662772399980784250
+    second: kawaii-bloom-dragon-atlas-v4_49
+  - first:
+      213: -5784035078951860309
+    second: kawaii-bloom-dragon-atlas-v4_50
+  - first:
+      213: 6758059682041542167
+    second: kawaii-bloom-dragon-atlas-v4_51
+  - first:
+      213: 1181025351802135471
+    second: kawaii-bloom-dragon-atlas-v4_52
+  - first:
+      213: 405105080040371810
+    second: kawaii-bloom-dragon-atlas-v4_53
+  - first:
+      213: 9036345525154726522
+    second: kawaii-bloom-dragon-atlas-v4_54
+  - first:
+      213: -3060546703328613453
+    second: kawaii-bloom-dragon-atlas-v4_55
+  - first:
+      213: -8343481749832797846
+    second: kawaii-bloom-dragon-atlas-v4_56
+  - first:
+      213: 7488152173443398805
+    second: kawaii-bloom-dragon-atlas-v4_57
+  - first:
+      213: 187390276389425876
+    second: kawaii-bloom-dragon-atlas-v4_58
+  - first:
+      213: -514164815591389369
+    second: kawaii-bloom-dragon-atlas-v4_59
+  - first:
+      213: 8685011922540266357
+    second: kawaii-bloom-dragon-atlas-v4_60
+  - first:
+      213: 4802721802703271296
+    second: kawaii-bloom-dragon-atlas-v4_61
+  - first:
+      213: 2063591791832965716
+    second: kawaii-bloom-dragon-atlas-v4_62
+  - first:
+      213: -400471892364362510
+    second: kawaii-bloom-dragon-atlas-v4_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-idle-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0e6989718ad694c4990479c1efd364e
+      internalID: 1987287949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-idle-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a8d9244350253ba456f5428c1324543
+      internalID: 1898088465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-idle-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb67fd6f84a5abc1573dc11567c3b279
+      internalID: 613741041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-idle-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e59df32ed97c08c4d6dade47293451f2
+      internalID: 1233766488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-idle-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 027cc690222ffb95c44111b75b6f341f
+      internalID: 886275179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-idle-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: debf0480284365243692106b68c21cf6
+      internalID: -315767302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-idle-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5c9bef7df410a1d4384a3aad48425c6
+      internalID: 149001357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-idle-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 139d997248f8a0d8cee4e5cdcf339dcc
+      internalID: 1808892617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-happy-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 248f47d1e123a19f55e47d1c66d3eb50
+      internalID: 1240923979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-happy-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22d1452b84c7cdf73d78603ced5c9c33
+      internalID: -745332325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-happy-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 190713bacbb9a3f4a30ff3dabc373445
+      internalID: -1914559456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-happy-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed20aa6a43820329d34ec9ab7d60139b
+      internalID: -1737364516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-happy-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48736580fe2888df7bb2b7c8fd0f0ed5
+      internalID: -589216425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-happy-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b25048144cb048483f85c7079d1a7ef
+      internalID: -221277957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-happy-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 607cf8f7d644c388019e08ddb540db14
+      internalID: -1243972176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-happy-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 376e9ea4900c9ec5fb999041f5a26557
+      internalID: 402319866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-cry-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c9901637a95d7a68cc85a21cc84ec29
+      internalID: 1280576831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-cry-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deba4a335e06769e43e8e751c813165d
+      internalID: -1333582044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-cry-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 743278a7c070ee58cd8777c718959436
+      internalID: 360566794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-cry-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f9a96e4e57646d4713ee3f08523a222
+      internalID: -555144618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-cry-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21799faf2ff41b59b0968075f2c65e7d
+      internalID: 1457244728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-cry-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acd7654cf9358f7897265d76c08ab3b7
+      internalID: -1380950324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-cry-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7da8afa28fa04bec0df9ddfe61cdb027
+      internalID: -1958205587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-cry-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05abc0b08344405c44b7162c5a5b7ef5
+      internalID: -1611570823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-walk-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7123507671c6d3881b2f27796d302dc8
+      internalID: 940899151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-walk-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5342e7de56bd095c8ed117a720da26a
+      internalID: -522614601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-walk-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba55336def2b4c29162b7c4803a7a9ef
+      internalID: 1500552316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-walk-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fbe52f5eb0f41bb018f8e73c39bdae1
+      internalID: -1625710959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-walk-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ae85fd8253dd0358b90678ed9a5695e
+      internalID: -1957799342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-walk-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a09f34b3a86a5088c4b929ce4fb94f54
+      internalID: 339696416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-walk-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84e5b66b8532ab1d2420d02e80bc2aba
+      internalID: 232901570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-walk-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ff309c5ac465f53e10e7c6fecbb1885
+      internalID: 1057089898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-attack-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b80abd9707b8f171df99deb9049de92
+      internalID: 1832493463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-attack-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b4967e4cce40d0bd307f837135efde8
+      internalID: -1375028276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-attack-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78d697df17641b6383cd0305017ffc00
+      internalID: -1400303038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-attack-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 014995300cf278d6285472dc8849365b
+      internalID: 229897634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-attack-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 428c4edb29ddbf02abf99448b7883dd0
+      internalID: -1913643553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-attack-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0129b8eda79a10484e606e6d7a1fbd65
+      internalID: 1618586921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-attack-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 609bf02c1b2588a0a9179ed33bc67aac
+      internalID: 1563556838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-attack-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc840b42f938e9d4c2e3dd43de86a50d
+      internalID: -1405700190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-jump-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf686909c67094c27904b9f67c3a99e9
+      internalID: -1432205721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-jump-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91794f6202128b315790749d3308b0b4
+      internalID: 847336567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-jump-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18cc7924af60856a18a5942ff0112a4a
+      internalID: -1633727475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-jump-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff23d9fb71329cb6180aff84e0a2190
+      internalID: -1465577854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-jump-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8450fbe6ef61bc9972d150bee86e393e
+      internalID: 1020442411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-jump-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 912a43b9e26a5ae6ee9f398c6c8ac144
+      internalID: -1436530741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-jump-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5db42bec9e7cee6e785603956661bea
+      internalID: -119505255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-jump-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f131cf81a98b04e1d8524c8b0bc034d
+      internalID: 986795434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-hit-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57341da54d243e2df9802e4096dbe461
+      internalID: 509055247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-hit-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7f47be10a1e2ca1fce74b4e54abd4b7
+      internalID: 874557533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-hit-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfc2b1d9c85c047331b308327e63335b
+      internalID: -1213696176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-hit-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 393b7cf739f0b0f921e39dc84477a5a3
+      internalID: 1817240586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-hit-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96db71261c415cfcdf6eaaac6b4244bb
+      internalID: -816139629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-hit-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c1e8e4cc4de81ab24c46f2d9ac0f965
+      internalID: 741639968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-hit-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 961bc16061199d9cca5fcb28404de5e2
+      internalID: 1890829259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-hit-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2140277c6c76fc47c86fff2a8a0446a1
+      internalID: -1047281064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-death-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fb2aee5f4079a4c2147bc4d41207201
+      internalID: -1204927562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-death-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86545fc152a59817c21949eab4dae90d
+      internalID: 1129210922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-death-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 734170e299e97bf179b8598c4716ff3e
+      internalID: 994716909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-death-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea578ef20862e7bc37db88c7051b611d
+      internalID: 494220441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-death-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be99c21e0d90fbbddf8ffa708e40ddd1
+      internalID: -1528409186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-death-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e40c6bf1295c980be07c2a61f1c39eea
+      internalID: -1185742003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-death-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07f6abd2998de7f806a14b0bd61a0f67
+      internalID: -1133628004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-bloom-dragon-death-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de0b1084b89f67dffdc94f9ed756ecd4
+      internalID: -983244804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c77a2931313471e459c67eaa67d76042
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kawaii-bloom-dragon-attack-0: 1832493463
+      kawaii-bloom-dragon-attack-1: -1375028276
+      kawaii-bloom-dragon-attack-2: -1400303038
+      kawaii-bloom-dragon-attack-3: 229897634
+      kawaii-bloom-dragon-attack-4: -1913643553
+      kawaii-bloom-dragon-attack-5: 1618586921
+      kawaii-bloom-dragon-attack-6: 1563556838
+      kawaii-bloom-dragon-attack-7: -1405700190
+      kawaii-bloom-dragon-cry-0: 1280576831
+      kawaii-bloom-dragon-cry-1: -1333582044
+      kawaii-bloom-dragon-cry-2: 360566794
+      kawaii-bloom-dragon-cry-3: -555144618
+      kawaii-bloom-dragon-cry-4: 1457244728
+      kawaii-bloom-dragon-cry-5: -1380950324
+      kawaii-bloom-dragon-cry-6: -1958205587
+      kawaii-bloom-dragon-cry-7: -1611570823
+      kawaii-bloom-dragon-death-0: -1204927562
+      kawaii-bloom-dragon-death-1: 1129210922
+      kawaii-bloom-dragon-death-2: 994716909
+      kawaii-bloom-dragon-death-3: 494220441
+      kawaii-bloom-dragon-death-4: -1528409186
+      kawaii-bloom-dragon-death-5: -1185742003
+      kawaii-bloom-dragon-death-6: -1133628004
+      kawaii-bloom-dragon-death-7: -983244804
+      kawaii-bloom-dragon-happy-0: 1240923979
+      kawaii-bloom-dragon-happy-1: -745332325
+      kawaii-bloom-dragon-happy-2: -1914559456
+      kawaii-bloom-dragon-happy-3: -1737364516
+      kawaii-bloom-dragon-happy-4: -589216425
+      kawaii-bloom-dragon-happy-5: -221277957
+      kawaii-bloom-dragon-happy-6: -1243972176
+      kawaii-bloom-dragon-happy-7: 402319866
+      kawaii-bloom-dragon-hit-0: 509055247
+      kawaii-bloom-dragon-hit-1: 874557533
+      kawaii-bloom-dragon-hit-2: -1213696176
+      kawaii-bloom-dragon-hit-3: 1817240586
+      kawaii-bloom-dragon-hit-4: -816139629
+      kawaii-bloom-dragon-hit-5: 741639968
+      kawaii-bloom-dragon-hit-6: 1890829259
+      kawaii-bloom-dragon-hit-7: -1047281064
+      kawaii-bloom-dragon-idle-0: 1987287949
+      kawaii-bloom-dragon-idle-1: 1898088465
+      kawaii-bloom-dragon-idle-2: 613741041
+      kawaii-bloom-dragon-idle-3: 1233766488
+      kawaii-bloom-dragon-idle-4: 886275179
+      kawaii-bloom-dragon-idle-5: -315767302
+      kawaii-bloom-dragon-idle-6: 149001357
+      kawaii-bloom-dragon-idle-7: 1808892617
+      kawaii-bloom-dragon-jump-0: -1432205721
+      kawaii-bloom-dragon-jump-1: 847336567
+      kawaii-bloom-dragon-jump-2: -1633727475
+      kawaii-bloom-dragon-jump-3: -1465577854
+      kawaii-bloom-dragon-jump-4: 1020442411
+      kawaii-bloom-dragon-jump-5: -1436530741
+      kawaii-bloom-dragon-jump-6: -119505255
+      kawaii-bloom-dragon-jump-7: 986795434
+      kawaii-bloom-dragon-walk-0: 940899151
+      kawaii-bloom-dragon-walk-1: -522614601
+      kawaii-bloom-dragon-walk-2: 1500552316
+      kawaii-bloom-dragon-walk-3: -1625710959
+      kawaii-bloom-dragon-walk-4: -1957799342
+      kawaii-bloom-dragon-walk-5: 339696416
+      kawaii-bloom-dragon-walk-6: 232901570
+      kawaii-bloom-dragon-walk-7: 1057089898
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 438208
+  packageName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  packageVersion: 1.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Kawaii Monsters/Dragon Horde/Source/kawaii-bloom-dragon-atlas-v4.png
+  uploadId: 1069024

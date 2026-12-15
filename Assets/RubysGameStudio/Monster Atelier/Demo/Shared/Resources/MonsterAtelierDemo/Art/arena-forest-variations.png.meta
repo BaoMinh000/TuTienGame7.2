@@ -1,0 +1,458 @@
+fileFormatVersion: 2
+guid: 80d94cd0b61940b4497fbe147f5f7992
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4288889985708719632
+    second: arena-forest-variations_0
+  - first:
+      213: -183746267753180778
+    second: arena-forest-variations_1
+  - first:
+      213: -3262518316535187814
+    second: arena-forest-variations_2
+  - first:
+      213: 6928695932469652338
+    second: arena-forest-variations_3
+  - first:
+      213: 4168607372745269595
+    second: arena-forest-variations_4
+  - first:
+      213: 8820541239870048536
+    second: arena-forest-variations_5
+  - first:
+      213: 4404167891676400991
+    second: arena-forest-variations_6
+  - first:
+      213: -4905326829942986375
+    second: arena-forest-variations_7
+  - first:
+      213: 2190854103682210291
+    second: arena-forest-variations_8
+  - first:
+      213: -3913219969801356238
+    second: arena-forest-variations_9
+  - first:
+      213: 3000161526212237481
+    second: arena-forest-variations_10
+  - first:
+      213: -7225322128606638817
+    second: arena-forest-variations_11
+  - first:
+      213: 8699289402776883072
+    second: arena-forest-variations_12
+  - first:
+      213: -3125358096279284008
+    second: arena-forest-variations_13
+  - first:
+      213: -2303678128214414334
+    second: arena-forest-variations_14
+  - first:
+      213: 3885360175389443684
+    second: arena-forest-variations_15
+  - first:
+      213: -926728033936503104
+    second: arena-forest-variations_16
+  - first:
+      213: -6507701301294073702
+    second: arena-forest-variations_17
+  - first:
+      213: 5362792008752914706
+    second: arena-forest-variations_18
+  - first:
+      213: 2995493953481309041
+    second: arena-forest-variations_19
+  - first:
+      213: 1812007864906212103
+    second: arena-forest-variations_20
+  - first:
+      213: -1417017040500194046
+    second: arena-forest-variations_21
+  - first:
+      213: -2584386424169045817
+    second: arena-forest-variations_22
+  - first:
+      213: -6630682713483745875
+    second: arena-forest-variations_23
+  - first:
+      213: -6582188989393290978
+    second: arena-forest-variations_24
+  - first:
+      213: -328536515072431043
+    second: arena-forest-variations_25
+  - first:
+      213: -6108939035205200092
+    second: arena-forest-variations_26
+  - first:
+      213: -1468799838515446295
+    second: arena-forest-variations_27
+  - first:
+      213: -3011542747148706810
+    second: arena-forest-variations_28
+  - first:
+      213: 3226550328737159662
+    second: arena-forest-variations_29
+  - first:
+      213: -5606126621011511069
+    second: arena-forest-variations_30
+  - first:
+      213: -3643814996166226256
+    second: arena-forest-variations_31
+  - first:
+      213: -7922056682420124753
+    second: arena-forest-variations_32
+  - first:
+      213: 5192972364113092338
+    second: arena-forest-variations_33
+  - first:
+      213: 9094238880444858278
+    second: arena-forest-variations_34
+  - first:
+      213: -7342737675372676449
+    second: arena-forest-variations_35
+  - first:
+      213: 5332437662932688001
+    second: arena-forest-variations_36
+  - first:
+      213: 6107908044004410008
+    second: arena-forest-variations_37
+  - first:
+      213: 8597276471155754840
+    second: arena-forest-variations_38
+  - first:
+      213: 5457456177885679170
+    second: arena-forest-variations_39
+  - first:
+      213: 4143040481223351396
+    second: arena-forest-variations_40
+  - first:
+      213: 4007473310652381807
+    second: arena-forest-variations_41
+  - first:
+      213: 6211020477538666497
+    second: arena-forest-variations_42
+  - first:
+      213: -8923454606926080824
+    second: arena-forest-variations_43
+  - first:
+      213: -2107699279967133268
+    second: arena-forest-variations_44
+  - first:
+      213: -4794847325378763071
+    second: arena-forest-variations_45
+  - first:
+      213: 3305118440416537575
+    second: arena-forest-variations_46
+  - first:
+      213: -7115238498122245403
+    second: arena-forest-variations_47
+  - first:
+      213: 8865626680585745205
+    second: arena-forest-variations_48
+  - first:
+      213: -1304804916362801323
+    second: arena-forest-variations_49
+  - first:
+      213: 4953931928038093206
+    second: arena-forest-variations_50
+  - first:
+      213: 1277293586225173836
+    second: arena-forest-variations_51
+  - first:
+      213: -5990243164138995767
+    second: arena-forest-variations_52
+  - first:
+      213: -3017060781913369203
+    second: arena-forest-variations_53
+  - first:
+      213: 2801086794217754397
+    second: arena-forest-variations_54
+  - first:
+      213: 6317735602630119763
+    second: arena-forest-variations_55
+  - first:
+      213: -7151786065693025607
+    second: arena-forest-variations_56
+  - first:
+      213: -141424792032828688
+    second: arena-forest-variations_57
+  - first:
+      213: -7427340725524942840
+    second: arena-forest-variations_58
+  - first:
+      213: -7147312251265996807
+    second: arena-forest-variations_59
+  - first:
+      213: 8924853474026014829
+    second: arena-forest-variations_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arena-forest-variations-1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 521
+        width: 438
+        height: 474
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23482275761ef9d47bcc7ff5f3d7cef4
+      internalID: 106986009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-forest-variations-2
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 525
+        width: 307
+        height: 431
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 010fe8863643177418e4ef37bf82a76a
+      internalID: 674573797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-forest-variations-3
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 535
+        width: 387
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce36f16a1b547ea499ee60e6e981db65
+      internalID: 477028014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-forest-variations-4
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 112
+        width: 453
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfd86f7bfd7904c48952aab54077c9f1
+      internalID: -1318914649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-forest-variations-5
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 114
+        width: 433
+        height: 271
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7bdfe7c551fe8441a8e1c2a296fbcab
+      internalID: 617258641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-forest-variations-6
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 110
+        width: 406
+        height: 274
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcd1699a38aa0a447af6e929657fb000
+      internalID: -2001251369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 448e75e2550d9cd4faa7ae678a137eb0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      arena-forest-variations-1: 106986009
+      arena-forest-variations-2: 674573797
+      arena-forest-variations-3: 477028014
+      arena-forest-variations-4: -1318914649
+      arena-forest-variations-5: 617258641
+      arena-forest-variations-6: -2001251369
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 438208
+  packageName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  packageVersion: 1.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Demo/Shared/Resources/MonsterAtelierDemo/Art/arena-forest-variations.png
+  uploadId: 1069024

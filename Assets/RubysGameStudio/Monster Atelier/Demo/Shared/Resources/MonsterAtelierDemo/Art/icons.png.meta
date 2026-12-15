@@ -1,0 +1,733 @@
+fileFormatVersion: 2
+guid: 0fd5366abb4ad4d48bd6e6d7fa4e330d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2978653956524333172
+    second: icons_0
+  - first:
+      213: -299690340437171572
+    second: icons_1
+  - first:
+      213: -1290855366162983238
+    second: icons_2
+  - first:
+      213: -2248273014285675650
+    second: icons_3
+  - first:
+      213: -2696506250795634678
+    second: icons_4
+  - first:
+      213: 6621252853494989987
+    second: icons_5
+  - first:
+      213: 3357360333254942192
+    second: icons_6
+  - first:
+      213: -4297203505398261690
+    second: icons_7
+  - first:
+      213: 4202938828118557322
+    second: icons_8
+  - first:
+      213: 2189712646507832853
+    second: icons_9
+  - first:
+      213: 3876512272233767631
+    second: icons_10
+  - first:
+      213: -5166432130525955749
+    second: icons_11
+  - first:
+      213: 7627503616358371109
+    second: icons_12
+  - first:
+      213: -1414468336072662494
+    second: icons_13
+  - first:
+      213: 8890533060992490834
+    second: icons_14
+  - first:
+      213: -4956809556694966118
+    second: icons_15
+  - first:
+      213: 7462667946365023831
+    second: icons_16
+  - first:
+      213: -2652327829572825525
+    second: icons_17
+  - first:
+      213: 1197287037935432574
+    second: icons_18
+  - first:
+      213: -1160825881258031831
+    second: icons_19
+  - first:
+      213: -3587288076651818168
+    second: icons_20
+  - first:
+      213: 6817413381993266228
+    second: icons_21
+  - first:
+      213: -2283199200020712999
+    second: icons_22
+  - first:
+      213: -6024171001700625273
+    second: icons_23
+  - first:
+      213: -2132618675194457872
+    second: icons_24
+  - first:
+      213: 5380821259769293072
+    second: icons_25
+  - first:
+      213: -1443889011651946179
+    second: icons_26
+  - first:
+      213: 1921378318177413420
+    second: icons_27
+  - first:
+      213: 7043154560315042046
+    second: icons_28
+  - first:
+      213: -2568900378345523069
+    second: icons_29
+  - first:
+      213: -8928918202178947740
+    second: icons_30
+  - first:
+      213: 3684451196668631297
+    second: icons_31
+  - first:
+      213: -4052549807471232597
+    second: icons_32
+  - first:
+      213: -2458848620916336182
+    second: icons_33
+  - first:
+      213: -4760757151807066862
+    second: icons_34
+  - first:
+      213: 5088557994025745989
+    second: icons_35
+  - first:
+      213: -7164587401463187081
+    second: icons_36
+  - first:
+      213: 6603517108576990751
+    second: icons_37
+  - first:
+      213: -1948056232883586299
+    second: icons_38
+  - first:
+      213: 2299535669051482729
+    second: icons_39
+  - first:
+      213: -5065571124292629327
+    second: icons_40
+  - first:
+      213: -1523758045256009560
+    second: icons_41
+  - first:
+      213: 8334288349946869757
+    second: icons_42
+  - first:
+      213: 4737397256060816594
+    second: icons_43
+  - first:
+      213: -9188741305627897265
+    second: icons_44
+  - first:
+      213: 8650120606911659713
+    second: icons_45
+  - first:
+      213: -1451305789052789996
+    second: icons_46
+  - first:
+      213: 1255361706783655121
+    second: icons_47
+  - first:
+      213: 304673328547675638
+    second: icons_48
+  - first:
+      213: 304965677509849143
+    second: icons_49
+  - first:
+      213: -3595842761104972695
+    second: icons_50
+  - first:
+      213: 6467156080797400239
+    second: icons_51
+  - first:
+      213: 3653658837025562710
+    second: icons_52
+  - first:
+      213: -6513306086487529541
+    second: icons_53
+  - first:
+      213: -6983514834667271726
+    second: icons_54
+  - first:
+      213: 6206216306985329383
+    second: icons_55
+  - first:
+      213: -1681799108256121188
+    second: icons_56
+  - first:
+      213: -6945863509180370719
+    second: icons_57
+  - first:
+      213: 1644989310790574446
+    second: icons_58
+  - first:
+      213: -4398002872861096285
+    second: icons_59
+  - first:
+      213: 7417986852598368054
+    second: icons_60
+  - first:
+      213: -4675178882068479828
+    second: icons_61
+  - first:
+      213: 1831432741906035450
+    second: icons_62
+  - first:
+      213: -7980113540860774457
+    second: icons_63
+  - first:
+      213: -7425199322336809999
+    second: icons_64
+  - first:
+      213: 687917121120983092
+    second: icons_65
+  - first:
+      213: 5968650744170622891
+    second: icons_66
+  - first:
+      213: -7260586905702397626
+    second: icons_67
+  - first:
+      213: -1371985802067175810
+    second: icons_68
+  - first:
+      213: -5972805334628985643
+    second: icons_69
+  - first:
+      213: -449595716166720896
+    second: icons_70
+  - first:
+      213: -4085829236851285238
+    second: icons_71
+  - first:
+      213: 1447525290911393079
+    second: icons_72
+  - first:
+      213: 8048493134689374929
+    second: icons_73
+  - first:
+      213: 1811054779240955465
+    second: icons_74
+  - first:
+      213: 7677688655211789756
+    second: icons_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: icon-Life
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 944.5
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40c26440d942c965f25eb6df37cea673
+      internalID: 977312385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Damage
+      rect:
+        serializedVersion: 2
+        x: 317.5
+        y: 944.5
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5a1f630bbbdf8dbfebc2eadb1ee38d6
+      internalID: 1706304608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Regeneration
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 944.5
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6744d89a9db4109276007c2c40715bc
+      internalID: 522420832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Armor
+      rect:
+        serializedVersion: 2
+        x: 944.5
+        y: 944.5
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4efab599c55fa858095865d9cb18cf9
+      internalID: -592925386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Projectiles
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 631
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad1fd25be4a39ad14840b29f08c6e767
+      internalID: 1195397512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Pierce
+      rect:
+        serializedVersion: 2
+        x: 317.5
+        y: 631
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f972778d446a0affbacae842247e1e
+      internalID: 1008628128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Xp
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 631
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 832f657cad36e0d0b680412a026f9975
+      internalID: -1937481955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Range
+      rect:
+        serializedVersion: 2
+        x: 944.5
+        y: 631
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e37562e700845bda7367a4e7c0b6249
+      internalID: 1328183097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-DoubleTarget
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 317.5
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5694b41c9101abf6ad4560b942634c5a
+      internalID: 1847384510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Minion
+      rect:
+        serializedVersion: 2
+        x: 317.5
+        y: 317.5
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 801e7d46473d8844e5f7a083b3701554
+      internalID: 177393841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Speed
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 317.5
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7ef38ebef1bb62a7936d8539cf81af7
+      internalID: 419935238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Pause
+      rect:
+        serializedVersion: 2
+        x: 944.5
+        y: 317.5
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c22d77ab2c594ea30e3b410276faa00
+      internalID: -31649566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Reroll
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67589271a049a4e0b3bdcb9f1bec68ae
+      internalID: 2028497890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Audio
+      rect:
+        serializedVersion: 2
+        x: 317.5
+        y: 4
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7cfa8ad661a0d445d63213ef3ca6163
+      internalID: -891511505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Death
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 4
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51480847484f8fb5f8d2d7fdecd36f48
+      internalID: 1937869384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-Play
+      rect:
+        serializedVersion: 2
+        x: 944.5
+        y: 4
+        width: 305.5
+        height: 305.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1da61708b896989bc0d43ef915be43f
+      internalID: -507774323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f0e1bc9e2edeb1845901aea52bb23130
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      icon-Armor: -592925386
+      icon-Audio: -891511505
+      icon-Damage: 1706304608
+      icon-Death: 1937869384
+      icon-DoubleTarget: 1847384510
+      icon-Life: 977312385
+      icon-Minion: 177393841
+      icon-Pause: -31649566
+      icon-Pierce: 1008628128
+      icon-Play: -507774323
+      icon-Projectiles: 1195397512
+      icon-Range: 1328183097
+      icon-Regeneration: 522420832
+      icon-Reroll: 2028497890
+      icon-Speed: 419935238
+      icon-Xp: -1937481955
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 438208
+  packageName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  packageVersion: 1.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Demo/Shared/Resources/MonsterAtelierDemo/Art/icons.png
+  uploadId: 1069024

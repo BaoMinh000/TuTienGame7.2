@@ -1,0 +1,68 @@
+{
+  "id": "kawaii-dragon-hoard",
+  "number": 6,
+  "title": "Ruby’s Dragon Horde",
+  "version": "1.0.0",
+  "characters": [
+    {
+      "id": "kawaii-ruby-hoardling",
+      "name": "Ruby Hoardling",
+      "description": "A ruby-red guardian with golden horns and bright back crystals.",
+      "color": "#df8e9c"
+    },
+    {
+      "id": "kawaii-ember-drake",
+      "name": "Ember Drake",
+      "description": "A charcoal drake with orange plates and little ember markings.",
+      "color": "#e7a27d"
+    },
+    {
+      "id": "kawaii-frost-wyvern",
+      "name": "Frost Wyvern",
+      "description": "A two-footed ice-blue wyvern with frosty fins and membrane wings.",
+      "color": "#b8d7ed"
+    },
+    {
+      "id": "kawaii-moss-wyrm",
+      "name": "Moss Wyrm",
+      "description": "A winding sage dragon with branch antlers and a leaf-tipped tail.",
+      "color": "#b6c288"
+    },
+    {
+      "id": "kawaii-tide-dragon",
+      "name": "Tide Dragon",
+      "description": "A sea-glass dragon with pink gills and a dolphin-like tail.",
+      "color": "#9cd8d1"
+    },
+    {
+      "id": "kawaii-storm-quetzal",
+      "name": "Storm Quetzal",
+      "description": "A violet feather dragon with golden crest feathers and talons.",
+      "color": "#b9a6d6"
+    },
+    {
+      "id": "kawaii-obsidian-drake",
+      "name": "Obsidian Drake",
+      "description": "A squat stone drake with soft violet plates.",
+      "color": "#b3a0bb"
+    },
+    {
+      "id": "kawaii-bloom-dragon",
+      "name": "Bloom Dragon",
+      "description": "A green dragon with leaf wings and a pink petal collar.",
+      "color": "#c0cb91"
+    },
+    {
+      "id": "kawaii-mooncloud-long",
+      "name": "Mooncloud Long",
+      "description": "A long lilac dragon with golden antlers and a cloud-curl tail.",
+      "color": "#cec2e4"
+    },
+    {
+      "id": "kawaii-clockwork-dragon",
+      "name": "Clockwork Dragon",
+      "description": "A honey-brass dragon with hinged wings and small claw hands.",
+      "color": "#e2b77b"
+    }
+  ]
+}

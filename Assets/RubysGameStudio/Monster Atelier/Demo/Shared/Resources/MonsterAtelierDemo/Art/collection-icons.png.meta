@@ -1,0 +1,428 @@
+fileFormatVersion: 2
+guid: 9a7d77a8a960f9946acd2438491dfd76
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8319988420036032872
+    second: collection-icons_0
+  - first:
+      213: 3180613540208314340
+    second: collection-icons_1
+  - first:
+      213: -5668053065660924725
+    second: collection-icons_2
+  - first:
+      213: 9200201321269466117
+    second: collection-icons_3
+  - first:
+      213: 3474678413167399664
+    second: collection-icons_4
+  - first:
+      213: -6787498285676432323
+    second: collection-icons_5
+  - first:
+      213: 1223057968041905002
+    second: collection-icons_6
+  - first:
+      213: 6876931163326270996
+    second: collection-icons_7
+  - first:
+      213: 4059138800791437377
+    second: collection-icons_8
+  - first:
+      213: 2592505526004932759
+    second: collection-icons_9
+  - first:
+      213: 4075947421226185558
+    second: collection-icons_10
+  - first:
+      213: 6894307080039146090
+    second: collection-icons_11
+  - first:
+      213: 6655118367937615331
+    second: collection-icons_12
+  - first:
+      213: 7012855751281488930
+    second: collection-icons_13
+  - first:
+      213: -8148357456085192313
+    second: collection-icons_14
+  - first:
+      213: 1856577662702089988
+    second: collection-icons_15
+  - first:
+      213: 4050931300364025119
+    second: collection-icons_16
+  - first:
+      213: 39563771015325955
+    second: collection-icons_17
+  - first:
+      213: -2748375429337263894
+    second: collection-icons_18
+  - first:
+      213: -8588157000708069302
+    second: collection-icons_19
+  - first:
+      213: 6509322357268674876
+    second: collection-icons_20
+  - first:
+      213: 7184235314997762661
+    second: collection-icons_21
+  - first:
+      213: 3763478555468554766
+    second: collection-icons_22
+  - first:
+      213: 8668777368192795644
+    second: collection-icons_23
+  - first:
+      213: -5686940162210322110
+    second: collection-icons_24
+  - first:
+      213: -1164529181408573075
+    second: collection-icons_25
+  - first:
+      213: -5545823988108888667
+    second: collection-icons_26
+  - first:
+      213: 2676094849495666408
+    second: collection-icons_27
+  - first:
+      213: -385115371893950176
+    second: collection-icons_28
+  - first:
+      213: 8055400999508066436
+    second: collection-icons_29
+  - first:
+      213: -3980627964105181326
+    second: collection-icons_30
+  - first:
+      213: -1172550593972606476
+    second: collection-icons_31
+  - first:
+      213: -5580406862421227733
+    second: collection-icons_32
+  - first:
+      213: -367159466499538841
+    second: collection-icons_33
+  - first:
+      213: 1886060361742955472
+    second: collection-icons_34
+  - first:
+      213: -2349738858437650033
+    second: collection-icons_35
+  - first:
+      213: -7891139152910583775
+    second: collection-icons_36
+  - first:
+      213: -2568928794252328353
+    second: collection-icons_37
+  - first:
+      213: -1277794396430908797
+    second: collection-icons_38
+  - first:
+      213: 7887824041644151479
+    second: collection-icons_39
+  - first:
+      213: 5061788703496645631
+    second: collection-icons_40
+  - first:
+      213: 2390174931906200794
+    second: collection-icons_41
+  - first:
+      213: -3547301316198042333
+    second: collection-icons_42
+  - first:
+      213: -459099371502012571
+    second: collection-icons_43
+  - first:
+      213: 6560750921526122344
+    second: collection-icons_44
+  - first:
+      213: -1342819707691978824
+    second: collection-icons_45
+  - first:
+      213: 8344240748533186368
+    second: collection-icons_46
+  - first:
+      213: 1108893096718804210
+    second: collection-icons_47
+  - first:
+      213: 71471569414107783
+    second: collection-icons_48
+  - first:
+      213: 6909858334581333418
+    second: collection-icons_49
+  - first:
+      213: -6151979188467259646
+    second: collection-icons_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: icon-PickupRange
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f5ae734aa8643043a789843f56d9ae0
+      internalID: -990710675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-PickupRangeRare
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59ca470305ce3fb4197d1c4a30c9c29f
+      internalID: -404135249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-DamageRare
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edc0c31d10e06c1409cfe9cc7eaccf8a
+      internalID: 1283311976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-SpawnRate
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c4d7b97d770c7c44b7c60a30df3f9e7
+      internalID: -1050818686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stat-pickups
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04ad3dabc3e667f4a979b3221370463d
+      internalID: 337622255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stat-best
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9364ed44d5eba734dad7d8ae7c53c424
+      internalID: -1797031498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 00e9856dd1fae7948bb7c83902934998
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      icon-DamageRare: 1283311976
+      icon-PickupRange: -990710675
+      icon-PickupRangeRare: -404135249
+      icon-SpawnRate: -1050818686
+      stat-best: -1797031498
+      stat-pickups: 337622255
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 438208
+  packageName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  packageVersion: 1.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Demo/Shared/Resources/MonsterAtelierDemo/Art/collection-icons.png
+  uploadId: 1069024

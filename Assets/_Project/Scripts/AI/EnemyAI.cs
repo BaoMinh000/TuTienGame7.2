@@ -17,6 +17,11 @@ namespace TuTien
         public int tier;
         public Vector3 spawnPoint;
         public MonsterSpawner spawner;
+        [Header("Dữ liệu loài (null = quái kiểu cũ của vùng)")]
+        public MonsterData data;
+        public int spawnEntry = -1;
+        public HanhViQuai hanhVi = HanhViQuai.HungHan;
+        CharacterCombat grudge;   // kẻ đã đánh mình (dùng cho quái trung lập)
 
         public CharacterCombat Combat { get; private set; }
         public CharacterCombat Target { get; private set; }
@@ -35,6 +40,7 @@ namespace TuTien
             footOffset = transform.position.y - Ground.HeightAt(transform.position);
             spawnPoint = transform.position;
             Combat.OnDied += HandleDied;
+            Combat.OnReceivedHit += HandleHit;
         }
 
         void Update()
@@ -59,9 +65,28 @@ namespace TuTien
             }
         }
 
+        void HandleHit(CharacterCombat attacker, DamageResult result)
+        {
+            if (hanhVi == HanhViQuai.TrungLap && attacker != null && attacker.IsAlive) grudge = attacker;
+        }
+
+        /// <summary>Đồng bọn kêu gọi: nhận mục tiêu nếu đang rảnh.</summary>
+        void Alert(CharacterCombat t)
+        {
+            if (Combat == null || !Combat.IsAlive || t == null || !t.IsAlive) return;
+            if (Target == null || !Target.IsAlive) Target = t;
+        }
+
         void AcquireTarget()
         {
             if (Target != null && Target.IsAlive) return;
+            if (hanhVi == HanhViQuai.TrungLap)
+            {
+                // Quái hiền: chỉ đánh kẻ đã đánh mình
+                Target = grudge != null && grudge.IsAlive ? grudge : null;
+                if (Target == null) grudge = null;
+                return;
+            }
             CharacterCombat best = null; float bd = aggroRadius * aggroRadius;
             var player = PlayerController.Instance != null ? PlayerController.Instance.Combat : null;
             if (player != null && player.IsAlive)
@@ -76,6 +101,12 @@ namespace TuTien
                 if (d < bd) { bd = d; best = n.Combat; }
             }
             Target = best;
+            if (best != null && hanhVi == HanhViQuai.BayDan)
+            {
+                // Gọi cả bầy (cùng loài, trong 15m)
+                foreach (var o in All)
+                    if (o != this && o.data == data && (Flat(o.transform.position) - Flat(transform.position)).sqrMagnitude < 225f) o.Alert(best);
+            }
         }
 
         void Wander(float dt)
@@ -115,6 +146,7 @@ namespace TuTien
                     if (Random.value < 0.5f) inv.Add(db.GetItem("yeu_dan"), 1);
                     if (Random.value < 0.15f) inv.Add(db.GetItem("hoi_huyet_dan"), 1);
                     if (Random.value < 0.04f + tier * 0.002f) inv.Add(db.GetItem(Random.value < 0.5f ? "kiem_sat" : "nhan_linh"), 1);
+                    RollSpeciesDrops(inv);
                     EventBus.Log(string.Format("Hạ {0}: +{1} tu vi, +{2} linh thạch", self.displayName, Mathf.RoundToInt(expReward), linhThachReward));
                 }
                 else
@@ -126,6 +158,19 @@ namespace TuTien
             if (spawner != null) spawner.NotifyDeath(this);
             CurrentSpeed = 0f;
             Destroy(gameObject, 2f);
+        }
+
+        /// <summary>Đồ rơi riêng của loài (cộng thêm vào phần rơi mặc định).</summary>
+        void RollSpeciesDrops(Inventory inv)
+        {
+            if (data == null || data.drops == null) return;
+            foreach (var d in data.drops)
+            {
+                if (d == null || d.item == null || Random.value >= d.tyLe) continue;
+                int n = Random.Range(Mathf.Max(1, d.min), Mathf.Max(d.min, d.max) + 1);
+                inv.Add(d.item, n);
+                EventBus.Log("Nhặt được " + n + " " + d.item.tenItem);
+            }
         }
 
         static Vector3 Flat(Vector3 v) { v.y = 0; return v; }

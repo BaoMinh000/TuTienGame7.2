@@ -405,22 +405,28 @@ namespace TuTien
             return go;
         }
 
-        public static GameObject CreateMonster(RegionData region, int tier, Vector3 pos)
+        public static GameObject CreateMonster(RegionData region, int tier, Vector3 pos, MonsterData data = null)
         {
             var chain = GameDatabase.Instance.canhGioi;
             var c = chain[Mathf.Clamp(tier, 0, chain.Length - 1)];
             float s = 0.9f + tier * 0.05f;
             Color col = Color.Lerp(region.mau, Color.black, 0.35f);
 
-            var monsterPrefab = ResolveMonsterPrefab(region);
+            // Loài quái riêng (MonsterData) ưu tiên hơn rule prefab theo vùng
+            var monsterPrefab = data != null && data.model != null ? data.model : ResolveMonsterPrefab(region);
+            string baseName = data != null && !string.IsNullOrEmpty(data.tenQuai) ? data.tenQuai : region.monsterName;
+            if (data != null && data.model == null) col = Color.Lerp(data.mau, Color.black, 0.2f);
             GameObject go, model = null;
-            string monsterName = region.monsterName + " " + (tier + 1);
+            string monsterName = baseName + " " + (tier + 1);
+            float labelY = 1.3f;
             if (monsterPrefab != null)
             {
                 go = new GameObject(monsterName);
                 go.transform.position = Ground.Snap(new Vector3(pos.x, 0f, pos.z));
-                model = CharacterVisual.Attach(go, monsterPrefab);
-                go.transform.localScale *= s;
+                model = CharacterVisual.Attach(go, monsterPrefab, data != null ? data.chieuCao : 0f, data != null ? data.yaw : 0f);
+                go.transform.localScale *= s * (data != null ? data.scale : 1f);
+                if (data != null && data.model != null && data.tintStrength > 0f) CharacterVisual.Tint(model, data.mauNhuom, data.tintStrength);
+                if (data != null && data.chieuCao > 0f) labelY = data.chieuCao + 0.4f;
             }
             else
             {
@@ -428,7 +434,13 @@ namespace TuTien
                 go = Body(monsterName, col, ground + Vector3.up * s * 0.5f, new Vector3(s, s, s), PrimitiveType.Sphere);
             }
             var anim = go.AddComponent<CharacterAnimationController>();
-            anim.Bind(model, Gender.Nam);
+            if (data != null && model != null && data.clipDi != null)
+            {
+                // Model thú dạng Generic: chạy clip trực tiếp, đánh/chết dùng hiệu ứng thủ tục
+                go.AddComponent<MonsterAnimator>().Setup(model, data);
+                anim.Bind(null, Gender.Nam);
+            }
+            else anim.Bind(model, Gender.Nam);
 
             var stats = go.TryGetComponent<CharacterStats>(out var existingStats)
                 ? existingStats
@@ -441,13 +453,14 @@ namespace TuTien
                 : go.AddComponent<CharacterCombat>();
 
             combat.team = Team.Monster;
-            combat.displayName = region.monsterName + " " + CanhGioiNames.Dai(c.daiCanhGioi) + " " + c.danhHieu;
-            combat.monsterElement = region.monsterElement;
-            combat.basicInterval = 1.4f;
+            combat.displayName = (data != null && data.laBoss ? "[Boss] " : "") + baseName + " " + CanhGioiNames.Dai(c.daiCanhGioi) + " " + c.danhHieu;
+            combat.monsterElement = data != null && data.nguHanh != NguHanh.None ? data.nguHanh : region.monsterElement;
+            combat.basicInterval = data != null ? data.attackInterval : 1.4f;
 
-            stats.SetBase(StatType.MaxHP, 40f + c.bonusHP * 0.5f);
-            stats.SetBase(StatType.Cong, 3f + c.bonusCong * 0.6f);
-            stats.SetBase(StatType.Thu, c.bonusCong * 0.15f);
+            float hpMul = data != null ? data.hpMul : 1f, congMul = data != null ? data.congMul : 1f, thuMul = data != null ? data.thuMul : 1f;
+            stats.SetBase(StatType.MaxHP, (40f + c.bonusHP * 0.5f) * hpMul);
+            stats.SetBase(StatType.Cong, (3f + c.bonusCong * 0.6f) * congMul);
+            stats.SetBase(StatType.Thu, c.bonusCong * 0.15f * thuMul);
             stats.SetBase(StatType.NeTranh, 0.03f);
             hp.FillAll();
 
@@ -458,13 +471,25 @@ namespace TuTien
             ai.expReward = c.expYeuCau * 0.03f + 5f;
             ai.linhThachReward = 3 + tier * 3;
             ai.moveSpeed = 3f + Mathf.Min(tier, 10) * 0.1f;
+            if (data != null)
+            {
+                ai.data = data;
+                ai.hanhVi = data.hanhVi;
+                ai.aggroRadius = data.aggroRadius;
+                ai.attackRange = data.attackRange;
+                ai.moveSpeed *= data.speedMul;
+                ai.expReward *= data.expMul;
+                ai.linhThachReward = (long)Mathf.Round(ai.linhThachReward * data.linhThachMul);
+                if (data.laBoss) ai.leashRadius = 40f;
+            }
 
             if (monsterPrefab == null)
             {
                 // mắt để nhìn ra hướng cho primitive
                 Fx.Prim(PrimitiveType.Sphere, Color.white, go.transform.position + go.transform.forward * s * 0.4f + Vector3.up * s * 0.15f, Vector3.one * 0.25f * s, go.transform);
             }
-            Fx.MakeLabel(combat.displayName, go.transform, new Vector3(0, 1.3f, 0), new Color(1f, 0.6f, 0.6f), 0.09f);
+            Color labelCol = data != null && data.laBoss ? new Color(1f, 0.85f, 0.3f) : new Color(1f, 0.6f, 0.6f);
+            Fx.MakeLabel(combat.displayName, go.transform, new Vector3(0, labelY, 0), labelCol, 0.09f);
             return go;
         }
 

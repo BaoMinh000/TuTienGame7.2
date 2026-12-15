@@ -1,0 +1,887 @@
+{
+  "version": 4,
+  "character": "kawaii-obsidian-drake",
+  "image": "kawaii-obsidian-drake-atlas-v4.png",
+  "cell": 512,
+  "columns": 8,
+  "rows": 8,
+  "pivot": [
+    256,
+    435
+  ],
+  "minimumPadding": 16,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "preserveLift": false,
+      "frames": [
+        {
+          "frame": 0,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 2,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 3,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 4,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 5,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 6,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 7,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "name": "happy",
+      "row": 1,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "preserveLift": false,
+      "frames": [
+        {
+          "frame": 0,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 2,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 424
+          },
+          "scale": 1
+        },
+        {
+          "frame": 3,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 411
+          },
+          "scale": 1
+        },
+        {
+          "frame": 4,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 411
+          },
+          "scale": 1
+        },
+        {
+          "frame": 5,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 424
+          },
+          "scale": 1
+        },
+        {
+          "frame": 6,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 7,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "name": "cry",
+      "row": 2,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "preserveLift": false,
+      "frames": [
+        {
+          "frame": 0,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 2,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 3,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 4,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 5,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 6,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 7,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "name": "walk",
+      "row": 3,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "preserveLift": false,
+      "frames": [
+        {
+          "frame": 0,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 2,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 3,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 4,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 5,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 6,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 7,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "name": "attack",
+      "row": 4,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "preserveLift": false,
+      "frames": [
+        {
+          "frame": 0,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 2,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 3,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 4,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 5,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 6,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 7,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "name": "jump",
+      "row": 5,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "preserveLift": false,
+      "frames": [
+        {
+          "frame": 0,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 423
+          },
+          "scale": 1
+        },
+        {
+          "frame": 2,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 396
+          },
+          "scale": 1
+        },
+        {
+          "frame": 3,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 379
+          },
+          "scale": 1
+        },
+        {
+          "frame": 4,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 374
+          },
+          "scale": 1
+        },
+        {
+          "frame": 5,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 386
+          },
+          "scale": 1
+        },
+        {
+          "frame": 6,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 411
+          },
+          "scale": 1
+        },
+        {
+          "frame": 7,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "name": "hit",
+      "row": 6,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "preserveLift": false,
+      "frames": [
+        {
+          "frame": 0,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 2,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 3,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 4,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 5,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 6,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 7,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "name": "death",
+      "row": 7,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 6,
+      "loop": false,
+      "holdLast": true,
+      "preserveLift": false,
+      "frames": [
+        {
+          "frame": 0,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 2,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 3,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 4,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 5,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 6,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        },
+        {
+          "frame": 7,
+          "offset": [
+            0,
+            0
+          ],
+          "body": {
+            "bottom": 435
+          },
+          "scale": 1
+        }
+      ]
+    }
+  ]
+}

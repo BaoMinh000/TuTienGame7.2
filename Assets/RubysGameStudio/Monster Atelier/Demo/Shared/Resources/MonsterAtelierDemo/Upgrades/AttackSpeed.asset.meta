@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ce9a3bc7cabb3a24c8f4e8ae3f1dbd2b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 438208
+  packageName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  packageVersion: 1.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Demo/Shared/Resources/MonsterAtelierDemo/Upgrades/AttackSpeed.asset
+  uploadId: 1069024

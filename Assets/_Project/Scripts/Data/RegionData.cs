@@ -14,6 +14,15 @@ namespace TuTien
         public int soLuong = 4;
     }
 
+    /// <summary>Một loài quái sống ở vùng và số con tồn tại cùng lúc (chết thì hồi sinh).</summary>
+    [Serializable]
+    public class RegionMonster
+    {
+        public MonsterData monster;
+        [Tooltip("Số con tồn tại cùng lúc trong vùng.")]
+        public int soLuong = 3;
+    }
+
     [CreateAssetMenu(menuName = "TuTien/Region", fileName = "Region")]
     public class RegionData : ScriptableObject
     {
@@ -28,10 +37,25 @@ namespace TuTien
         public NguHanh monsterElement = NguHanh.None;
         public string monsterName = "Yêu thú";
         public Color mau = Color.green;
+        [Tooltip("Chỉ dùng khi danh sách 'Quai' bên dưới trống (kiểu cũ: một loại quái chung của vùng).")]
         public int soLuongQuai = 8;
+        [Header("Quái vật của vùng")]
+        [Tooltip("Các loài quái sống ở vùng này. Trống = dùng kiểu cũ (monsterName + soLuongQuai).")]
+        public List<RegionMonster> quai = new List<RegionMonster>();
         [Header("Đặc sản (tài nguyên riêng của vùng)")]
         [Tooltip("Thêm vật phẩm chỉ có ở vùng này, hoặc đổi số lượng của vật phẩm vốn rải đều (đặt 0 để vùng này không có).")]
         public List<RegionResource> dacSan = new List<RegionResource>();
+
+        /// <summary>Có khai báo loài quái riêng không.</summary>
+        public bool HasMonsterList
+        {
+            get
+            {
+                if (quai == null) return false;
+                for (int i = 0; i < quai.Count; i++) if (quai[i] != null && quai[i].monster != null && quai[i].soLuong > 0) return true;
+                return false;
+            }
+        }
     }
 
     public struct ResourceSpawn

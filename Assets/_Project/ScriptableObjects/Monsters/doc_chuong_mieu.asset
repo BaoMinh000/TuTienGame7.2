@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c1807b9f8a15c589c0007f28c93de4e, type: 3}
+  m_Name: doc_chuong_mieu
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.MonsterData
+  id: doc_chuong_mieu
+  tenQuai: "\u0110\u1ED9c Ch\u01B0\u1EDBng Mi\u00EAu"
+  moTa: "M\u00E8o y\u00EAu \u1EA9n trong ch\u01B0\u1EDBng kh\u00ED \u0111\u1EA7m l\u1EA7y, lao ra c\u00E0o r\u1ED3i l\u00F9i. C\u1EF1c nguy hi\u1EC3m v\u1EDBi ng\u01B0\u1EDDi \u00EDt m\u00E1u."
+  nguHanh: 0
+  hanhVi: 0
+  laBoss: 0
+  hpMul: 0.6
+  congMul: 1.9
+  thuMul: 0.8
+  speedMul: 1.35
+  expMul: 1.4
+  linhThachMul: 1.4
+  aggroRadius: 13
+  attackRange: 1.8
+  attackInterval: 0.9
+  minTier: -1
+  maxTier: -1
+  tierBonus: 0
+  respawnDelay: 0
+  model: {fileID: 919132149155446097, guid: 7f8f603e9f82c6d469341c744c6ca664, type: 3}
+  chieuCao: 0.8
+  scale: 1.2
+  yaw: 0
+  mauNhuom: {r: 0.6, g: 0.3, b: 0.8, a: 1}
+  tintStrength: 0.7
+  mau: {r: 0.6, g: 0.3, b: 0.8, a: 1}
+  clipDung: {fileID: 8577818109400774170, guid: 7f8f603e9f82c6d469341c744c6ca664, type: 3}
+  clipDi: {fileID: -5156239905007698629, guid: 7f8f603e9f82c6d469341c744c6ca664, type: 3}
+  clipChay: {fileID: 2428467827692170992, guid: 7f8f603e9f82c6d469341c744c6ca664, type: 3}
+  drops:
+  - item: {fileID: 11400000, guid: d5c0f9526145c0a428ba654a90fe24ac, type: 2}
+    tyLe: 0.2
+    min: 1
+    max: 1
+  - item: {fileID: 11400000, guid: 56d2901445f35fd4891cd1de76cf2261, type: 2}
+    tyLe: 0.06
+    min: 1
+    max: 1

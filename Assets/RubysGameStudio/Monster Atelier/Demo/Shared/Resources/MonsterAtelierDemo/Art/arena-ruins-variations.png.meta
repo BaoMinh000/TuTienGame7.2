@@ -1,0 +1,557 @@
+fileFormatVersion: 2
+guid: 8f4175171a05282458cd54a48ff4a907
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2411140361844211143
+    second: arena-ruins-variations_0
+  - first:
+      213: 5746729152541512366
+    second: arena-ruins-variations_1
+  - first:
+      213: 2608713289764733195
+    second: arena-ruins-variations_2
+  - first:
+      213: -2565858898729120734
+    second: arena-ruins-variations_3
+  - first:
+      213: -8880396028878770876
+    second: arena-ruins-variations_4
+  - first:
+      213: 2836426290251921798
+    second: arena-ruins-variations_5
+  - first:
+      213: 3473257222259869326
+    second: arena-ruins-variations_6
+  - first:
+      213: -5545511308309513759
+    second: arena-ruins-variations_7
+  - first:
+      213: 5420240666124396068
+    second: arena-ruins-variations_8
+  - first:
+      213: 3889910892910780356
+    second: arena-ruins-variations_9
+  - first:
+      213: -2753783466167989125
+    second: arena-ruins-variations_10
+  - first:
+      213: 4890362179876812929
+    second: arena-ruins-variations_11
+  - first:
+      213: 5539536372940675081
+    second: arena-ruins-variations_12
+  - first:
+      213: 8730734826038084775
+    second: arena-ruins-variations_13
+  - first:
+      213: 7330023017190324058
+    second: arena-ruins-variations_14
+  - first:
+      213: -7930956772932248983
+    second: arena-ruins-variations_15
+  - first:
+      213: -647450214471499654
+    second: arena-ruins-variations_16
+  - first:
+      213: -5560237827745442022
+    second: arena-ruins-variations_17
+  - first:
+      213: 8554649578552408705
+    second: arena-ruins-variations_18
+  - first:
+      213: -4212561770652632800
+    second: arena-ruins-variations_19
+  - first:
+      213: 5730626054499894319
+    second: arena-ruins-variations_20
+  - first:
+      213: -8725939892338671335
+    second: arena-ruins-variations_21
+  - first:
+      213: -4607579554114170700
+    second: arena-ruins-variations_22
+  - first:
+      213: 2321333098047971772
+    second: arena-ruins-variations_23
+  - first:
+      213: 8180257763272921538
+    second: arena-ruins-variations_24
+  - first:
+      213: 5584299763849336257
+    second: arena-ruins-variations_25
+  - first:
+      213: -5479576597905397977
+    second: arena-ruins-variations_26
+  - first:
+      213: 7886608082569111869
+    second: arena-ruins-variations_27
+  - first:
+      213: 6007782162134818562
+    second: arena-ruins-variations_28
+  - first:
+      213: -7562090948422018949
+    second: arena-ruins-variations_29
+  - first:
+      213: 3936431499445529728
+    second: arena-ruins-variations_30
+  - first:
+      213: -995454180743854616
+    second: arena-ruins-variations_31
+  - first:
+      213: 569801072275811800
+    second: arena-ruins-variations_32
+  - first:
+      213: -6803440432322821555
+    second: arena-ruins-variations_33
+  - first:
+      213: -274310587228651230
+    second: arena-ruins-variations_34
+  - first:
+      213: -960442994177216408
+    second: arena-ruins-variations_35
+  - first:
+      213: 46212029569802704
+    second: arena-ruins-variations_36
+  - first:
+      213: 8349578030992828949
+    second: arena-ruins-variations_37
+  - first:
+      213: 8205694789196293288
+    second: arena-ruins-variations_38
+  - first:
+      213: 5857715625505720928
+    second: arena-ruins-variations_39
+  - first:
+      213: 284090159252776954
+    second: arena-ruins-variations_40
+  - first:
+      213: -5029275838665959474
+    second: arena-ruins-variations_41
+  - first:
+      213: 2525528472928783138
+    second: arena-ruins-variations_42
+  - first:
+      213: -6421305720876061974
+    second: arena-ruins-variations_43
+  - first:
+      213: 2188895691015427856
+    second: arena-ruins-variations_44
+  - first:
+      213: 1741129012449624055
+    second: arena-ruins-variations_45
+  - first:
+      213: -6164311403899349035
+    second: arena-ruins-variations_46
+  - first:
+      213: -1350118577805432726
+    second: arena-ruins-variations_47
+  - first:
+      213: 7538541364217328185
+    second: arena-ruins-variations_48
+  - first:
+      213: 2317348358755235080
+    second: arena-ruins-variations_49
+  - first:
+      213: -423777563208983418
+    second: arena-ruins-variations_50
+  - first:
+      213: -5954632900805791614
+    second: arena-ruins-variations_51
+  - first:
+      213: -4759644950027905533
+    second: arena-ruins-variations_52
+  - first:
+      213: -5515600091948864256
+    second: arena-ruins-variations_53
+  - first:
+      213: -8952043816587815340
+    second: arena-ruins-variations_54
+  - first:
+      213: 6565139153025432231
+    second: arena-ruins-variations_55
+  - first:
+      213: -519974604458972999
+    second: arena-ruins-variations_56
+  - first:
+      213: 1751091376373402055
+    second: arena-ruins-variations_57
+  - first:
+      213: -7749224536049930771
+    second: arena-ruins-variations_58
+  - first:
+      213: 417948142779596521
+    second: arena-ruins-variations_59
+  - first:
+      213: -8823940210454570128
+    second: arena-ruins-variations_60
+  - first:
+      213: 2846107061834297711
+    second: arena-ruins-variations_61
+  - first:
+      213: -7668504303134225165
+    second: arena-ruins-variations_62
+  - first:
+      213: -2907909017822935976
+    second: arena-ruins-variations_63
+  - first:
+      213: 2665240484994324
+    second: arena-ruins-variations_64
+  - first:
+      213: -4683605822230452257
+    second: arena-ruins-variations_65
+  - first:
+      213: -6340514547588500837
+    second: arena-ruins-variations_66
+  - first:
+      213: 5046583253570654186
+    second: arena-ruins-variations_67
+  - first:
+      213: 1343664521046803786
+    second: arena-ruins-variations_68
+  - first:
+      213: 2174353500442760878
+    second: arena-ruins-variations_69
+  - first:
+      213: 5916031582956070836
+    second: arena-ruins-variations_70
+  - first:
+      213: 7687410633393729298
+    second: arena-ruins-variations_71
+  - first:
+      213: 631489960328156475
+    second: arena-ruins-variations_72
+  - first:
+      213: -3812005664507269535
+    second: arena-ruins-variations_73
+  - first:
+      213: -6225240450838258744
+    second: arena-ruins-variations_74
+  - first:
+      213: -7498594828547012770
+    second: arena-ruins-variations_75
+  - first:
+      213: 3556402796913154423
+    second: arena-ruins-variations_76
+  - first:
+      213: 8552611760787322704
+    second: arena-ruins-variations_77
+  - first:
+      213: -4043375115271900887
+    second: arena-ruins-variations_78
+  - first:
+      213: -4719373749631897508
+    second: arena-ruins-variations_79
+  - first:
+      213: -5462954395697035948
+    second: arena-ruins-variations_80
+  - first:
+      213: -2833727744810898109
+    second: arena-ruins-variations_81
+  - first:
+      213: 5953807451780288909
+    second: arena-ruins-variations_82
+  - first:
+      213: -8345387331684709106
+    second: arena-ruins-variations_83
+  - first:
+      213: -2918950617160632428
+    second: arena-ruins-variations_84
+  - first:
+      213: -7226027634903129433
+    second: arena-ruins-variations_85
+  - first:
+      213: 2612919888415001550
+    second: arena-ruins-variations_86
+  - first:
+      213: 7710284147088192864
+    second: arena-ruins-variations_87
+  - first:
+      213: 3239980787837458626
+    second: arena-ruins-variations_88
+  - first:
+      213: 6188118830706264058
+    second: arena-ruins-variations_89
+  - first:
+      213: -1256598893665237308
+    second: arena-ruins-variations_90
+  - first:
+      213: 6557525880905815476
+    second: arena-ruins-variations_91
+  - first:
+      213: 4836009862841315670
+    second: arena-ruins-variations_92
+  - first:
+      213: -3768754075546687965
+    second: arena-ruins-variations_93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arena-ruins-variations-1
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 526
+        width: 291
+        height: 453
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a312c52a70dc9a4f89aeb8d5fc69ee4
+      internalID: -81294858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-ruins-variations-2
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 571
+        width: 464
+        height: 346
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77a9f5e441f1acb44b9c847eeb4bc582
+      internalID: -1347746107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-ruins-variations-3
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 573
+        width: 459
+        height: 346
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eddfaf5d57d640f48a3b9343e64109c6
+      internalID: 1436828765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-ruins-variations-4
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 77
+        width: 450
+        height: 345
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 996f556bb293a564c93a1bac27dd49af
+      internalID: 2029078512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-ruins-variations-5
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 71
+        width: 442
+        height: 382
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4955310b0151c39419dc808e59f7cbdf
+      internalID: 1364914692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-ruins-variations-6
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 92
+        width: 482
+        height: 288
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ee2f66029864204eb07206c1765fe8c
+      internalID: 897823512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 978602c11ffeb4b4dbffc7a79ccdd513
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      arena-ruins-variations-1: -81294858
+      arena-ruins-variations-2: -1347746107
+      arena-ruins-variations-3: 1436828765
+      arena-ruins-variations-4: 2029078512
+      arena-ruins-variations-5: 1364914692
+      arena-ruins-variations-6: 897823512
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 438208
+  packageName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  packageVersion: 1.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Demo/Shared/Resources/MonsterAtelierDemo/Art/arena-ruins-variations.png
+  uploadId: 1069024

@@ -1,0 +1,1801 @@
+fileFormatVersion: 2
+guid: 2878556363b3b3145abb78366280066d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5345149754147296288
+    second: kawaii-ruby-hoardling-atlas-v4_0
+  - first:
+      213: -8510454116594977050
+    second: kawaii-ruby-hoardling-atlas-v4_1
+  - first:
+      213: 9138487167191537207
+    second: kawaii-ruby-hoardling-atlas-v4_2
+  - first:
+      213: -6034561657615374588
+    second: kawaii-ruby-hoardling-atlas-v4_3
+  - first:
+      213: -4220809250599209925
+    second: kawaii-ruby-hoardling-atlas-v4_4
+  - first:
+      213: 1208150905735193237
+    second: kawaii-ruby-hoardling-atlas-v4_5
+  - first:
+      213: 2641946787601800734
+    second: kawaii-ruby-hoardling-atlas-v4_6
+  - first:
+      213: 3098257683139775157
+    second: kawaii-ruby-hoardling-atlas-v4_7
+  - first:
+      213: 3181364232238722603
+    second: kawaii-ruby-hoardling-atlas-v4_8
+  - first:
+      213: -8264325561972372334
+    second: kawaii-ruby-hoardling-atlas-v4_9
+  - first:
+      213: -3027521044975923863
+    second: kawaii-ruby-hoardling-atlas-v4_10
+  - first:
+      213: -5795550272643172298
+    second: kawaii-ruby-hoardling-atlas-v4_11
+  - first:
+      213: 2885446201435874461
+    second: kawaii-ruby-hoardling-atlas-v4_12
+  - first:
+      213: -5577682909307965517
+    second: kawaii-ruby-hoardling-atlas-v4_13
+  - first:
+      213: -8526022765488823746
+    second: kawaii-ruby-hoardling-atlas-v4_14
+  - first:
+      213: -5433374336198785511
+    second: kawaii-ruby-hoardling-atlas-v4_15
+  - first:
+      213: -832400648154038089
+    second: kawaii-ruby-hoardling-atlas-v4_16
+  - first:
+      213: -2306426435272825606
+    second: kawaii-ruby-hoardling-atlas-v4_17
+  - first:
+      213: 6073135664036967744
+    second: kawaii-ruby-hoardling-atlas-v4_18
+  - first:
+      213: 2449856663456161752
+    second: kawaii-ruby-hoardling-atlas-v4_19
+  - first:
+      213: -8049054410026649554
+    second: kawaii-ruby-hoardling-atlas-v4_20
+  - first:
+      213: -2581893543249014694
+    second: kawaii-ruby-hoardling-atlas-v4_21
+  - first:
+      213: 2112155189366615135
+    second: kawaii-ruby-hoardling-atlas-v4_22
+  - first:
+      213: 3581517386549123060
+    second: kawaii-ruby-hoardling-atlas-v4_23
+  - first:
+      213: 7343091558503093199
+    second: kawaii-ruby-hoardling-atlas-v4_24
+  - first:
+      213: 1797723002862818306
+    second: kawaii-ruby-hoardling-atlas-v4_25
+  - first:
+      213: 4480659415584039700
+    second: kawaii-ruby-hoardling-atlas-v4_26
+  - first:
+      213: 5381859979511668171
+    second: kawaii-ruby-hoardling-atlas-v4_27
+  - first:
+      213: 6340278118183258899
+    second: kawaii-ruby-hoardling-atlas-v4_28
+  - first:
+      213: 6771475287917956564
+    second: kawaii-ruby-hoardling-atlas-v4_29
+  - first:
+      213: 7555304432409690895
+    second: kawaii-ruby-hoardling-atlas-v4_30
+  - first:
+      213: -1771886078884342145
+    second: kawaii-ruby-hoardling-atlas-v4_31
+  - first:
+      213: 4640683079986930480
+    second: kawaii-ruby-hoardling-atlas-v4_32
+  - first:
+      213: -3326634478396432155
+    second: kawaii-ruby-hoardling-atlas-v4_33
+  - first:
+      213: 4130768278619151359
+    second: kawaii-ruby-hoardling-atlas-v4_34
+  - first:
+      213: -5615919230323660771
+    second: kawaii-ruby-hoardling-atlas-v4_35
+  - first:
+      213: 1997740659049212366
+    second: kawaii-ruby-hoardling-atlas-v4_36
+  - first:
+      213: 7922283307138435971
+    second: kawaii-ruby-hoardling-atlas-v4_37
+  - first:
+      213: -4747546379298317159
+    second: kawaii-ruby-hoardling-atlas-v4_38
+  - first:
+      213: -5739878718679275452
+    second: kawaii-ruby-hoardling-atlas-v4_39
+  - first:
+      213: 3873622744825899817
+    second: kawaii-ruby-hoardling-atlas-v4_40
+  - first:
+      213: -5196022815163476830
+    second: kawaii-ruby-hoardling-atlas-v4_41
+  - first:
+      213: -993781950096529928
+    second: kawaii-ruby-hoardling-atlas-v4_42
+  - first:
+      213: -7534029625882109741
+    second: kawaii-ruby-hoardling-atlas-v4_43
+  - first:
+      213: -8468745721241005687
+    second: kawaii-ruby-hoardling-atlas-v4_44
+  - first:
+      213: -7071665058435795389
+    second: kawaii-ruby-hoardling-atlas-v4_45
+  - first:
+      213: 276123770468986683
+    second: kawaii-ruby-hoardling-atlas-v4_46
+  - first:
+      213: 5278903402283104749
+    second: kawaii-ruby-hoardling-atlas-v4_47
+  - first:
+      213: 47425965891356727
+    second: kawaii-ruby-hoardling-atlas-v4_48
+  - first:
+      213: -4249199943053793657
+    second: kawaii-ruby-hoardling-atlas-v4_49
+  - first:
+      213: -3654888753867050837
+    second: kawaii-ruby-hoardling-atlas-v4_50
+  - first:
+      213: -2933301766853476805
+    second: kawaii-ruby-hoardling-atlas-v4_51
+  - first:
+      213: -6266016783408884997
+    second: kawaii-ruby-hoardling-atlas-v4_52
+  - first:
+      213: 3557474594009490054
+    second: kawaii-ruby-hoardling-atlas-v4_53
+  - first:
+      213: 3775190319810074817
+    second: kawaii-ruby-hoardling-atlas-v4_54
+  - first:
+      213: -324653863146971417
+    second: kawaii-ruby-hoardling-atlas-v4_55
+  - first:
+      213: -2794277774892333241
+    second: kawaii-ruby-hoardling-atlas-v4_56
+  - first:
+      213: 6316442098048779748
+    second: kawaii-ruby-hoardling-atlas-v4_57
+  - first:
+      213: -2109643367058779967
+    second: kawaii-ruby-hoardling-atlas-v4_58
+  - first:
+      213: 2417064083120040550
+    second: kawaii-ruby-hoardling-atlas-v4_59
+  - first:
+      213: -170572840895345454
+    second: kawaii-ruby-hoardling-atlas-v4_60
+  - first:
+      213: -703203566018279212
+    second: kawaii-ruby-hoardling-atlas-v4_61
+  - first:
+      213: -1792346620490720881
+    second: kawaii-ruby-hoardling-atlas-v4_62
+  - first:
+      213: 431962126132956618
+    second: kawaii-ruby-hoardling-atlas-v4_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-idle-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dcf7b170d4ccb2009f7ee7ba7f2b3ce
+      internalID: 1523266307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-idle-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89ae22cdc1f69664731e3df1f84031ea
+      internalID: 1299388936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-idle-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4d271812fffa686fbf8d2afd88d13b4
+      internalID: 93242882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-idle-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a42a4a8867ad6f80974fe9fa064be3f0
+      internalID: 3852633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-idle-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f236d4259d92af67d21fc40eed9ed50
+      internalID: 1682949302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-idle-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0df0aefe35b0cc0140072ba17c2b638e
+      internalID: -1031655616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-idle-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c01ccf1272712c448186cb1eb64d7513
+      internalID: -2052864176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-idle-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdc69b7196002c74b1f36b518c9b1082
+      internalID: -1617944291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-happy-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91997ca3e5e4e6002872e621a49ee1e0
+      internalID: -1214726669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-happy-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aecef464a9191fcc2d151775a563fae
+      internalID: -830307193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-happy-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdb67162b6998854babe467dc6de317b
+      internalID: -334731665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-happy-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd6239d2b426d1b37e060470e66df0d6
+      internalID: -732688599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-happy-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f36013a40514c971e8036852ba17a04b
+      internalID: -917695522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-happy-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3cc3ce54e08f7ff44ed80e2262e6f5f
+      internalID: 77970945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-happy-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c136676e3b1c4c77569017d0eaecdc
+      internalID: 426773601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-happy-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efc38bb95d71952faf6061185a6ec0f3
+      internalID: -106236884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-cry-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7330959f8d9c33381edd18dacb39ea57
+      internalID: -981121886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-cry-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fc4b95680dced7f7b0fa3b4ccc2eb5c
+      internalID: -1794083003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-cry-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97ae30969953e98cf8390adadc2d48f3
+      internalID: -1397548054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-cry-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20aa2d33a9de329e36c579f14c5806fa
+      internalID: -1814597693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-cry-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa7ef3a12b601efb4f5b981cdb4dfc08
+      internalID: -1052096407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-cry-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d01008ccb2785869e45b2f12a8856b8d
+      internalID: -639390002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-cry-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be5ca463aad20b59229ebd7a8942890f
+      internalID: -1061220257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-cry-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d11c390d59f5d80a35a84204f9580476
+      internalID: -1478304132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-walk-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d6098914d3c08fef9c1c7266c63c260
+      internalID: 1079139653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-walk-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cea092f6baf409c6f0f3c0f0c462e60a
+      internalID: 673284312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-walk-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85bddad643a2fbffeced05989371236d
+      internalID: 593186003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-walk-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05ffb0d4432e03b01a5b1ca7bd698c8b
+      internalID: 438210730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-walk-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: becbc132865dd96aebdfceb5f1c58b10
+      internalID: -296112450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-walk-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: babdd9f67e28e4e9dee3a68c5a80d163
+      internalID: -614770908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-walk-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8568456201953c2b73ac88b5432eee34
+      internalID: -249235257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-walk-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30ad38826cd581158786535c05b48563
+      internalID: 96895681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-attack-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c14bd4dcbaa5fa0812ccd91f2ea65fb6
+      internalID: -475955312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-attack-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81eeabd9223f3a1b629ec4f2360da70d
+      internalID: -1217705849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-attack-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d368b8ca479bc4e8b03cc1826c3d321
+      internalID: -101177329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-attack-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffe7c2c5b181c9758efa32dc7e2a954b
+      internalID: -942579769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-attack-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d042a6b5bab2f005fafac310f7211a6
+      internalID: -1503310927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-attack-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09fb935a2fdca76ed48e9f20a07c45b5
+      internalID: 335700353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-attack-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0440561db9c0f264357712235236bbc5
+      internalID: 963763833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-attack-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28c8f0b6d7fb7564be580d58f47ed587
+      internalID: 2106588383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-jump-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae4169e89273307f2508fa90a40244f4
+      internalID: 645662259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-jump-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cd57f1b493290387b71d80aa7476d66
+      internalID: 796909716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-jump-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f40e2cd7eee1ffbb877e4ca966b919a
+      internalID: 1213137652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-jump-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb3b21c0e9250df3e0a48c906738e3db
+      internalID: 663025122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-jump-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef53da8bcb8585abb5cb6255a6200615
+      internalID: 569450207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-jump-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f05eecc8ed0220017214ee3e10a2a9d
+      internalID: 415264595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-jump-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5b4101796935169176870e13eff581c
+      internalID: -363737404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-jump-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7aaf7ce2e8eac8f23ba8cf017b8f5ea
+      internalID: 1853267647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-hit-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7972a7801ca91297002e45fe4aa26903
+      internalID: 836189150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-hit-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fe22af18af079598a85df72abfc4d20
+      internalID: 402865139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-hit-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5cebffa6531249fc0518e938b4a1141
+      internalID: -408924335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-hit-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10e67597599674dfb7327211c4d217c8
+      internalID: 46416555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-hit-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05485e451f2172c991c9bbf0f64c15d0
+      internalID: 1823913995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-hit-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c334a536f0e0e728170e32217a8f859
+      internalID: -860129865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-hit-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb94df847ce8578b5c2299b0de5578be
+      internalID: 823841775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-hit-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d2de8ad258b81b581ac6932c4bca16a
+      internalID: -1287772808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-death-0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7442bf6dbeb990fc499a9c3037e42f65
+      internalID: -1139720153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-death-1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1cd076bc1bb684b25a98327d18a2adf
+      internalID: 491121216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-death-2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af1da2c729fa411477b6eb4b2f7cc60
+      internalID: -48076472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-death-3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31253034ecb12c8612dbaa6870bc4370
+      internalID: 572158451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-death-4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2ae9831c9b175b77f0e31a4930b5a59
+      internalID: -2138459228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-death-5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bd7c3a788ba9851a7eacc3c5a3e83d2
+      internalID: -1943016865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-death-6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a575b17080fda278a21e98879e619def
+      internalID: 320400497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kawaii-ruby-hoardling-death-7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15039062}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1446e6e12225248211f33933aa8db0bb
+      internalID: 1065851808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f414ab46e37e18240916dce222c9a451
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kawaii-ruby-hoardling-attack-0: -475955312
+      kawaii-ruby-hoardling-attack-1: -1217705849
+      kawaii-ruby-hoardling-attack-2: -101177329
+      kawaii-ruby-hoardling-attack-3: -942579769
+      kawaii-ruby-hoardling-attack-4: -1503310927
+      kawaii-ruby-hoardling-attack-5: 335700353
+      kawaii-ruby-hoardling-attack-6: 963763833
+      kawaii-ruby-hoardling-attack-7: 2106588383
+      kawaii-ruby-hoardling-cry-0: -981121886
+      kawaii-ruby-hoardling-cry-1: -1794083003
+      kawaii-ruby-hoardling-cry-2: -1397548054
+      kawaii-ruby-hoardling-cry-3: -1814597693
+      kawaii-ruby-hoardling-cry-4: -1052096407
+      kawaii-ruby-hoardling-cry-5: -639390002
+      kawaii-ruby-hoardling-cry-6: -1061220257
+      kawaii-ruby-hoardling-cry-7: -1478304132
+      kawaii-ruby-hoardling-death-0: -1139720153
+      kawaii-ruby-hoardling-death-1: 491121216
+      kawaii-ruby-hoardling-death-2: -48076472
+      kawaii-ruby-hoardling-death-3: 572158451
+      kawaii-ruby-hoardling-death-4: -2138459228
+      kawaii-ruby-hoardling-death-5: -1943016865
+      kawaii-ruby-hoardling-death-6: 320400497
+      kawaii-ruby-hoardling-death-7: 1065851808
+      kawaii-ruby-hoardling-happy-0: -1214726669
+      kawaii-ruby-hoardling-happy-1: -830307193
+      kawaii-ruby-hoardling-happy-2: -334731665
+      kawaii-ruby-hoardling-happy-3: -732688599
+      kawaii-ruby-hoardling-happy-4: -917695522
+      kawaii-ruby-hoardling-happy-5: 77970945
+      kawaii-ruby-hoardling-happy-6: 426773601
+      kawaii-ruby-hoardling-happy-7: -106236884
+      kawaii-ruby-hoardling-hit-0: 836189150
+      kawaii-ruby-hoardling-hit-1: 402865139
+      kawaii-ruby-hoardling-hit-2: -408924335
+      kawaii-ruby-hoardling-hit-3: 46416555
+      kawaii-ruby-hoardling-hit-4: 1823913995
+      kawaii-ruby-hoardling-hit-5: -860129865
+      kawaii-ruby-hoardling-hit-6: 823841775
+      kawaii-ruby-hoardling-hit-7: -1287772808
+      kawaii-ruby-hoardling-idle-0: 1523266307
+      kawaii-ruby-hoardling-idle-1: 1299388936
+      kawaii-ruby-hoardling-idle-2: 93242882
+      kawaii-ruby-hoardling-idle-3: 3852633
+      kawaii-ruby-hoardling-idle-4: 1682949302
+      kawaii-ruby-hoardling-idle-5: -1031655616
+      kawaii-ruby-hoardling-idle-6: -2052864176
+      kawaii-ruby-hoardling-idle-7: -1617944291
+      kawaii-ruby-hoardling-jump-0: 645662259
+      kawaii-ruby-hoardling-jump-1: 796909716
+      kawaii-ruby-hoardling-jump-2: 1213137652
+      kawaii-ruby-hoardling-jump-3: 663025122
+      kawaii-ruby-hoardling-jump-4: 569450207
+      kawaii-ruby-hoardling-jump-5: 415264595
+      kawaii-ruby-hoardling-jump-6: -363737404
+      kawaii-ruby-hoardling-jump-7: 1853267647
+      kawaii-ruby-hoardling-walk-0: 1079139653
+      kawaii-ruby-hoardling-walk-1: 673284312
+      kawaii-ruby-hoardling-walk-2: 593186003
+      kawaii-ruby-hoardling-walk-3: 438210730
+      kawaii-ruby-hoardling-walk-4: -296112450
+      kawaii-ruby-hoardling-walk-5: -614770908
+      kawaii-ruby-hoardling-walk-6: -249235257
+      kawaii-ruby-hoardling-walk-7: 96895681
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 438208
+  packageName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  packageVersion: 1.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Kawaii Monsters/Dragon Horde/Source/kawaii-ruby-hoardling-atlas-v4.png
+  uploadId: 1069024

@@ -1,0 +1,76 @@
+THIRD-PARTY NOTICES
+Ruby's Game Studio - Little Monsters Character Packs
+Applies to Character Packs 1-5 and Ruby's Dragon Horde, including their shared demos.
+
+Paths below are relative to Assets/RubysGameStudio/Monster Atelier/.
+The identified third-party components retain their respective licenses. The
+standard Unity Asset Store EULA applies to the publisher's supplied content
+subject to these identified third-party license terms.
+
+1. LIBERATION SANS FONT SOFTWARE
+Component: Liberation Sans, supplied with Unity TextMeshPro Essential Resources.
+License: SIL Open Font License, Version 1.1.
+Copyright: Digitized data copyright (c) 2010 Google Corporation, with Reserved
+Font Arimo, Tinos and Cousine. Copyright (c) 2012 Red Hat, Inc., with Reserved
+Font Name Liberation. The exact upstream notice and complete license are in:
+  Documentation/Licenses/LiberationSans-OFL.txt
+Original accompanying copies are also preserved at:
+  Demo/Shared/Resources/MonsterAtelierDemo/LiberationSans-LICENSE.txt
+  Demo/Shared/TMP Essential Resources/Fonts/LiberationSans - OFL.txt
+Covered files include:
+  Demo/Shared/Resources/MonsterAtelierDemo/SourceFont.ttf
+  Demo/Shared/TMP Essential Resources/Fonts/LiberationSans.ttf
+  Font data and glyph atlases in Demo/Shared/Resources/MonsterAtelierDemo/Font.asset
+  and the LiberationSans SDF font assets under TMP Essential Resources.
+The two TTF files are byte-identical copies of the supplied original font.
+Font software remains under the OFL, including when bundled with this asset.
+Modified font versions must respect the Reserved Font Name provisions.
+
+2. UNITY TEXTMESHPRO SHADERS AND SUPPORTING RESOURCES
+Source: Unity UI (com.unity.ugui 2.5.0), bundled TextMeshPro Essential Resources.
+Copyright: uGUI Copyright (c) 2015-2020 Unity Technologies ApS.
+License: Unity Companion License for Unity-dependent projects.
+Complete license and upstream copyright notice:
+  Documentation/Licenses/Unity-Companion-License.txt
+  Documentation/Licenses/Unity-UI-Copyright.txt
+Covered resource locations:
+  Demo/Shared/TextMesh Pro/Shaders/ (shaders, shader graphs and includes)
+  Demo/Shared/TMP Essential Resources/Resources/ (settings, styles, line-breaking
+  data and supporting materials). Font software/glyph data is covered separately
+  by Section 1 and the OFL; its separate license takes precedence for that data.
+Existing resource metadata, original comments and copyright notices are retained.
+
+3. UNITY REGISTRY DEPENDENCIES - NOT BUNDLED PACKAGE SOURCE OR BINARIES
+The demos use Unity UI/TextMeshPro, Input System and Universal Render Pipeline
+(including its Core/Shader Graph dependencies) obtained through Unity Package
+Manager. Their package source code and managed DLLs are not included in these
+character exports. Refer to each installed package's LICENSE and Third Party
+Notices files for its own terms. The supplied TMP resources in Section 2 are
+redistributed files and are explicitly covered above.
+See Getting Started.md for the required demo packages and setup instructions.
+
+4. DEVELOPMENT-ONLY NEWTONSOFT PROVENANCE
+The publisher's internal asset-authoring code uses Unity Registry package
+com.unity.nuget.newtonsoft-json 3.2.1. Neither that authoring builder nor Newtonsoft
+code/DLLs are distributed in these character packages. Newtonsoft is not required
+by the exported runtime, demos or included Configure Demos setup script.
+For transparency, the Unity package copyright notice and complete upstream MIT
+notices are provided in Documentation/Licenses/Newtonsoft-Development-Notices.txt.
+These identify James Newton-King, SaladLab, Kalle Jillheden and Mike Wuetherick
+as recorded in the upstream Unity package notices.
+
+5. PUBLISHER CONTENT AND GENERATION PROVENANCE
+Character/projectile illustrations and demo bitmap artwork were produced through
+AI-assisted generation and prepared as sprite atlases, animation sequences,
+prefabs, UI and demo resources. The product marketing includes the AI disclosure.
+Demo music and sound effects are original deterministic synthesis from oscillator
+signals and note sequences; no third-party audio sample library is embedded.
+No additional third-party font family or purchased Asset Store artwork is bundled.
+External service names/marks in social-link controls identify their respective
+services and do not imply endorsement.
+
+LICENSE FILE INDEX
+  Documentation/Licenses/LiberationSans-OFL.txt
+  Documentation/Licenses/Unity-Companion-License.txt
+  Documentation/Licenses/Unity-UI-Copyright.txt
+  Documentation/Licenses/Newtonsoft-Development-Notices.txt

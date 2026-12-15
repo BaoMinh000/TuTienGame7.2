@@ -1,0 +1,472 @@
+fileFormatVersion: 2
+guid: 9990f180220f2614399e930df4005470
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5176758966856429581
+    second: arena-cave-extra_0
+  - first:
+      213: 6339236474376815708
+    second: arena-cave-extra_1
+  - first:
+      213: -5270798504774151442
+    second: arena-cave-extra_2
+  - first:
+      213: -2927694573563373555
+    second: arena-cave-extra_3
+  - first:
+      213: 456650842401267549
+    second: arena-cave-extra_4
+  - first:
+      213: 6613638683854221051
+    second: arena-cave-extra_5
+  - first:
+      213: 3623838987579864885
+    second: arena-cave-extra_6
+  - first:
+      213: 2476562979091935299
+    second: arena-cave-extra_7
+  - first:
+      213: -4314855182270743792
+    second: arena-cave-extra_8
+  - first:
+      213: 5294760836776598549
+    second: arena-cave-extra_9
+  - first:
+      213: 9168480342083308854
+    second: arena-cave-extra_10
+  - first:
+      213: 6335212191657602116
+    second: arena-cave-extra_11
+  - first:
+      213: 5868668638450148087
+    second: arena-cave-extra_12
+  - first:
+      213: 8548517957741112851
+    second: arena-cave-extra_13
+  - first:
+      213: -827060950569271203
+    second: arena-cave-extra_14
+  - first:
+      213: -685930852190408133
+    second: arena-cave-extra_15
+  - first:
+      213: 2230027725495865873
+    second: arena-cave-extra_16
+  - first:
+      213: -2055771915189400893
+    second: arena-cave-extra_17
+  - first:
+      213: -2428331338158400121
+    second: arena-cave-extra_18
+  - first:
+      213: -7147772902608311979
+    second: arena-cave-extra_19
+  - first:
+      213: -3436151850486515898
+    second: arena-cave-extra_20
+  - first:
+      213: 6637670539547761641
+    second: arena-cave-extra_21
+  - first:
+      213: -8691053714743521826
+    second: arena-cave-extra_22
+  - first:
+      213: 7732335175271345373
+    second: arena-cave-extra_23
+  - first:
+      213: -1239745675095828694
+    second: arena-cave-extra_24
+  - first:
+      213: 4559616408382302803
+    second: arena-cave-extra_25
+  - first:
+      213: -5702529418402300004
+    second: arena-cave-extra_26
+  - first:
+      213: -7453293280506949840
+    second: arena-cave-extra_27
+  - first:
+      213: 3515918356863743734
+    second: arena-cave-extra_28
+  - first:
+      213: -9211639768982763350
+    second: arena-cave-extra_29
+  - first:
+      213: -2613569088537791130
+    second: arena-cave-extra_30
+  - first:
+      213: -8337878596523399546
+    second: arena-cave-extra_31
+  - first:
+      213: -187404722382421162
+    second: arena-cave-extra_32
+  - first:
+      213: 2855721243746571039
+    second: arena-cave-extra_33
+  - first:
+      213: -6768053264927246917
+    second: arena-cave-extra_34
+  - first:
+      213: 8047058066905251560
+    second: arena-cave-extra_35
+  - first:
+      213: -4468104017947791326
+    second: arena-cave-extra_36
+  - first:
+      213: 903594130170207764
+    second: arena-cave-extra_37
+  - first:
+      213: 9177179663670218260
+    second: arena-cave-extra_38
+  - first:
+      213: 962041865189819267
+    second: arena-cave-extra_39
+  - first:
+      213: 238372469081843414
+    second: arena-cave-extra_40
+  - first:
+      213: -6194425450581841413
+    second: arena-cave-extra_41
+  - first:
+      213: 2324013505581042978
+    second: arena-cave-extra_42
+  - first:
+      213: 2425686101726559169
+    second: arena-cave-extra_43
+  - first:
+      213: 8012433307851714150
+    second: arena-cave-extra_44
+  - first:
+      213: -5812135764891885513
+    second: arena-cave-extra_45
+  - first:
+      213: -6204532109405902835
+    second: arena-cave-extra_46
+  - first:
+      213: 4897881297053620961
+    second: arena-cave-extra_47
+  - first:
+      213: -5269711664042145645
+    second: arena-cave-extra_48
+  - first:
+      213: -751236336338643621
+    second: arena-cave-extra_49
+  - first:
+      213: -2255499613427447676
+    second: arena-cave-extra_50
+  - first:
+      213: -6552657287056289713
+    second: arena-cave-extra_51
+  - first:
+      213: -266915483657048478
+    second: arena-cave-extra_52
+  - first:
+      213: -5241919634276874244
+    second: arena-cave-extra_53
+  - first:
+      213: -5438843241990561082
+    second: arena-cave-extra_54
+  - first:
+      213: 4585525904787910101
+    second: arena-cave-extra_55
+  - first:
+      213: -194831981908633110
+    second: arena-cave-extra_56
+  - first:
+      213: 2410749717991831770
+    second: arena-cave-extra_57
+  - first:
+      213: -8163472185534682667
+    second: arena-cave-extra_58
+  - first:
+      213: 4899197854693040643
+    second: arena-cave-extra_59
+  - first:
+      213: -2621809579801452591
+    second: arena-cave-extra_60
+  - first:
+      213: 5433656357351483281
+    second: arena-cave-extra_61
+  - first:
+      213: -588031586749874251
+    second: arena-cave-extra_62
+  - first:
+      213: -1980140706183807293
+    second: arena-cave-extra_63
+  - first:
+      213: -790886044515549258
+    second: arena-cave-extra_64
+  - first:
+      213: -7293289474955389642
+    second: arena-cave-extra_65
+  - first:
+      213: 596238028331918742
+    second: arena-cave-extra_66
+  - first:
+      213: -8480038604363673697
+    second: arena-cave-extra_67
+  - first:
+      213: -4194982279624393653
+    second: arena-cave-extra_68
+  - first:
+      213: 2649797912295915345
+    second: arena-cave-extra_69
+  - first:
+      213: 1867107795312427141
+    second: arena-cave-extra_70
+  - first:
+      213: 1167697126967858648
+    second: arena-cave-extra_71
+  - first:
+      213: 7894854177523693002
+    second: arena-cave-extra_72
+  - first:
+      213: 7829939468495613183
+    second: arena-cave-extra_73
+  - first:
+      213: 9088122663350229053
+    second: arena-cave-extra_74
+  - first:
+      213: -926610969695971802
+    second: arena-cave-extra_75
+  - first:
+      213: -3251671001625051309
+    second: arena-cave-extra_76
+  - first:
+      213: 6839948718389691820
+    second: arena-cave-extra_77
+  - first:
+      213: -123000737097764115
+    second: arena-cave-extra_78
+  - first:
+      213: 6112995794618025231
+    second: arena-cave-extra_79
+  - first:
+      213: 6229809194666508424
+    second: arena-cave-extra_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arena-cave-extra-1
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 516
+        width: 462
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec24a95a108b904eb22aa506a69e4e7
+      internalID: 1994090868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-cave-extra-2
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 516
+        width: 374
+        height: 471
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6102fbb113d3da4ba5e4776cbc5ccfb
+      internalID: 1633416779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-cave-extra-3
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 43
+        width: 558
+        height: 399
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d40af442dc44d4438d84ec0317567ae
+      internalID: 339744041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arena-cave-extra-4
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 61
+        width: 444
+        height: 359
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d02b813160e203446adda3b03da33679
+      internalID: -1774569774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1f63ba111a6c52743b9ae833aae8dfc5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      arena-cave-extra-1: 1994090868
+      arena-cave-extra-2: 1633416779
+      arena-cave-extra-3: 339744041
+      arena-cave-extra-4: -1774569774
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 438208
+  packageName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  packageVersion: 1.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Demo/Shared/Resources/MonsterAtelierDemo/Art/arena-cave-extra.png
+  uploadId: 1069024

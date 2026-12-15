@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9172c0fd86646b34dbf6b5ebe282ebcd
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 438208
+  packageName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  packageVersion: 1.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Kawaii Tools/Runtime/RubysGameStudio.KawaiiMonsters.asmdef
+  uploadId: 1069024

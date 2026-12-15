@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd060fbba20d3fe46b46fdf8231ed320, type: 3}
+  m_Name: kawaii-dragon-hoard
+  m_EditorClassIdentifier: RubysGameStudio.MonsterAtelier::RubysGameStudio.MonsterAtelier.CharacterPackManifest
+  packId: kawaii-dragon-hoard
+  displayName: "Kawaii Monsters \u2014 Ruby\u2019s Dragon Horde"
+  characters:
+  - id: kawaii-ruby-hoardling
+    displayName: Ruby Hoardling
+    definitionPath: RubysGameStudio/Data/kawaii-ruby-hoardling/Character
+    projectilePath: RubysGameStudio/Data/kawaii-dragon-hoard/Projectile
+    portrait: {fileID: 21300000, guid: 688171a536d6e0342b30d72f34045bf8, type: 3}
+    projectilePortrait: {fileID: 21300000, guid: 5a762f211af2d8743abacbc05635761b, type: 3}
+  - id: kawaii-ember-drake
+    displayName: Ember Drake
+    definitionPath: RubysGameStudio/Data/kawaii-ember-drake/Character
+    projectilePath: RubysGameStudio/Data/kawaii-dragon-hoard/Projectile
+    portrait: {fileID: 21300000, guid: e3c7af667cc4c2f4a96242b0d266f034, type: 3}
+    projectilePortrait: {fileID: 21300000, guid: 5a762f211af2d8743abacbc05635761b, type: 3}
+  - id: kawaii-frost-wyvern
+    displayName: Frost Wyvern
+    definitionPath: RubysGameStudio/Data/kawaii-frost-wyvern/Character
+    projectilePath: RubysGameStudio/Data/kawaii-dragon-hoard/Projectile
+    portrait: {fileID: 21300000, guid: d9704e0b0b06fd64db47de0948f80eba, type: 3}
+    projectilePortrait: {fileID: 21300000, guid: 5a762f211af2d8743abacbc05635761b, type: 3}
+  - id: kawaii-moss-wyrm
+    displayName: Moss Wyrm
+    definitionPath: RubysGameStudio/Data/kawaii-moss-wyrm/Character
+    projectilePath: RubysGameStudio/Data/kawaii-dragon-hoard/Projectile
+    portrait: {fileID: 21300000, guid: cef048d44cd1dbd46a896c34a69a4eab, type: 3}
+    projectilePortrait: {fileID: 21300000, guid: 5a762f211af2d8743abacbc05635761b, type: 3}
+  - id: kawaii-tide-dragon
+    displayName: Tide Dragon
+    definitionPath: RubysGameStudio/Data/kawaii-tide-dragon/Character
+    projectilePath: RubysGameStudio/Data/kawaii-dragon-hoard/Projectile
+    portrait: {fileID: 21300000, guid: 346575dfa96714846bb2b8af562d7af6, type: 3}
+    projectilePortrait: {fileID: 21300000, guid: 5a762f211af2d8743abacbc05635761b, type: 3}
+  - id: kawaii-storm-quetzal
+    displayName: Storm Quetzal
+    definitionPath: RubysGameStudio/Data/kawaii-storm-quetzal/Character
+    projectilePath: RubysGameStudio/Data/kawaii-dragon-hoard/Projectile
+    portrait: {fileID: 21300000, guid: 992db6e31355c8f409f1cd8d6e10e91b, type: 3}
+    projectilePortrait: {fileID: 21300000, guid: 5a762f211af2d8743abacbc05635761b, type: 3}
+  - id: kawaii-obsidian-drake
+    displayName: Obsidian Drake
+    definitionPath: RubysGameStudio/Data/kawaii-obsidian-drake/Character
+    projectilePath: RubysGameStudio/Data/kawaii-dragon-hoard/Projectile
+    portrait: {fileID: 21300000, guid: ed84ad6fe8d15a84fb3d43346f7a9766, type: 3}
+    projectilePortrait: {fileID: 21300000, guid: 5a762f211af2d8743abacbc05635761b, type: 3}
+  - id: kawaii-bloom-dragon
+    displayName: Bloom Dragon
+    definitionPath: RubysGameStudio/Data/kawaii-bloom-dragon/Character
+    projectilePath: RubysGameStudio/Data/kawaii-dragon-hoard/Projectile
+    portrait: {fileID: 21300000, guid: dfe0d692d6923f2408fb6e4c470cc07c, type: 3}
+    projectilePortrait: {fileID: 21300000, guid: 5a762f211af2d8743abacbc05635761b, type: 3}
+  - id: kawaii-mooncloud-long
+    displayName: Mooncloud Long
+    definitionPath: RubysGameStudio/Data/kawaii-mooncloud-long/Character
+    projectilePath: RubysGameStudio/Data/kawaii-dragon-hoard/Projectile
+    portrait: {fileID: 21300000, guid: 3984d71909f8c0e4f951e18b6faf1465, type: 3}
+    projectilePortrait: {fileID: 21300000, guid: 5a762f211af2d8743abacbc05635761b, type: 3}
+  - id: kawaii-clockwork-dragon
+    displayName: Clockwork Dragon
+    definitionPath: RubysGameStudio/Data/kawaii-clockwork-dragon/Character
+    projectilePath: RubysGameStudio/Data/kawaii-dragon-hoard/Projectile
+    portrait: {fileID: 21300000, guid: 3f20a522036b41a4ca69a5200ad4d600, type: 3}
+    projectilePortrait: {fileID: 21300000, guid: 5a762f211af2d8743abacbc05635761b, type: 3}

@@ -1,0 +1,5 @@
+{
+  "name": "RubysGameStudio.KawaiiMonsters.Editor",
+  "references": ["RubysGameStudio.KawaiiMonsters"],
+  "includePlatforms": ["Editor"]
+}
