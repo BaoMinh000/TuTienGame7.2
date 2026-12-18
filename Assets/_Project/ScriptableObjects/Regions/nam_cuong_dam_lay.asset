@@ -16,8 +16,8 @@ MonoBehaviour:
   tenVung: "Nam C\u01B0\u01A1ng \u0110\u1EA7m L\u1EA7y"
   canhGioiDeNghi: "Kim \u0110an - Nguy\xEAn Anh"
   linhKhiMultiplier: 3
-  center: {x: 0, y: 0, z: -80}
-  radius: 35
+  center: {x: 100, y: 0, z: -700}
+  radius: 250
   minTier: 13
   maxTier: 16
   monsterElement: 4

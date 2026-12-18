@@ -11,7 +11,7 @@ namespace TuTien
         /// <summary>Chế độ nhìn chính diện khi chọn nhân vật.</summary>
         public bool preview;
         readonly RaycastHit[] blockers = new RaycastHit[16];
-        public float distance = 9f, pitch = 35f, yaw = 0f, topDownHeight = 45f;
+        public float distance = 12f, pitch = 35f, yaw = 0f, topDownHeight = 60f;
 
         void Awake() { Instance = this; }
 
@@ -35,8 +35,8 @@ namespace TuTien
             bool overPanel = HUD.BlocksPointer(Input.mousePosition);
             if (!overPanel && Input.GetMouseButton(1)) { yaw += Input.GetAxis("Mouse X") * 3f; pitch = Mathf.Clamp(pitch - Input.GetAxis("Mouse Y") * 2f, 10f, 70f); }
             float scroll = overPanel ? 0f : Input.GetAxis("Mouse ScrollWheel");
-            if (topDown) topDownHeight = Mathf.Clamp(topDownHeight - scroll * 30f, 15f, 90f);
-            else distance = Mathf.Clamp(distance - scroll * 8f, 4f, 20f);
+            if (topDown) topDownHeight = Mathf.Clamp(topDownHeight - scroll * 60f, 15f, 300f);
+            else distance = Mathf.Clamp(distance - scroll * 14f, 4f, 60f);
             for (int i = 0; i < Input.touchCount; i++)
             {
                 var t = Input.GetTouch(i);

@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace TuTien
 {
@@ -20,6 +21,8 @@ namespace TuTien
                     if (_instance == null)
                     {
                         var go = new GameObject(typeof(T).Name);
+                        // Đang ở Bí Cảnh (scene phụ là scene active): singleton mới tạo phải nằm ở scene chính, không bị gỡ cùng Bí Cảnh
+                        if (SceneRoute.HasWorld && go.scene != SceneRoute.World) SceneManager.MoveGameObjectToScene(go, SceneRoute.World);
                         _instance = go.AddComponent<T>();
                     }
                 }

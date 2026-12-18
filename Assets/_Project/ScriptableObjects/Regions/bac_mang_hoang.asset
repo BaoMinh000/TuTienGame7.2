@@ -16,8 +16,8 @@ MonoBehaviour:
   tenVung: "Mang Hoang B\u1EAFc \u0110\u1ECBa"
   canhGioiDeNghi: "Tr\xFAc C\u01A1 - Kim \u0110an"
   linhKhiMultiplier: 1.8
-  center: {x: 0, y: 0, z: 80}
-  radius: 35
+  center: {x: -1200, y: 0, z: 500}
+  radius: 250
   minTier: 8
   maxTier: 11
   monsterElement: 3

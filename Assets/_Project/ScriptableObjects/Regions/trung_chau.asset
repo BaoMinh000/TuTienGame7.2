@@ -16,8 +16,8 @@ MonoBehaviour:
   tenVung: "Trung Ch\u1EE9ng Th\u1EA7n Ch\xE2u"
   canhGioiDeNghi: "Luy\u1EC7n Kh\xED"
   linhKhiMultiplier: 1
-  center: {x: 0, y: 0, z: 0}
-  radius: 35
+  center: {x: 140, y: 0, z: -120}
+  radius: 250
   minTier: 0
   maxTier: 3
   monsterElement: 0
